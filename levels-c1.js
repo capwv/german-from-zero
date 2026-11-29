@@ -1,4 +1,3 @@
-/* Level C1 skills (German) */
 var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(

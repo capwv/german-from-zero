@@ -1,4 +1,3 @@
-/* Curriculum part 2: A2 core (German) */
 var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(
