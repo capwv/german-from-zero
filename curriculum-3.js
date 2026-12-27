@@ -139,7 +139,7 @@ CURRICULUM.push(
   { "type": "table", "head": ["الضمير", "Akkusativ", "Dativ", "مثال"], "rows": [
    ["ich", "mich", "mir", "Ich freue mich. = أنا فرحان"],
    ["du", "dich", "dir", "Beeilst du dich? = هتستعجل؟"],
-   ["er/sie/es", "sich", "sich", "Er wäscht sich. = هو بيستحمى"],
+   ["er/sie/es", "sich", "sich", "Er wäscht sich. = هو بيغسل نفسه"],
    ["wir", "uns", "uns", "Wir treffen uns. = هنتقابل"],
    ["ihr", "euch", "euch", "Ruht ihr euch aus? = بترتاحوا؟"],
    ["sie/Sie", "sich", "sich", "Sie freuen sich. = هم فرحانين"]
