@@ -472,6 +472,59 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b1-konj-2",
+ "level": "B1",
+ "skill": "core",
+ "nav": "الشرطية: hätte, wäre, würde",
+ "title": "💭 Konjunktiv II: لو كان، كنت هعمل",
+ "subtitle": "الأمنيات والطلبات المؤدبة والنصيحة",
+ "blocks": [
+  { "type": "p", "text": "عايز تقول (لو معايا وقت، كنت قريت أكتر) أو (كنت عايز قهوة) أو (لو سمحت ممكن تساعدني)؟ كل ده بيستخدم صيغة واحدة اسمها Konjunktiv II: صيغة بتتكلم عن حاجة مش واقعية أو عن طلب مؤدب. أشهر أربع كلمات فيها: `hätte` (لو كان معايا)، `wäre` (لو كنت)، `würde` (كنت هعمل)، `könnte` (كنت أقدر/ممكن)." },
+  { "type": "h", "text": "الأشكال الأساسية" },
+  { "type": "table", "head": ["الفعل الأصلي", "Konjunktiv II", "المعنى"], "rows": [
+   ["haben", "hätte", "لو كان معايا"],
+   ["sein", "wäre", "لو كنت"],
+   ["werden", "würde", "كنت هـ (للمستقبل الافتراضي)"],
+   ["können", "könnte", "كنت أقدر / ممكن"],
+   ["müssen", "müsste", "كان لازم"],
+   ["sollen", "sollte", "المفروض / كان المفروض"],
+   ["dürfen", "dürfte", "مسموح / ممكن"],
+   ["wissen", "wüsste", "لو كنت عارف"]
+  ]},
+  { "type": "note", "text": "قاعدة عملية: الأفعال العادية (arbeiten, lernen, kaufen) بنعملها بـ `würde` + مصدر: `ich würde kaufen`. الأفعال المساعدة والشائعة جدًا (haben, sein, können, müssen) ليها شكل خاص بنستخدمه من غير würde: `ich hätte` مش `ich würde haben`." },
+  { "type": "h", "text": "الأمنية غير الواقعية: wenn ..." },
+  { "type": "ex", "items": [
+   ["Wenn ich mehr Zeit hätte, würde ich mehr lesen.", "لو كان معايا وقت أكتر، كنت قريت أكتر."],
+   ["Wenn ich reich wäre, würde ich um die Welt reisen.", "لو كنت غني، كنت سافرت حوالين العالم."],
+   ["Es wäre besser, wenn wir früher anfangen würden.", "كان هيبقى أحسن لو بدأنا بدري."],
+   ["Wenn ich das gewusst hätte, wäre ich gekommen.", "لو كنت عرفت ده، كنت جيت. (أمنية عن الماضي)"]
+  ]},
+  { "type": "note", "text": "مكان الفعل: في جملة `wenn` الفعل بيروح الآخر (hätte, wäre)، وفي الجملة الرئيسية `würde` بييجي تاني عنصر والفعل الأصلي في الآخر: `..., würde ich mehr lesen.` وممكن تحذف wenn وتقدم الفعل: `Hätte ich mehr Zeit, würde ich mehr lesen.`" },
+  { "type": "h", "text": "الطلب المؤدب والنصيحة" },
+  { "type": "ex", "items": [
+   ["Ich hätte gern einen Termin.", "كنت عايز ميعاد (بأدب)."],
+   ["Könnten Sie mir bitte helfen?", "ممكن حضرتك تساعدني؟"],
+   ["Würden Sie bitte kurz warten?", "حضرتك تقدر تستنى لحظة؟"],
+   ["Ich wäre Ihnen sehr dankbar, wenn Sie mir antworten könnten.", "هكون ممتن جدًا لو حضرتك رديت عليّا."],
+   ["An deiner Stelle würde ich mit dem Chef sprechen.", "لو كنت مكانك، كنت اتكلمت مع المدير."],
+   ["Du solltest mehr schlafen.", "المفروض تنام أكتر."]
+  ]},
+  { "type": "note", "text": "`sollte` تستخدم للنصيحة من غير ما تبان أمر: `Du solltest ...` ألطف بكتير من `Du musst ...`. وفي الشغل، `Ich würde vorschlagen, dass ...` طريقة مهذبة تقترح بيها من غير ما تفرض رأيك." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Wenn ich mehr Zeit ___, würde ich mehr lesen.", "options": [{ "text": "habe" }, { "text": "hätte" }, { "text": "hatte" }, { "text": "würde haben" }], "answer": 1, "explain": "أمنية غير واقعية ← hätte. habe واقع، hatte ماضي عادي." },
+  { "q": "أكمل: Wenn ich reich ___, würde ich reisen.", "options": [{ "text": "bin" }, { "text": "war" }, { "text": "wäre" }, { "text": "würde sein" }], "answer": 2, "explain": "sein في الشرطية ← wäre، مش würde sein." },
+  { "q": "(كنت عايز قهوة) بأدب؟", "options": [{ "text": "Ich will einen Kaffee." }, { "text": "Ich hätte gern einen Kaffee." }, { "text": "Ich habe einen Kaffee gern." }, { "text": "Ich würde einen Kaffee." }], "answer": 1, "explain": "Ich hätte gern هو التعبير الثابت للطلب المؤدب." },
+  { "q": "أكمل: Wenn ich das gewusst ___, wäre ich gekommen.", "options": [{ "text": "habe" }, { "text": "hatte" }, { "text": "hätte" }, { "text": "würde" }], "answer": 2, "explain": "الماضي غير الواقعي: hätte + Partizip II (gewusst) في جملة wenn، وwäre + Partizip II في الرئيسية." },
+  { "q": "أنهي جملة نصيحة مهذبة؟", "options": [{ "text": "Du musst mehr schlafen!" }, { "text": "Du solltest mehr schlafen." }, { "text": "Schlaf mehr!" }, { "text": "Du schläfst mehr." }], "answer": 1, "explain": "sollte نصيحة، مش أمر." },
+  { "q": "أكمل: An deiner Stelle ___ ich mit dem Chef sprechen.", "options": [{ "text": "werde" }, { "text": "würde" }, { "text": "wurde" }, { "text": "bin" }], "answer": 1, "explain": "An deiner Stelle würde ich ... = لو كنت مكانك كنت ..." }
+ ],
+ "exercises": [
+  { "task": "اكتب أمنيتين غير واقعيتين بـ wenn + würde، وواحدة عن الماضي بـ hätte/wäre.", "hint": "Wenn ich ... hätte/wäre, würde ich ...", "code": "Wenn ich in Deutschland leben würde, würde ich jeden Tag Deutsch sprechen. Wenn ich mehr Geld hätte, würde ich ein Auto kaufen. Wenn ich früher angefangen hätte, wäre ich jetzt fertig.", "why": "التركيب ده من أكتر الحاجات اللي بتتسأل في B1، وبيخلي كلامك يبان متقدم." },
+  { "task": "حوّل الطلبات دي لصيغة مهذبة: (1) Helfen Sie mir! (2) Ich will einen Termin. (3) Warten Sie bitte.", "hint": "Könnten Sie / Ich hätte gern / Würden Sie.", "code": "Könnten Sie mir bitte helfen? · Ich hätte gern einen Termin. · Würden Sie bitte warten?", "why": "في الشغل الألماني الصيغة المهذبة مش اختيار، هي القاعدة." }
+ ]
+},
+{
  "id": "b1-listen",
  "level": "B1",
  "skill": "listening",
@@ -549,6 +602,51 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b1-write-2",
+ "level": "B1",
+ "skill": "writing",
+ "nav": "كتابة: إيميل تقديم (Bewerbung)",
+ "title": "✍️ إيميل تقديم لوظيفة: Bewerbung",
+ "subtitle": "الهيكل اللي بيخلي الإيميل بيتقري مش بيترمى",
+ "blocks": [
+  { "type": "p", "text": "إيميل التقديم لوظيفة في ألمانيا ليه شكل ثابت، وأي خروج عنه بيتبان كأنك مش جاهز. الخبر الحلو إن الشكل ده هو ٦ أجزاء بس، ولو حطيتهم بالترتيب هتبقى أحسن من نص المتقدمين." },
+  { "type": "h", "text": "الأجزاء الستة" },
+  { "type": "list", "items": [
+   "`Betreff` (الموضوع): قصير وفيه اسم الوظيفة: `Bewerbung als Buchhalter (m/w/d)`.",
+   "`Anrede` (التحية): لو عارف الاسم: `Sehr geehrte Frau Müller,` أو `Sehr geehrter Herr Schmidt,`. لو مش عارف: `Sehr geehrte Damen und Herren,`.",
+   "`Bezug` (إشارة للإعلان): من فين عرفت الوظيفة: `Mit großem Interesse habe ich Ihre Anzeige auf Ihrer Website gelesen.`",
+   "`Warum ich` (ليه أنا): خبرتك وإنجازك بأرقام أو أمثلة، مش صفات عامة.",
+   "`Schluss` (الخاتمة): طلب المقابلة بأدب: `Ich würde mich freuen, wenn Sie mir die Möglichkeit für ein Gespräch geben könnten.`",
+   "`Grußformel` (التوقيع): `Mit freundlichen Grüßen` وبعدها اسمك في سطر جديد."
+  ]},
+  { "type": "h", "text": "نموذج كامل" },
+  { "type": "p", "ltr": true, "text": "Betreff: Bewerbung als Buchhalter (m/w/d)\n\nSehr geehrte Frau Müller,\n\nmit großem Interesse habe ich Ihre Anzeige auf Ihrer Website gelesen. Ich bewerbe mich um die Stelle als Buchhalter in Ihrem Unternehmen.\n\nIch habe mein Studium der Buchhaltung an der Universität Assiut 2025 abgeschlossen. Seit einem Jahr arbeite ich als Junior-Buchhalter bei einer kleinen Firma, wo ich die monatlichen Abschlüsse vorbereite und die Rechnungen prüfe. Außerdem habe ich sehr gute Excel-Kenntnisse und arbeite täglich mit Pivot-Tabellen.\n\nIch arbeite genau, lerne schnell und arbeite gern im Team. Ich würde mich freuen, wenn Sie mir die Möglichkeit für ein Gespräch geben könnten.\n\nMit freundlichen Grüßen\nAhmed Wael" },
+  { "type": "p", "text": "لاحظ: كل جملة بتقول حاجة ملموسة. (أنا شغوف ومجتهد) مش بتضيف حاجة، لكن (بجهز الإقفالات الشهرية وبستخدم Pivot-Tabellen كل يوم) بتضيف. المدير بيقرأ الإيميل في ٣٠ ثانية، فعايز يشوف الخبرة في السطر الأول." },
+  { "type": "h", "text": "أخطاء بتوقعك" },
+  { "type": "list", "items": [
+   "تخلط بين `du` و`Sie` في نفس الإيميل. في التقديم `Sie` دايمًا، وبتتكلم عن نفسك بحرف كبير في الأسماء الرسمية بس.",
+   "تبدأ بـ `Hallo` أو `Hi` في إيميل تقديم. دي للشغل غير الرسمي بس.",
+   "تكتب `Ich bin Ahmed` بدل `Ich bewerbe mich um die Stelle`. الجملة الأولى تعريف، والتانية تقديم.",
+   "تنسى الـ Betreff. إيميل من غير موضوع في التقديم بيتقري كإهمال.",
+   "تكتب `Mit freundlichen Grüssen` بحرف صغير أو تنسی الاسم بعدها.",
+   "تحط كل حاجة في فقرة واحدة طويلة. فقرات قصيرة بتتقري."
+  ]},
+  { "type": "note", "text": "الضمائر الرسمية: `Sie` (حضرتك) دايمًا بحرف كبير، و`Ihnen/Ihr` كمان. والفرق بين `Sehr geehrte` (للرسمي) و`Liebe` (لغير الرسمي) مش تفصيلة، هو أول حاجة بتحدد نبرة الإيميل كله." }
+ ],
+ "quiz": [
+  { "q": "إيه الشكل الصح للتحية لو عارف اسم المديرة؟", "options": [{ "text": "Hallo Frau Müller," }, { "text": "Sehr geehrte Frau Müller," }, { "text": "Liebe Müller," }, { "text": "Guten Tag Müller," }], "answer": 1, "explain": "في التقديم الرسمي: Sehr geehrte Frau + اللقب." },
+  { "q": "إيه اللي ييجي في الـ Betreff؟", "options": [{ "text": "اسمك" }, { "text": "اسم الوظيفة اللي بتتقدم لها" }, { "text": "مرتبك المتوقع" }, { "text": "عنوانك" }], "answer": 1, "explain": "Betreff = Bewerbung als + المسمى الوظيفي." },
+  { "q": "أنهي خاتمة صح لإيميل تقديم؟", "options": [{ "text": "Tschüss" }, { "text": "Bis bald" }, { "text": "Mit freundlichen Grüßen" }, { "text": "Liebe Grüße" }], "answer": 2, "explain": "Mit freundlichen Grüßen هي الخاتمة الرسمية المعتادة، وبعدها اسمك." },
+  { "q": "أنهي جملة أقوى في التقديم؟", "options": [{ "text": "Ich bin ein sehr motivierter Mensch." }, { "text": "Ich arbeite seit einem Jahr als Junior-Buchhalter und mache die monatlichen Abschlüsse." }, { "text": "Ich bin der Beste." }, { "text": "Ich mag Zahlen." }], "answer": 1, "explain": "المثال الملموس أقوى من الصفة العامة." },
+  { "q": "لو مش عارف اسم الشخص المسؤول، تكتب إيه؟", "options": [{ "text": "Hallo," }, { "text": "Sehr geehrte Damen und Herren," }, { "text": "Liebes Team," }, { "text": "Guten Tag," }], "answer": 1, "explain": "Sehr geehrte Damen und Herren هي البديل الرسمي لما الاسم مش معروف." },
+  { "q": "إيه الغلط في (Ich bin Ahmed und ich will die Stelle)?", "options": [{ "text": "مفيش غلط" }, { "text": "مش رسمية، والصح Ich bewerbe mich um die Stelle" }, { "text": "فيها كلمة زيادة" }, { "text": "لازم du" }], "answer": 1, "explain": "في التقديم الرسمي استخدم ich bewerbe mich um + الصيغة الرسمية." }
+ ],
+ "exercises": [
+  { "task": "اكتب إيميل تقديم كامل (٦-٨ جمل) لوظيفة محاسب في شركة في أسيوط، بالأجزاء الستة.", "hint": "Betreff، Anrede، Bezug، Warum ich بخبرة حقيقية، Schluss، Grußformel.", "code": "Betreff: Bewerbung als Buchhalter (m/w/d) — Sehr geehrte Damen und Herren, mit großem Interesse habe ich Ihre Anzeige gelesen. Ich bewerbe mich um die Stelle als Buchhalter. Ich habe 2025 mein Studium der Buchhaltung abgeschlossen und arbeite seit einem Jahr als Junior-Buchhalter. Ich arbeite genau und habe gute Excel-Kenntnisse. Ich würde mich freuen, wenn Sie mir die Möglichkeit für ein Gespräch geben könnten. Mit freundlichen Grüßen, Ahmed Wael", "why": "ده نفس الهيكل اللي بيتقيّم في امتحان B1 الكتابي وفي التقديم الحقيقي." },
+  { "task": "خد إيميلك اللي كتبته وراجعه بالقائمة: Betreff موجود؟ Anrede رسمية؟ Sie في كل مكان؟ خاتمة + اسم؟", "hint": "أي (du) أو (Hallo) في الإيميل لازم تتشال.", "code": "راجع كل بند في القائمة. لو لقيت du أو Hallo أو خاتمة ناقصة، صلّحها وأعد الكتابة.", "why": "المراجعة بالقائمة هي الفرق بين إيميل مقبول وإيميل مرفوض، وهي عادة هتفضل معاك." }
+ ]
+},
+{
  "id": "b1-write",
  "level": "B1",
  "skill": "writing",
@@ -583,6 +681,58 @@ CURRICULUM.push(
  ],
  "exercises": [
   { "task": "اكتب فقرة رأي عن موضوع (التعلم أونلاين) باستخدام ٤ Redemittel مختلفين.", "hint": "Meiner Meinung nach + Einerseits + Andererseits + Zusammenfassend.", "code": "Meiner Meinung nach ist Online-Lernen sehr praktisch. Einerseits kann man von zu Hause lernen und spart Zeit. Andererseits vermisst man den Kontakt zu den Lehrern und anderen Studenten. Zusammenfassend kann man sagen, dass Online-Lernen eine gute Ergänzung ist, aber nicht alles ersetzen kann.", "why": "ده بالظبط اللي هيتطلب منك في امتحان B1: رأي + حجج + خلاصة." }
+ ]
+},
+{
+ "id": "b1-speak-2",
+ "level": "B1",
+ "skill": "speaking",
+ "nav": "كلام: مواعيد وشكوى",
+ "title": "🗣️ كلام: تحديد ميعاد وشكوى",
+ "subtitle": "تأجل، تلغي، وتشتكي من غير ما تزعل حد",
+ "blocks": [
+  { "type": "p", "text": "موقفين هتحتاجهم أكتر من أي حاجة في ألمانيا: تحدد ميعاد أو تأجله، وتشتكي من حاجة وصلك غلط. الاتنين ليهم جمل جاهزة، ولو حفظتها هتتصرف بثقة على التليفون وفي المكتب." },
+  { "type": "h", "text": "تحديد ميعاد" },
+  { "type": "speak", "items": [
+   { "en": "Ich möchte einen Termin vereinbaren.", "ar": "عايز أحدد ميعاد." },
+   { "en": "Hätten Sie am Dienstag um zehn Uhr Zeit?", "ar": "حضرتك فاضي الثلاثاء الساعة عشرة؟" },
+   { "en": "Passt Ihnen vierzehn Uhr?", "ar": "أربعة العصر يناسب حضرتك؟" },
+   { "en": "Könnten wir den Termin auf Donnerstag verschieben?", "ar": "ممكن نأجل الميعاد للخميس؟" },
+   { "en": "Ich muss den Termin leider absagen.", "ar": "للأسف لازم ألغي الميعاد." },
+   { "en": "Ich rufe an, weil ich meinen Termin verschieben muss.", "ar": "بكلم حضرتك عشان لازم أأجل ميعادي." },
+   { "en": "Vielen Dank, das passt mir gut.", "ar": "شكرًا، ده يناسبني." }
+  ]},
+  { "type": "h", "text": "شكوى" },
+  { "type": "speak", "items": [
+   { "en": "Ich möchte mich über die Lieferung beschweren.", "ar": "عايز أشتكي من التوصيل." },
+   { "en": "Die Ware ist bis heute nicht angekommen.", "ar": "البضاعة لحد النهارده مجتش." },
+   { "en": "Das Gerät ist schon wieder kaputt.", "ar": "الجهاز باظ تاني." },
+   { "en": "Ich habe die Rechnung bezahlt, aber nichts bekommen.", "ar": "دفعت الفاتورة ومستلمتش حاجة." },
+   { "en": "Ich habe schon dreimal angerufen, aber niemand hat geantwortet.", "ar": "كلمت تلات مرات ومحدش رد." },
+   { "en": "Ich erwarte eine Lösung bis Ende der Woche.", "ar": "مستني حل قبل آخر الأسبوع." },
+   { "en": "Könnten Sie mir das bitte schriftlich bestätigen?", "ar": "ممكن تأكدلي ده كتابة؟" },
+   { "en": "Vielen Dank für Ihr Verständnis.", "ar": "شكرًا على تفهمكم." }
+  ]},
+  { "type": "note", "text": "الترتيب اللي بيخلي الشكوى تنجح: ابدأ بالحقيقة (إيه اللي حصل)، بعدين اللي عملته إنت (كلمت، بعتت)، بعدين الطلب (عايز إيه)، وبعدين الموعد (امتى). الشكوى اللي فيها طلب واضح بتتحل أسرع بكتير من الزعيق." },
+  { "type": "h", "text": "نبرة الكلام" },
+  { "type": "p", "text": "في الألماني الشكوى المهذبة أقوى من الصوت العالي. `Ich möchte mich beschweren` نبرتها رسمية ومحترمة، لكن `Das ist eine Frechheit!` (ده وقاحة) بتقفل الباب. والكلمات زي `leider` و`bedauerlicherweise` بتخفف من غير ما تضعف الموقف." },
+  { "type": "ex", "items": [
+   ["Ich habe leider noch keine Antwort bekommen.", "للأسف لسه مجاليش رد. (أخفى من: Sie antworten nie!)"],
+   ["Das ist ein Problem für mich, weil ich die Ware morgen brauche.", "دي مشكلة بالنسبالي عشان محتاج البضاعة بكرة."],
+   ["Ich verstehe, dass es Stress gibt, aber ich brauche eine Lösung.", "أنا فاهم إن فيه ضغط، بس محتاج حل."]
+  ]}
+ ],
+ "quiz": [
+  { "q": "(عايز أحدد ميعاد) بالألماني؟", "options": [{ "text": "Ich will einen Termin." }, { "text": "Ich möchte einen Termin vereinbaren." }, { "text": "Ich mache einen Termin." }, { "text": "Ich habe einen Termin." }], "answer": 1, "explain": "vereinbaren = يتفق على ميعاد، وهي التعبير المعتاد." },
+  { "q": "عايز تأجل ميعاد، تقول إيه؟", "options": [{ "text": "Ich komme nicht." }, { "text": "Könnten wir den Termin verschieben?" }, { "text": "Der Termin ist weg." }, { "text": "Ich will später." }], "answer": 1, "explain": "verschieben = يأجل. Könnten wir ... هي الصيغة المهذبة." },
+  { "q": "الترتيب الصح للشكوى؟", "options": [{ "text": "زعيق، بعدين طلب" }, { "text": "الحقيقة، اللي عملته، الطلب، الموعد" }, { "text": "طلب، بعدين حقيقة" }, { "text": "تهديد، بعدين حقيقة" }], "answer": 1, "explain": "الترتيب المنطقي هو اللي بيخلي الشكوى بتتحل." },
+  { "q": "(البضاعة لسه مجتش) بالألماني؟", "options": [{ "text": "Die Ware ist bis heute nicht angekommen." }, { "text": "Die Ware kommt nicht bis heute." }, { "text": "Die Ware hat nicht gekommen." }, { "text": "Die Ware nicht ankommt." }], "answer": 0, "explain": "ankommen مع sein في الـ Perfekt: ist ... angekommen." },
+  { "q": "أنهي جملة أقوى وأدق في الشكوى؟", "options": [{ "text": "Sie sind unfähig!" }, { "text": "Ich erwarte eine Lösung bis Ende der Woche." }, { "text": "Das ist eine Frechheit!" }, { "text": "Ich bin sehr böse." }], "answer": 1, "explain": "طلب واضح بموعد أقوى من أي زعيق، وبيتحل أسرع." },
+  { "q": "إزاي تطلب تأكيد كتابي؟", "options": [{ "text": "Schreiben Sie!" }, { "text": "Könnten Sie mir das bitte schriftlich bestätigen?" }, { "text": "Ich will ein Papier." }, { "text": "Wo ist das Papier?" }], "answer": 1, "explain": "schriftlich bestätigen = يأكد كتابة، بصيغة مهذبة." }
+ ],
+ "exercises": [
+  { "task": "سجّل صوتك وإنت بتلغي ميعاد عند الدكتور وتطلب ميعاد جديد: ٥-٦ جمل.", "hint": "Ich rufe an, weil ... / Ich muss leider absagen / Könnten wir ... verschieben?", "code": "Guten Tag, hier ist Ahmed Wael. Ich habe morgen um zehn Uhr einen Termin, aber ich muss ihn leider absagen. Ich bin krank geworden. Könnten wir einen neuen Termin vereinbaren? Hätte Dr. Weber nächste Woche Zeit? Vielen Dank.", "why": "ده نفس الحوار اللي هتعمله على التليفون في أول شهر ليك في ألمانيا." },
+  { "task": "سجّل شكوى عن منتج وصلك مكسور: الحقيقة، اللي عملته، الطلب، الموعد.", "hint": "beschweren über / nicht angekommen / Ich erwarte ...", "code": "Ich möchte mich über meine Bestellung beschweren. Das Paket ist gestern angekommen, aber das Gerät war kaputt. Ich habe schon zweimal angerufen, aber niemand hat geantwortet. Ich erwarte einen Ersatz bis Ende der Woche. Könnten Sie mir das bitte schriftlich bestätigen?", "why": "الشكوى المرتبة بطلب وموعد بتتحل، والشكوى الغاضبة بتتجاهل." }
  ]
 },
 {
