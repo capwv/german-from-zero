@@ -44,6 +44,269 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b1-adj-1",
+ "level": "B1",
+ "skill": "core",
+ "nav": "الصفة ١: مع أداة التعريف",
+ "title": "🎨 الصفة قبل الاسم: der/die/das و ein/eine",
+ "subtitle": "ليه بنقول der neue Kollege بس ein neuer Kollege",
+ "blocks": [
+  { "type": "p", "text": "في الألماني الصفة اللي بتيجي قبل الاسم بتاخد نهاية بتتغير حسب الجنس والحالة. النهاية دي مش زينة: هي اللي بتقول للسامع الاسم ده مذكر ولا مؤنث ولا محايد، وفاعل ولا مفعول. لو فهمت الفكرة، مش هتحتاج تحفظ ٤٨ نهاية، هتفهم ٦." },
+  { "type": "h", "text": "القاعدة اللي بتغنيك عن الحفظ" },
+  { "type": "p", "text": "القاعدة: النهاية بتحاول توصل نفس المعلومة اللي أداة التعريف بتوصلها. مع `der/die/das` الأداة نفسها بتقول كل حاجة، فالنتيجة سهلة جدًا: `-e` في خمس خانات بس، و`-en` في الباقي كله." },
+  { "type": "table", "head": ["الحالة", "مذكر", "مؤنث", "محايد", "جمع"], "rows": [
+   ["Nominativ (فاعل)", "der neue Kollege", "die neue Kollegin", "das neue Büro", "die neuen Kollegen"],
+   ["Akkusativ (مفعول)", "den neuen Kollegen", "die neue Kollegin", "das neue Büro", "die neuen Kollegen"],
+   ["Dativ", "dem neuen Kollegen", "der neuen Kollegin", "dem neuen Büro", "den neuen Kollegen"],
+   ["Genitiv", "des neuen Kollegen", "der neuen Kollegin", "des neuen Büros", "der neuen Kollegen"]
+  ]},
+  { "type": "note", "text": "احفظ الخمسة -e وبس: الفاعل في التلات أجناس (der neue, die neue, das neue) والمفعول في المؤنث والمحايد (die neue, das neue). أي مكان تاني في الدنيا: -en. جرب بنفسك: dem neuen، den neuen، des neuen، وكل الجمع neuen." },
+  { "type": "h", "text": "مع ein/eine: الصفة هي اللي بتحمل العلامة" },
+  { "type": "p", "text": "المشكلة إن `ein` ملهاش نهاية في المذكر والمحايد (ein Kollege، ein Büro)، فمش بتوريك لا الجنس ولا الحالة. هنا الصفة بتشيل الشغل عنها: `ein neuer Kollege` (بـ -er) و`ein neues Büro` (بـ -es). لكن لو الأداة نفسها بتوريك الحالة زي `einen` أو `einem`، الصفة ترجع `-en` تاني عادي." },
+  { "type": "table", "head": ["الحالة", "مذكر", "مؤنث", "محايد", "جمع (kein/mein)"], "rows": [
+   ["Nominativ", "ein neuer Kollege", "eine neue Kollegin", "ein neues Büro", "keine neuen Kollegen"],
+   ["Akkusativ", "einen neuen Kollegen", "eine neue Kollegin", "ein neues Büro", "keine neuen Kollegen"],
+   ["Dativ", "einem neuen Kollegen", "einer neuen Kollegin", "einem neuen Büro", "keinen neuen Kollegen"],
+   ["Genitiv", "eines neuen Kollegen", "einer neuen Kollegin", "eines neuen Büros", "keiner neuen Kollegen"]
+  ]},
+  { "type": "note", "text": "الخلاصة في سطر واحد: لو الأداة مش بتوريك الجنس والحالة، الصفة بتوريهالك (-er للمذكر، -es للمحايد، -e للمؤنث). لو الأداة بتوري، الصفة بتبقى -en. جرّب تطبق السطر ده على الجدولين وهتلاقي كل خانة طلعت لوحدها." },
+  { "type": "h", "text": "أمثلة من الشغل والمكتب" },
+  { "type": "ex", "items": [
+   ["Der neue Kollege kommt aus Assiut.", "الزميل الجديد من أسيوط. (فاعل مذكر، der ← -e)"],
+   ["Ich kenne den neuen Kollegen noch nicht.", "أنا لسه معرفش الزميل الجديد. (مفعول مذكر، den ← -en)"],
+   ["Ich helfe dem neuen Kollegen morgen.", "هساعد الزميل الجديد بكرة. (dativ، dem ← -en)"],
+   ["Die neue Kollegin arbeitet im dritten Stock.", "الزميلة الجديدة بتشتغل في الدور التالت. (مؤنث فاعل ← -e، وكمان dritten في نفس الجملة)"],
+   ["Das neue Büro ist noch nicht fertig.", "المكتب الجديد لسه مش جاهز. (محايد فاعل ← -e)"],
+   ["Wir treffen uns im neuen Büro.", "هنتقابل في المكتب الجديد. (im = in dem، dativ ← -en)"],
+   ["Ich habe eine neue Idee.", "عندي فكرة جديدة. (مؤنث مفعول، eine ← -e)"],
+   ["Das ist ein wichtiger Termin.", "ده ميعاد مهم. (مذكر فاعل، ein ← الصفة شالت العلامة: -er)"]
+  ]},
+  { "type": "note", "text": "خد بالك من `viele` و`manche` و`welche`: دول بيعاملوا معاملة الجمع اللي بعده -en في كل الحالات تقريبًا: viele neue Kollegen، manche junge Leute. وكمان `alle`: alle neuen Kollegen." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Der ___ Kollege kommt aus Assiut.", "options": [{ "text": "neue" }, { "text": "neuen" }, { "text": "neuer" }, { "text": "neues" }], "answer": 0, "explain": "فاعل مذكر بعد der ← -e. الخمسة -e: der neue, die neue, das neue." },
+  { "q": "أكمل: Ich kenne ___ Kollegen noch nicht. (den؟)", "options": [{ "text": "der neue" }, { "text": "den neuen" }, { "text": "den neue" }, { "text": "dem neuen" }], "answer": 1, "explain": "مفعول مذكر: den + neuen. المفعول المذكر هو أشهر خانة بتاخد -en مع der/die/das." },
+  { "q": "أكمل: Das ist ein ___ Termin.", "options": [{ "text": "wichtige" }, { "text": "wichtigen" }, { "text": "wichtiger" }, { "text": "wichtiges" }], "answer": 2, "explain": "ein ملهاش نهاية في المذكر، فالصفة بتحمل علامة الفاعل المذكر: -er. ein wichtiger Termin." },
+  { "q": "أكمل: Ich habe ein ___ Büro gemietet.", "options": [{ "text": "neue" }, { "text": "neuen" }, { "text": "neuer" }, { "text": "neues" }], "answer": 3, "explain": "محايد مفعول بعد ein: ein neues Büro. المحايد بيفضل -es في الفاعل والمفعول." },
+  { "q": "أكمل: Wir treffen uns in dem ___ Büro.", "options": [{ "text": "neue" }, { "text": "neuen" }, { "text": "neues" }, { "text": "neuer" }], "answer": 1, "explain": "dativ: dem neuen Büro. الـ dativ كله -en مع der/das وأداة نهايتها ظاهرة." },
+  { "q": "ليه بنقول ein neuer Kollege بس der neue Kollege؟", "options": [{ "text": "لأن ein للجديد وder للقديم" }, { "text": "لأن ein مش بتوري الجنس، فالصفة بتشيل العلامة" }, { "text": "لأنها قاعدة عشوائية" }, { "text": "لأن الكلمة اتغيرت" }], "answer": 1, "explain": "ده جوهر الدرس: العلامة لازم تظهر مرة واحدة على الأقل، يا على الأداة يا على الصفة." }
+ ],
+ "exercises": [
+  { "task": "حط النهاية الصح للصفة: (1) Ich trinke gern kalt__ Wasser. (2) Der klein__ Junge spielt Fußball. (3) Ich habe eine wichtig__ Frage. (4) Wir wohnen in einer klein__ Wohnung.", "hint": "شوف الأداة الأول: بتوري الحالة ولا لأ؟", "code": "kaltes Wasser (محايد مفعول من غير أداة تورية، es) · Der kleine Junge (فاعل بعد der، e) · eine wichtige Frage (مؤنث، e) · in einer kleinen Wohnung (dativ مؤنث بعد einer، en)", "why": "الأربعة دول بيغطوا الحالات اللي بتغلط الناس: محايد، فاعل، مؤنث، وdativ." },
+  { "task": "اكتب ٣ جمل عن شغلك أو دراستك فيها صفة قبل الاسم، واحدة منهم في الـ dativ.", "hint": "استخدم mit / in / bei عشان تجيب الـ dativ.", "code": "Ich arbeite mit einem neuen Programm. Der letzte Termin war sehr lang. Ich habe eine gute Idee für das Projekt.", "why": "لما تكتب الصفة بنفسك في سياقك، القاعدة بتثبت. وده بالظبط اللي بيتطلب في امتحان B1 الكتابي." }
+ ]
+},
+{
+ "id": "b1-adj-2",
+ "level": "B1",
+ "skill": "core",
+ "nav": "الصفة ٢: من غير أداة والجرّ",
+ "title": "🎨 الصفة من غير أداة، والمضاف إليه (Genitiv)",
+ "subtitle": "guter Wein و das Auto meines Kollegen",
+ "blocks": [
+  { "type": "p", "text": "الدرس اللي فات كان مع أداة (der / ein). طيب لو مفيش أداة خالص؟ ده بيحصل كتير: جمع من غير أداة (neue Kollegen)، أو اسم مش معدود زي مية وقهوة وخبز (heißer Tee، frisches Brot). هنا الصفة لوحدها في الملعب، فبتاخد نهاية أداة التعريف كلها." },
+  { "type": "table", "head": ["الحالة", "مذكر (Wein)", "مؤنث (Suppe)", "محايد (Bier)", "جمع (Brötchen)"], "rows": [
+   ["Nominativ", "guter Wein", "gute Suppe", "gutes Bier", "gute Brötchen"],
+   ["Akkusativ", "guten Wein", "gute Suppe", "gutes Bier", "gute Brötchen"],
+   ["Dativ", "gutem Wein", "guter Suppe", "gutem Bier", "guten Brötchen"],
+   ["Genitiv", "guten Weins", "guter Suppe", "guten Biers", "guter Brötchen"]
+  ]},
+  { "type": "note", "text": "قارن الصفين: `der gute Wein` و`guter Wein`. نفس العلامة، بس مرة على الأداة ومرة على الصفة. الألماني مش بيحب يكرر العلامة مرتين، وبيحب إنها تظهر مرة على الأقل." },
+  { "type": "h", "text": "أمثلة على الكلام اليومي" },
+  { "type": "ex", "items": [
+   ["Ich trinke gern heißen Tee mit viel Zucker.", "بحب أشرب شاي سخن بسكر كتير. (مفعول مذكر من غير أداة ← -en)"],
+   ["Zum Frühstück esse ich frisches Brot.", "في الفطار بأكل عيش طازة. (محايد ← -es)"],
+   ["Wir haben heute frische Brötchen gekauft.", "اشترينا خبز طازة النهارده. (جمع مفعول ← -e)"],
+   ["Mit heißem Wasser wird die Suppe besser.", "بالمية السخنة الشوربة بتبقى أحسن. (dativ مذكر ← -em)"],
+   ["Das ist ein Glas kalter Milch.", "ده كباية لبن ساقع. (بعد كمية، الصفة بتبقى قوية ← -er)"]
+  ]},
+  { "type": "h", "text": "المضاف إليه: Genitiv" },
+  { "type": "p", "text": "الـ Genitiv هو حالة (الملكية / الإضافة): عربية زميلي = das Auto meines Kollegen. لسه مستخدم في اللغة المكتوبة والرسمية، وفي أربع حروف جر مهمين جدًا في الشغل: `wegen` (بسبب)، `trotz` (رغم)، `während` (خلال)، `statt` (بدل). الحروف دي بتيجي بعدها Genitiv." },
+  { "type": "ex", "items": [
+   ["Das ist das Auto meines neuen Kollegen.", "دي عربية زميلي الجديد. (meines ← -en على الصفة)"],
+   ["Die Idee meiner neuen Kollegin ist gut.", "فكرة زميلتي الجديدة كويسة. (meiner ← -en)"],
+   ["Wegen des schlechten Wetters bleiben wir zu Hause.", "بسبب الجو الوحش هنقعد في البيت."],
+   ["Trotz der hohen Preise kaufen viele Leute.", "رغم الأسعار العالية ناس كتير بتشتري."],
+   ["Während der langen Besprechung hat niemand telefoniert.", "خلال الاجتماع الطويل محدش كلم حد بالتليفون."],
+   ["Statt eines neuen Vertrags haben wir eine E-Mail bekommen.", "بدل عقد جديد وصلنا إيميل."]
+  ]},
+  { "type": "note", "text": "في الـ Genitiv الصفة دايمًا -en في المذكر والمحايد، و-er في المؤنث والجمع. وده بيخالف القاعدة القوية (-es للمحايد) اللي ممكن تتوقعها: اللغة ثبتت على `des guten Weins` مش `des gutes Weins`. خدها زي ما هي." },
+  { "type": "note", "text": "نقطة مهمة في الأسماء: `der Kollege` و`der Kunde` و`der Student` أسماء \"ضعيفة\" (n-Deklination) بتاخد -n أو -en في كل الحالات ما عدا الفاعل: der Kollege ← den Kollegen، dem Kollegen، des Kollegen. عشان كده في الأمثلة فوق شفت Kollegen مش Kollege، والصفة لوحدها مش كفاية." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Ich trinke gern ___ Tee.", "options": [{ "text": "heißer" }, { "text": "heißen" }, { "text": "heiße" }, { "text": "heißes" }], "answer": 1, "explain": "Tee مفعول مذكر من غير أداة ← الصفة القوية بتاخد -en: heißen Tee." },
+  { "q": "أكمل: Zum Frühstück esse ich ___ Brot.", "options": [{ "text": "frisches" }, { "text": "frische" }, { "text": "frischen" }, { "text": "frischer" }], "answer": 0, "explain": "Brot محايد مفعول من غير أداة ← -es: frisches Brot." },
+  { "q": "أكمل: Das ist das Auto ___ Kollegen.", "options": [{ "text": "mein neuer" }, { "text": "meines neuen" }, { "text": "meinem neuen" }, { "text": "meinen neuen" }], "answer": 1, "explain": "Genitiv مذكر: meines neuen Kollegen. الصفة -en دايمًا في الـ Genitiv مذكر/محايد." },
+  { "q": "أنهي حرف جر بياخد Genitiv؟", "options": [{ "text": "mit" }, { "text": "wegen" }, { "text": "für" }, { "text": "von" }], "answer": 1, "explain": "wegen / trotz / während / statt كلهم Genitiv. mit وvon وfür حاجات تانية (Dativ/Akkusativ)." },
+  { "q": "أكمل: ___ des schlechten Wetters bleiben wir zu Hause.", "options": [{ "text": "Wegen" }, { "text": "Mit" }, { "text": "Trotz" }, { "text": "Ohne" }], "answer": 0, "explain": "wegen + Genitiv: wegen des schlechten Wetters = بسبب الجو الوحش." },
+  { "q": "ليه بنقول des guten Weins مش des gutes Weins؟", "options": [{ "text": "لأن Wein مؤنث" }, { "text": "لأن الصفة في الـ Genitiv مذكر بتاخد -en دايمًا" }, { "text": "لأنها غلطة شائعة ومقبولة" }, { "text": "لأن gutes مش موجودة" }], "answer": 1, "explain": "الـ Genitiv مذكر/محايد صفته -en: des guten Weins، des guten Biers." }
+ ],
+ "exercises": [
+  { "task": "حط النهاية الصح: (1) Ich möchte ein Glas kalt__ Wasser. (2) Trotz d__ schlecht__ Wetters sind wir gefahren. (3) Wir haben frisch__ Obst gekauft. (4) Das ist die Tasche mein__ Schwester.", "hint": "شوف فين الأداة وفين مفيش، وفين Genitiv.", "code": "kaltes Wasser (محايد مفعول، es) · Trotz des schlechten Wetters (Genitiv محايد، des + en) · frisches Obst (محايد مفعول من غير أداة، es) · die Tasche meiner Schwester (Genitiv مؤنث، er)", "why": "التمارين دي بتغطي الحالتين اللي بيختلطوا: من غير أداة، والـ Genitiv." },
+  { "task": "اكتب ٣ جمل فيها wegen وtrotz وwährend عن مواقف من حياتك اليومية.", "hint": "wegen + سبب، trotz + حاجة عكس التوقع، während + وقت.", "code": "Wegen des Verkehrs bin ich zu spät gekommen. Trotz der Müdigkeit habe ich weiter gelernt. Während der Pause habe ich Kaffee getrunken.", "why": "الحروف التلاتة دي من أكتر الحاجات اللي بتظهر في نصوص B1 وفي الإيميلات الرسمية." }
+ ]
+},
+{
+ "id": "b1-rel-1",
+ "level": "B1",
+ "skill": "core",
+ "nav": "الجملة الوصلية: der, die, das",
+ "title": "🔗 الجملة الوصلية: der Mann, der dort steht",
+ "subtitle": "إزاي توصف اسم من غير ما تعيد الجملة من الأول",
+ "blocks": [
+  { "type": "p", "text": "عايز تقول (الراجل اللي واقف هناك هو مديري)؟ في الألماني مش هتعيد الجملة من الأول، هتحط جملة صغيرة جوه الجملة الكبيرة: `Der Mann, der dort steht, ist mein Chef.` الاسم اللي بنوصفه اسمه Bezugswort، وأداة الوصل (Relativepronomen) بتاخد الجنس والعدد منه، والحالة من دورها هي في الجملة الوصلية." },
+  { "type": "h", "text": "أدوات الوصل" },
+  { "type": "table", "head": ["الحالة", "مذكر", "مؤنث", "محايد", "جمع"], "rows": [
+   ["Nominativ (فاعل)", "der", "die", "das", "die"],
+   ["Akkusativ (مفعول)", "den", "die", "das", "die"],
+   ["Dativ", "dem", "der", "dem", "denen"],
+   ["Genitiv", "dessen", "deren", "dessen", "deren"]
+  ]},
+  { "type": "note", "text": "شكلها زي أدوات التعريف بالظبط، ما عدا ثلاث خانات: المفعول المذكر `den`، والجمع في الـ Dativ `denen`، والـ Genitiv `dessen/deren`. الباقي هو هو، وده اللي بيخليها سهلة." },
+  { "type": "h", "text": "أمثلة" },
+  { "type": "ex", "items": [
+   ["Der Mann, der dort steht, ist mein Chef.", "الراجل اللي واقف هناك ده مديري. (فاعل ← der)"],
+   ["Die Kollegin, die ich gestern kennengelernt habe, kommt aus Berlin.", "الزميلة اللي اتعرفت عليها إمبارح من برلين. (مفعول ← die، والفعل في الآخر)"],
+   ["Das Formular, das du ausgefüllt hast, ist falsch.", "الاستمارة اللي ملّيتها غلط. (محايد ← das)"],
+   ["Der Vertrag, den wir unterschrieben haben, gilt drei Jahre.", "العقد اللي وقّعناه ساري ٣ سنين. (مفعول مذكر ← den)"],
+   ["Die Kollegen, die im Labor arbeiten, sind heute nicht da.", "الزمايل اللي بيشتغلوا في المعمل مش موجودين النهارده. (جمع فاعل ← die)"],
+   ["Der Kunde, dem ich gestern geholfen habe, hat sich bedankt.", "العميل اللي ساعدته إمبارح شكرني. (dativ ← dem)"]
+  ]},
+  { "type": "h", "text": "الترتيب: الفعل بيروح الآخر" },
+  { "type": "p", "text": "الجملة الوصلية جملة تابعة، فالفعل بيتقفل في آخرها: `... die ich gestern kennengelernt habe` مش `... die ich habe kennengelernt`. والأفعال اللي ليها سابقة (anrufen, ausfüllen, aufstehen) بتتجمع تاني في الآخر: `der Kollege, den ich gestern angerufen habe`." },
+  { "type": "note", "text": "وبعد ما الجملة الوصلية تخلص، الجملة الرئيسية بتكمل، والفعل بتاعها بييجي بعد الفاصلة على طول: `Der Mann, der dort steht, IST mein Chef.` مش `Der Mann, der dort steht, mein Chef ist.`" },
+  { "type": "h", "text": "في الشغل والكتابة" },
+  { "type": "ex", "items": [
+   ["Die Firma, bei der ich arbeite, ist in Assiut.", "الشركة اللي بشتغل فيها في أسيوط. (bei + dativ ← der)"],
+   ["Das ist der Kollege, mit dem ich das Projekt mache.", "ده الزميل اللي بعمل معاه المشروع. (mit + dativ ← dem)"],
+   ["Die E-Mail, auf die ich warte, ist noch nicht gekommen.", "الإيميل اللي مستنيه لسه مجاش. (auf + akkusativ ← die)"]
+  ]},
+  { "type": "note", "text": "لو حرف الجر جه قبل أداة الوصل، الحالة بتتحدد من الحرف: mit dem، bei der، auf die. القاعدة واحدة: الجنس من الاسم، والحالة من الشغل اللي جوه الجملة الوصلية." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Der Mann, ___ dort steht, ist mein Chef.", "options": [{ "text": "den" }, { "text": "der" }, { "text": "dem" }, { "text": "das" }], "answer": 1, "explain": "الفاعل في الجملة الوصلية ← der. والاسم Mann مذكر، فالاتنين متطابقين هنا." },
+  { "q": "أكمل: Der Vertrag, ___ wir unterschrieben haben, gilt drei Jahre.", "options": [{ "text": "der" }, { "text": "den" }, { "text": "dem" }, { "text": "dessen" }], "answer": 1, "explain": "إحنا اللي وقّعنا العقد، فالعقد مفعول في الجملة الوصلية ← den." },
+  { "q": "أكمل: Die Kollegin, ___ ich gestern kennengelernt habe, kommt aus Berlin.", "options": [{ "text": "der" }, { "text": "den" }, { "text": "die" }, { "text": "das" }], "answer": 2, "explain": "مؤنث مفعول: أداة الوصل في المؤنث والجمع زي بعض في الفاعل والمفعول ← die." },
+  { "q": "إيه ترتيب الفعل في الجملة الوصلية؟", "options": [{ "text": "زي الجملة العادية، تاني عنصر" }, { "text": "في آخر الجملة" }, { "text": "في الأول" }, { "text": "مفيش فعل" }], "answer": 1, "explain": "الجملة الوصلية تابعة، والفعل بيتقفل في الآخر: ... die ich gestern kennengelernt habe." },
+  { "q": "أكمل: Der Kunde, ___ ich geholfen habe, hat sich bedankt.", "options": [{ "text": "den" }, { "text": "der" }, { "text": "dem" }, { "text": "dessen" }], "answer": 2, "explain": "helfen بياخد Dativ، فالعيل مفعول غير مباشر ← dem." },
+  { "q": "أكمل: Die Firma, ___ ich arbeite, ist in Assiut.", "options": [{ "text": "bei der" }, { "text": "bei die" }, { "text": "bei dem" }, { "text": "bei den" }], "answer": 0, "explain": "arbeiten bei + Dativ، وFirma مؤنث ← bei der." }
+ ],
+ "exercises": [
+  { "task": "اوصل الجملتين بجملة وصلية: (1) Das ist der Kollege. Er wohnt in Assiut. (2) Ich habe den Film gesehen. Der Film war langweilig.", "hint": "شوف الاسم جنسه إيه، وشوف دوره في الجملة الوصلية.", "code": "Das ist der Kollege, der in Assiut wohnt. · Ich habe den Film gesehen, der langweilig war. (أو: Der Film, den ich gesehen habe, war langweilig.)", "why": "التمرين ده بيغطي الحالتين: الاسم فاعل في الوصلية، والاسم فاعل في جملة أصلية." },
+  { "task": "اكتب ٣ جمل وصلية عن نفسك: مدرستك، شغلك، ومدينة ساكن فيها.", "hint": "استخدم die Schule, die Firma, die Stadt + wo / in der / an der.", "code": "Die Schule, die ich besucht habe, ist in Assiut. Die Firma, bei der ich arbeite, ist klein. Die Stadt, in der ich wohne, ist ruhig.", "why": "الجمل الوصلية هي أسهل طريقة تبان بيها متقدم في الكلام، وبتظهر كتير في امتحان B1." }
+ ]
+},
+{
+ "id": "b1-passiv-1",
+ "level": "B1",
+ "skill": "core",
+ "nav": "المبني للمجهول: Passiv",
+ "title": "⚙️ المبني للمجهول: wird gemacht",
+ "subtitle": "لما المهم هو اللي حصل مش مين عمل",
+ "blocks": [
+  { "type": "p", "text": "في الشغل هتلاقي جمل زي (الفاتورة هتتدفع بكرة) و(المكتب بيتنضف كل يوم). إنت مش عارف مين هيدفع ولا مين بينضف، ولا مهتم. هنا الألماني بيستخدم الـ Passiv: `werden` + التصريف التالت للفعل (Partizip II) في آخر الجملة." },
+  { "type": "h", "text": "التركيب في الأزمنة" },
+  { "type": "table", "head": ["الزمن", "الجملة", "المعنى"], "rows": [
+   ["Präsens", "Die Rechnung wird morgen bezahlt.", "الفاتورة هتتدفع بكرة"],
+   ["Präteritum", "Die Rechnung wurde gestern bezahlt.", "الفاتورة اتدفعت إمبارح"],
+   ["Perfekt", "Die Rechnung ist schon bezahlt worden.", "الفاتورة اتدفعت خلاص"],
+   ["مع modal (حاضر)", "Die Rechnung muss bis Freitag bezahlt werden.", "الفاتورة لازم تتدفع قبل الجمعة"],
+   ["مع modal (ماضي)", "Die Rechnung musste bis Freitag bezahlt werden.", "الفاتورة كان لازم تتدفع قبل الجمعة"]
+  ]},
+  { "type": "note", "text": "خد بالك من حاجتين: (١) في الـ Perfekt بنقول `worden` مش `geworden` لما يكون Passiv. (٢) مع الـ modal الفعل `werden` بيروح آخر الجملة في صيغة المصدر: muss ... bezahlt werden." },
+  { "type": "h", "text": "werden في الحاضر والماضي" },
+  { "type": "table", "head": ["الضمير", "Präsens", "Präteritum"], "rows": [
+   ["ich", "werde", "wurde"],
+   ["du", "wirst", "wurdest"],
+   ["er/sie/es", "wird", "wurde"],
+   ["wir", "werden", "wurden"],
+   ["ihr", "werdet", "wurdet"],
+   ["sie/Sie", "werden", "wurden"]
+  ]},
+  { "type": "h", "text": "أمثلة من الشغل" },
+  { "type": "ex", "items": [
+   ["Die E-Mails werden jeden Morgen gelesen.", "الإيميلات بتتقري كل صباح. (جمع ← werden)"],
+   ["Der Kunde wird morgen angerufen.", "العميل هيتكلم بالتليفون بكرة. (الفعل المنفصل بيتجمع: angerufen)"],
+   ["Der Vertrag wurde von dem Chef unterschrieben.", "العقد اتوقّع من المدير. (von + dativ للشخص اللي عمل الفعل)"],
+   ["Das Problem wurde durch ein neues Programm gelöst.", "المشكلة اتحلت ببرنامج جديد. (durch + akkusativ للوسيلة)"],
+   ["Das Formular musste ausgefüllt werden.", "الاستمارة كان لازم تتملا. (modal في الماضي + werden في الآخر)"],
+   ["Hier wird nicht geraucht.", "ممنوع التدخين هنا. (من غير فاعل خالص)"],
+   ["In der Firma wird viel gearbeitet.", "في الشركة فيه شغل كتير. (جملة من غير فاعل، شائعة جدًا)"]
+  ]},
+  { "type": "h", "text": "إمتى أستخدمه؟" },
+  { "type": "p", "text": "لما الفاعل مجهول أو مش مهم أو واضح من السياق. (حد سرق العربية) مش عارف مين ← `Das Auto wurde gestohlen.` وفي التقارير والإجراءات الرسمية الـ Passiv هو الأساس: `Die Ware wird am Montag geliefert.` وده أسلوب الإيميلات الرسمية اللي هتحتاجه في B1." },
+  { "type": "note", "text": "مش كل فعل بيتحول لـ Passiv. الأفعال اللي ملهاش مفعول مباشر (زي schlafen, kommen) مبتتعملش Passiv عادي. الأفعال اللي بتاخد مفعول مباشر (lesen, bezahlen, liefern, reparieren) هي اللي بتشتغل." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Die Rechnung ___ morgen bezahlt.", "options": [{ "text": "wird" }, { "text": "werden" }, { "text": "ist" }, { "text": "wurde" }], "answer": 0, "explain": "Präsens Passiv: wird + Partizip II. الفاعل Die Rechnung مفرد ← wird." },
+  { "q": "أكمل: Das Formular ___ gestern ausgefüllt.", "options": [{ "text": "wird" }, { "text": "wurde" }, { "text": "worden" }, { "text": "werden" }], "answer": 1, "explain": "gestern ← الماضي، فـ wurde. Präsens wäre wird." },
+  { "q": "إيه الصح في الـ Perfekt Passiv؟", "options": [{ "text": "Das Haus ist gebaut geworden." }, { "text": "Das Haus ist gebaut worden." }, { "text": "Das Haus hat gebaut worden." }, { "text": "Das Haus wurde gebaut worden." }], "answer": 1, "explain": "Passiv في الـ Perfekt بيستخدم worden مش geworden: ist gebaut worden." },
+  { "q": "أكمل: Die E-Mails ___ jeden Morgen gelesen.", "options": [{ "text": "wird" }, { "text": "werden" }, { "text": "wurde" }, { "text": "ist" }], "answer": 1, "explain": "الفاعل جمع (Die E-Mails) ← werden." },
+  { "q": "أكمل: Die Rechnung muss bis Freitag bezahlt ___.", "options": [{ "text": "wird" }, { "text": "werden" }, { "text": "worden" }, { "text": "wurde" }], "answer": 1, "explain": "مع modal، الفعل werden بيروح آخر الجملة في صيغة المصدر: bezahlt werden." },
+  { "q": "الوكيل في الجملة الـ Passiv بييجي بعد:", "options": [{ "text": "für" }, { "text": "von + dativ للشخص" }, { "text": "mit + akkusativ" }, { "text": "an + dativ" }], "answer": 1, "explain": "von + Dativ للشخص اللي عمل الفعل، وdurch + Akkusativ للوسيلة أو السبب." }
+ ],
+ "exercises": [
+  { "task": "حوّل للـ Passiv: (1) Der Techniker repariert den Drucker. (2) Man liest die Berichte jeden Tag. (3) Wir müssen das Formular ausfüllen.", "hint": "المفعول بيبقى فاعل الجملة الجديدة، والفعل في الآخر.", "code": "Der Drucker wird (von dem Techniker) repariert. · Die Berichte werden jeden Tag gelesen. · Das Formular muss ausgefüllt werden.", "why": "التمرين ده بيغطي التلات حالات: فاعل معروف، man، وmodal." },
+  { "task": "اكتب ٣ جمل Passiv عن شغل مكتبي حقيقي: إيميلات بتتبعت، اجتماعات بتتعمل، طلبات بتتوصل.", "hint": "wird / werden + Partizip II، وممكن تضيف von + الشخص لو مهم.", "code": "Die Bestellungen werden jeden Tag geprüft. Die Rechnungen werden am Monatsende geschickt. Die neuen Mitarbeiter werden von dem Chef eingearbeitet.", "why": "الـ Passiv هو لغة التقارير والإجراءات، ومن أكتر الحاجات اللي هتكتبها في شغل حقيقي." }
+ ]
+},
+{
+ "id": "b1-prep-1",
+ "level": "B1",
+ "skill": "core",
+ "nav": "أفعال بحروف جر + worauf/da-",
+ "title": "🧩 الأفعال اللي بتحتاج حرف جر: warten auf, denken an",
+ "subtitle": "وإزاي تسأل worauf؟ وتجاوب darauf",
+ "blocks": [
+  { "type": "p", "text": "في الألماني فيه أفعال مش بتكفي لوحدها، لازم معاها حرف جر معين، والحرف ده هو اللي بيحدد الحالة. `warten` لوحدها مش كفاية، لازم `warten auf` + Akkusativ. والمشكلة إن الحرف مش مترجم من العربي: بتقول (مستني القطر) و(بفكر فيك) و(خايف من الامتحان)، وكل واحد ليه حرف مختلف في الألماني. مفيش طريقة غير إنك تحفظ الفعل مع حرفه." },
+  { "type": "h", "text": "أفعال مهمة مع حروفها" },
+  { "type": "table", "head": ["الفعل", "المعنى", "مثال"], "rows": [
+   ["warten auf + Akk", "يستنى حاجة", "Ich warte auf den Bus."],
+   ["sich interessieren für + Akk", "يهتم بـ", "Ich interessiere mich für Marketing."],
+   ["denken an + Akk", "يفكر في", "Ich denke oft an meine Familie."],
+   ["sprechen über + Akk", "يتكلم عن", "Wir sprechen über das Projekt."],
+   ["sich freuen auf + Akk", "متشوق لحاجة جاية", "Ich freue mich auf das Wochenende."],
+   ["sich freuen über + Akk", "يفرح بحاجة حصلت", "Ich freue mich über das Geschenk."],
+   ["sich beschweren über + Akk", "يشتكي من", "Er beschwert sich über den Lärm."],
+   ["sich bewerben um + Akk", "يتقدم لوظيفة/منحة", "Ich bewerbe mich um die Stelle."],
+   ["sich kümmern um + Akk", "يهتم بأمر/شخص", "Sie kümmert sich um die Kunden."],
+   ["achten auf + Akk", "يراعي/ينتبه لـ", "Achten Sie auf die Preise."],
+   ["teilnehmen an + Dat", "يشارك في", "Ich nehme an dem Kurs teil."],
+   ["abhängen von + Dat", "يعتمد على", "Das hängt von dem Wetter ab."],
+   ["Angst haben vor + Dat", "خايف من", "Ich habe Angst vor der Prüfung."],
+   ["danken für + Akk", "يشكر على", "Ich danke dir für die Hilfe."],
+   ["sich erinnern an + Akk", "يفتكر", "Ich erinnere mich an den Termin."]
+  ]},
+  { "type": "note", "text": "لاحظ الفرق بين `sich freuen auf` و`sich freuen über`: الأول لحاجة لسه جاية (متشوق)، والتاني لحاجة حصلت خلاص (فرحان بيها). نفس الفعل، حرفين، معنيين مختلفين. ده مش تفصيلة صغيرة، دي حاجة بتتسأل في الامتحانات." },
+  { "type": "h", "text": "السؤال والجواب: worauf؟ و darauf" },
+  { "type": "p", "text": "لو عايز تسأل عن حاجة (مش شخص)، بتحط `wo(r)` + حرف الجر: `worauf`، `worüber`، `womit`، `wofür`. والجواب بيبقى `da(r)` + نفس الحرف: `darauf`، `darüber`، `damit`، `dafür`. الحرف الـ r بيتحط لو حرف الجر بيبدأ بمتحرك (wo-r-auf, da-r-auf) عشان النطق." },
+  { "type": "ex", "items": [
+   ["Worauf wartest du? — Ich warte auf den Bus.", "بتستنى إيه؟ — مستني الأتوبيس."],
+   ["Worauf wartest du? — Ich warte darauf.", "بتستنى إيه؟ — مستنيه. (بدل ما تعيد الاسم)"],
+   ["Wofür interessierst du dich? — Ich interessiere mich für Marketing.", "مهتم بإيه؟ — مهتم بالتسويق."],
+   ["Worüber sprecht ihr? — Wir sprechen über das Projekt.", "بتتكلموا عن إيه؟ — بنتكلم عن المشروع."],
+   ["Wovor hast du Angst? — Ich habe Angst vor der Prüfung.", "خايف من إيه؟ — خايف من الامتحان."],
+   ["Wovon hängt das ab? — Das hängt von dem Wetter ab.", "ده بيعتمد على إيه؟ — بيعتمد على الجو."],
+   ["Woran nimmst du teil? — Ich nehme an dem Kurs teil.", "بتشارك في إيه؟ — بشارك في الكورس."]
+  ]},
+  { "type": "h", "text": "ولو السؤال عن شخص؟" },
+  { "type": "p", "text": "قاعدة سهلة: الحاجة ← wo(r) + حرف. الشخص ← حرف + ضمير. يعني `Auf wen wartest du?` (بتستنى مين؟) و`Ich warte auf ihn.` (مستنيه). مش `worauf` مع الأشخاص، ومش `auf wen` مع الأشياء." },
+  { "type": "note", "text": "لما الجواب بيبقى جملة كاملة (dass/weil)، بتستخدم `da(r)` برضه: `Ich freue mich darauf, dass du kommst.` و`Ich habe Angst davor, dass ich die Prüfung nicht schaffe.` التركيب ده بيظهر كتير في B1." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Ich warte ___ den Bus.", "options": [{ "text": "für" }, { "text": "auf" }, { "text": "an" }, { "text": "von" }], "answer": 1, "explain": "warten auf + Akkusativ: Ich warte auf den Bus." },
+  { "q": "إزاي تسأل (بتستنى إيه) عن حاجة؟", "options": [{ "text": "Auf was wartest du?" }, { "text": "Worauf wartest du?" }, { "text": "Wofür wartest du?" }, { "text": "Wen wartest du?" }], "answer": 1, "explain": "للحاجات: wo + حرف الجر ← worauf. (Auf was مسموعة في الكلام العامي بس مش الفصحى.)" },
+  { "q": "أكمل: Ich interessiere mich ___ Marketing.", "options": [{ "text": "auf" }, { "text": "über" }, { "text": "für" }, { "text": "an" }], "answer": 2, "explain": "sich interessieren für + Akkusativ." },
+  { "q": "(متشوق للويك إند) بالألماني؟", "options": [{ "text": "Ich freue mich über das Wochenende." }, { "text": "Ich freue mich auf das Wochenende." }, { "text": "Ich freue mich für das Wochenende." }, { "text": "Ich freue mich an das Wochenende." }], "answer": 1, "explain": "حاجة جاية ← auf. حاجة حصلت خلاص ← über." },
+  { "q": "أكمل: Ich habe Angst ___ der Prüfung.", "options": [{ "text": "von" }, { "text": "vor" }, { "text": "für" }, { "text": "über" }], "answer": 1, "explain": "Angst haben vor + Dativ: vor der Prüfung." },
+  { "q": "أكمل: Das hängt ___ Wetter ab.", "options": [{ "text": "auf das" }, { "text": "von dem" }, { "text": "an das" }, { "text": "für das" }], "answer": 1, "explain": "abhängen von + Dativ: von dem Wetter (أو vom Wetter)." }
+ ],
+ "exercises": [
+  { "task": "جاوب على الأسئلة دي بجملة كاملة: (1) Worauf freust du dich? (2) Wofür interessierst du dich? (3) Wovor hast du Angst?", "hint": "كرر نفس حرف الجر اللي في السؤال في الجواب.", "code": "Ich freue mich auf die Ferien. · Ich interessiere mich für Computer. · Ich habe Angst vor der Prüfung.", "why": "القاعدة الذهبية: السؤال بيوريك حرف الجر، والجواب بيكرره. لو مسكت الحرف، الجواب بيمشي لوحده." },
+  { "task": "اكتب ٣ جمل عن شغلك فيهم ٣ أفعال من الجدول، وجملة رابعة تبدأ بـ Ich freue mich darauf, dass ...", "hint": "sich bewerben um / sich kümmern um / teilnehmen an / sich beschweren über.", "code": "Ich bewerbe mich um eine neue Stelle. Ich kümmere mich um die Kunden. Ich nehme an einem Kurs teil. Ich freue mich darauf, dass ich bald anfange.", "why": "التركيبات دي هي اللي بتخلي كلامك يبان طبيعي مش مترجم من العربي." }
+ ]
+},
+{
  "id": "b1-listen",
  "level": "B1",
  "skill": "listening",
