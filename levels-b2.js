@@ -53,6 +53,163 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b2-indir-1",
+ "level": "B2",
+ "skill": "core",
+ "nav": "الكلام المنقول: Konjunktiv I",
+ "title": "🗣️ الكلام المنقول: er sagte, er habe ...",
+ "subtitle": "إزاي تنقل كلام حد من غير ما تتبنى رأيه",
+ "blocks": [
+  { "type": "p", "text": "في الشغل هتنقل كلام ناس طول الوقت: (المدير قال إنه مش فاضي)، (العميل كتب إن البضاعة مجتش)، (الشركة أعلنت إنها بتوظف). لو نقلت الكلام بصيغة عادية، السامع مش هيعرف هو ده كلامك ولا كلامهم. الألماني بيحل ده بـ `Konjunktiv I`، وهي الصيغة الرسمية للكلام المنقول." },
+  { "type": "h", "text": "إزاي بتتكوّن؟" },
+  { "type": "p", "text": "بتاخد جذر الفعل + نهايات خاصة. أهم تلات أفعال في النقل: `sein` (يكون)، `haben` (عنده)، و`werden` (هيبقى/هيحصل)، لأنهم بيستخدموا كأفعال مساعدة في النقل." },
+  { "type": "table", "head": ["الضمير", "sein", "haben", "werden", "kommen"], "rows": [
+   ["ich", "sei", "habe", "werde", "komme"],
+   ["du", "seiest", "habest", "werdest", "kommest"],
+   ["er/sie/es", "sei", "habe", "werde", "komme"],
+   ["wir", "seien", "haben", "werden", "kommen"],
+   ["ihr", "seiet", "habet", "werdet", "kommet"],
+   ["sie/Sie", "seien", "haben", "werden", "kommen"]
+  ]},
+  { "type": "note", "text": "أهم ملاحظة عملية: في كتير من الصيغ الـ Konjunktiv I بيبقى شكله زي المضارع العادي (زي `sie kommen`). عشان السامع يفرّق، بنستخدم `Konjunktiv II` بدلًا منه: `Sie sagten, sie kämen später.` — مش `kommen`. القاعدة: لو الصيغة مش واضحة، خد اللي أوضح." },
+  { "type": "h", "text": "أمثلة من الشغل" },
+  { "type": "ex", "items": [
+   ["Der Chef sagt, er habe keine Zeit.", "المدير بيقول إنه مش فاضي. (habe مش hat)"],
+   ["Die Kollegin sagt, sie sei krank.", "الزميلة بتقول إنها عيانة. (sei مش ist)"],
+   ["Die Firma teilt mit, sie suche neue Mitarbeiter.", "الشركة بتعلن إنها بتدور على موظفين جدد."],
+   ["Der Kunde schrieb, er habe die Ware nicht erhalten.", "العميل كتب إنه مستلمش البضاعة."],
+   ["Es heißt, der Termin werde verschoben.", "بيقولوا إن الميعاد هيتأجل. (صيغة غير شخصية شائعة في الأخبار)"],
+   ["Der Chef sagte, die Besprechung finde um zehn Uhr statt.", "المدير قال إن الاجتماع هيبقى الساعة عشرة. (الفعل المنفصل: finde ... statt)"],
+   ["Sie sagten, sie kämen später.", "قالوا إنهم هييجوا بعدين. (kämen لأن kommen مش واضحة)"],
+   ["Er sagte, er werde sich darum kümmern.", "قال إنه هيتابع الموضوع."]
+  ]},
+  { "type": "h", "text": "النقل من غير فعل قول" },
+  { "type": "p", "text": "لو الكلام المنقول جاي في أول الجملة أو في تقرير، ممكن تستغنى عن (قال/كتب) وتستخدم الصيغة لوحدها: `Er habe keine Zeit, so der Chef.` أو في التقارير: `Der Zeuge gab an, er sei um acht Uhr zu Hause gewesen.` النبرة دي رسمية جدًا وبتاعت التقارير والمحاضر." },
+  { "type": "note", "text": "في الكلام اليومي الألمان بيروحوا للـ `dass` + المضارع أو الماضي العادي: `Er hat gesagt, dass er keine Zeit hat.` وده مش غلط. لكن في الإيميل الرسمي والتقرير، الـ Konjunktiv I هو اللي بيفرّق بين كلامك وكلام غيرك، وده اللي بيتقيّم في B2." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Der Chef sagt, er ___ keine Zeit.", "options": [{ "text": "hat" }, { "text": "habe" }, { "text": "hätte" }, { "text": "haben" }], "answer": 1, "explain": "الكلام المنقول: habe (Konjunktiv I). hätte ممكنة في الكلام العادي لكن الأصح في النقل habe." },
+  { "q": "أكمل: Die Kollegin sagt, sie ___ krank.", "options": [{ "text": "ist" }, { "text": "sei" }, { "text": "wäre" }, { "text": "sein" }], "answer": 1, "explain": "sein في Konjunktiv I مع sie = sei." },
+  { "q": "ليه بنقول (Sie sagten, sie kämen später) مش (kommen)؟", "options": [{ "text": "لأن kämen أسهل" }, { "text": "لأن kommen شكلها زي المضارع العادي، فبنستخدم Konjunktiv II للوضوح" }, { "text": "لأنها ماضي" }, { "text": "لأن sie جمع" }], "answer": 1, "explain": "قاعدة الوضوح: لو صيغة Konjunktiv I متطابقة مع المضارع، بناخد Konjunktiv II." },
+  { "q": "أكمل: Der Kunde schrieb, er ___ die Ware nicht erhalten.", "options": [{ "text": "hat" }, { "text": "habe" }, { "text": "hatte" }, { "text": "hätte" }], "answer": 1, "explain": "النقل بيستخدم habe + Partizip II للماضي: er habe ... erhalten." },
+  { "q": "أنهي جملة نقل صحيحة؟", "options": [{ "text": "Die Firma teilt mit, sie sucht neue Mitarbeiter." }, { "text": "Die Firma teilt mit, sie suche neue Mitarbeiter." }, { "text": "Die Firma teilt mit, sie suchen neue Mitarbeiter." }, { "text": "Die Firma teilt mit, sie zu suchen neue Mitarbeiter." }], "answer": 1, "explain": "في الإعلان الرسمي: sie suche (Konjunktiv I)." },
+  { "q": "إمتى بنستخدم Konjunktiv I؟", "options": [{ "text": "في الأمنيات" }, { "text": "في نقل كلام شخص تاني بشكل رسمي" }, { "text": "في الأوامر" }, { "text": "في الأسئلة" }], "answer": 1, "explain": "Konjunktiv I = الكلام المنقول. Konjunktiv II = الافتراض والطلبات المؤدبة." }
+ ],
+ "exercises": [
+  { "task": "انقل الجمل دي: (1) Der Chef: «Ich bin heute nicht im Büro.» (2) Die Kollegin: «Ich habe die E-Mail schon geschickt.» (3) Der Kunde: «Die Lieferung kommt morgen.»", "hint": "sein → sei، haben → habe، وبص على kommen لأنها مش واضحة في Konjunktiv I.", "code": "Der Chef sagt, er sei heute nicht im Büro. · Die Kollegin sagt, sie habe die E-Mail schon geschickt. · Der Kunde sagt, die Lieferung komme morgen.", "why": "النقل الرسمي ده هو أساس محاضر الاجتماعات وإيميلات المتابعة." },
+  { "task": "اكتب ٣ جمل نقل من شغل حقيقي أو دراسة، واحدة منهم بصيغة (es heißt) أو تقرير.", "hint": "es heißt, ... / Die Firma teilt mit, ... / Er gab an, ...", "code": "Es heißt, die Preise würden nächstes Jahr steigen. Die Firma teilt mit, sie suche einen Buchhalter. Der Kunde gab an, er habe die Rechnung bezahlt.", "why": "لما تنقل كلام حد بدقة، بتحمي نفسك: الكلام كلامه مش كلامك." }
+ ]
+},
+{
+ "id": "b2-passiv-2",
+ "level": "B2",
+ "skill": "core",
+ "nav": "المبني للمجهول ٢: الحالة والبدائل",
+ "title": "⚙️ المبني للمجهول ٢: ist geöffnet ولا wird geöffnet؟",
+ "subtitle": "Zustandspassiv، ومع الـ modal في الماضي، والبدائل اللي الألمان بيستخدموها",
+ "blocks": [
+  { "type": "p", "text": "في B1 خدت الـ Passiv العادي: `Das Fenster wird geöffnet` (الفعل بيحصل). في B2 فيه حاجتين مهمين: الفرق بين (بيتحصل) و(حاصل خلاص)، وإزاي تعمل Passiv مع modal في الماضي. وبعدهم البدائل اللي بتخلي كلامك ألمانى طبيعي مش مترجم." },
+  { "type": "h", "text": "Vorgangspassiv و Zustandspassiv" },
+  { "type": "table", "head": ["النوع", "الجملة", "المعنى"], "rows": [
+   ["Vorgangspassiv (الفعل بيحصل)", "Das Fenster wird geöffnet.", "الشباك بيتفتح (دلوقتي)"],
+   ["Zustandspassiv (النتيجة)", "Das Fenster ist geöffnet.", "الشباك مفتوح (النتيجة)"],
+   ["Vorgangspassiv", "Das Geschäft wird um acht geschlossen.", "المحل بيتقفل الساعة ٨"],
+   ["Zustandspassiv", "Das Geschäft ist geschlossen.", "المحل مقفول"]
+  ]},
+  { "type": "note", "text": "الفرق في الفعل المساعد: `werden` = العملية، `sein` = النتيجة. وده فرق مش شكلي: لو قلت `Das Geschäft ist geschlossen` ده معناه مقفول دلوقتي، ولو قلت `wird geschlossen` ده معناه هيقفل (أو بيتقفل دلوقتي)." },
+  { "type": "h", "text": "Passiv مع modal في الماضي" },
+  { "type": "ex", "items": [
+   ["Die Rechnung hätte gestern bezahlt werden müssen.", "الفاتورة كان المفروض تتدفع إمبارح. (hätte ... werden müssen في الآخر)"],
+   ["Die Aufgabe hätte bis Freitag erledigt werden müssen.", "المهمة كان لازم تخلص قبل الجمعة."],
+   ["Das Formular konnte nicht gefunden werden.", "الاستمارة مكانت تتلاقى. (konnte ... werden)"],
+   ["Der Termin musste verschoben werden.", "الميعاد كان لازم يتأجل."]
+  ]},
+  { "type": "note", "text": "شكل الفعل في الآخر: `werden` + المصدر التاني (Partizip II قبلها). الترتيب: hätte/musste + ... + Partizip II + werden + modal في صيغة المصدر. ده أكتر تركيب بيلخبط الناس في B2، وعشان كده بيتسأل في الامتحان." },
+  { "type": "h", "text": "البدائل اللي بتخلي كلامك طبيعي" },
+  { "type": "table", "head": ["البديل", "المثال", "المعنى"], "rows": [
+   ["sich lassen + مصدر", "Das lässt sich leicht erklären.", "ده سهل يتشرح"],
+   ["sein + zu + مصدر", "Das Formular ist bis Montag einzureichen.", "الاستمارة لازم تتقدم قبل الاتنين"],
+   ["صفة بـ -bar", "Das Problem ist lösbar.", "المشكلة قابلة للحل"],
+   ["sich + فعل", "Das Buch verkauft sich gut.", "الكتاب بيتباع كويس"]
+  ]},
+  { "type": "ex", "items": [
+   ["Die Miete ist bis zum dritten Werktag zu zahlen.", "الإيجار لازم يتدفع قبل تالت يوم عمل. (لغة العقود)"],
+   ["Das ist nicht zu übersehen.", "ده مش ممكن يتفوت."],
+   ["Der Fehler ist leicht zu beheben.", "الغلط سهل يتصلح."],
+   ["Die Ware lässt sich nicht mehr zurückgeben.", "البضاعة مش ممكن ترجع تاني."]
+  ]},
+  { "type": "note", "text": "امتى تستخدم إيه؟ في الإيميل الرسمي والعقود: `sein + zu` و`-bar` بيرفعوا مستوى النص. في الكلام: `sich lassen` أسهل وأكثر طبيعية. والـ Passiv العادي هو الأساس لما الفاعل مش مهم أصلًا." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Das Geschäft ___ geschlossen. (المحل مقفول دلوقتي)", "options": [{ "text": "wird" }, { "text": "ist" }, { "text": "hat" }, { "text": "werden" }], "answer": 1, "explain": "النتيجة (حالة) ← sein: ist geschlossen. wird geschlossen = بيتقفل." },
+  { "q": "أكمل: Die Rechnung hätte gestern bezahlt ___ ___.", "options": [{ "text": "worden sein" }, { "text": "werden müssen" }, { "text": "gemusst werden" }, { "text": "sein müssen" }], "answer": 1, "explain": "Passiv + modal في الماضي: hätte ... bezahlt werden müssen." },
+  { "q": "(ده سهل يتشرح) بالألماني؟", "options": [{ "text": "Das lässt sich leicht erklären." }, { "text": "Das lässt leicht erklären." }, { "text": "Das ist leicht erklären." }, { "text": "Das kann leicht erklären." }], "answer": 0, "explain": "sich lassen + مصدر: Das lässt sich erklären." },
+  { "q": "أكمل: Das Formular ist bis Montag ___.", "options": [{ "text": "einzureichen" }, { "text": "einreichen" }, { "text": "eingereicht" }, { "text": "zu einreichen" }], "answer": 0, "explain": "sein + zu + مصدر، والفعل المنفصل بيتجمع: einzureichen." },
+  { "q": "إيه الفرق بين (wird geöffnet) و(ist geöffnet)؟", "options": [{ "text": "مفيش فرق" }, { "text": "wird = العملية بتحصل، ist = النتيجة حاصلة" }, { "text": "ist = الماضي" }, { "text": "wird = الرسمي بس" }], "answer": 1, "explain": "Vorgangspassiv للعملية، Zustandspassiv للنتيجة." },
+  { "q": "أكمل: Der Fehler ist leicht ___.", "options": [{ "text": "beheben" }, { "text": "behebbar" }, { "text": "behoben" }, { "text": "zu beheben gewesen" }], "answer": 1, "explain": "صفة بـ -bar: behebbar = قابل للإصلاح." }
+ ],
+ "exercises": [
+  { "task": "حوّل: (1) Man muss die Rechnung bis Freitag bezahlen. (بـ Passiv + modal) (2) Man kann das Problem leicht lösen. (بـ -bar) (3) Man darf die Ware nicht zurückgeben. (بـ sich lassen)", "hint": "خد بالك من ترتيب الأفعال في الآخر.", "code": "Die Rechnung muss bis Freitag bezahlt werden. · Das Problem ist leicht lösbar. · Die Ware lässt sich nicht zurückgeben.", "why": "التلاتة دول بيعملوا نفس المعنى بثلاث نبرات مختلفة، وكل واحدة ليها مكانها." },
+  { "task": "اكتب ٣ جمل عن شغلك: حاجة ممنوعة، حاجة مطلوبة، وحاجة سهلة.", "hint": "ist ... zu / lässt sich / -bar.", "code": "Die E-Mails sind bis 17 Uhr zu beantworten. Das Archiv lässt sich nicht mehr öffnen. Die Zahlen sind leicht zu prüfen.", "why": "التراكيب دي هي اللي بتخلي الإيميل الرسمي يبان مكتوب بألماني حقيقي." }
+ ]
+},
+{
+ "id": "b2-konn-2",
+ "level": "B2",
+ "skill": "core",
+ "nav": "روابط B2: zwar ... aber و folglich",
+ "title": "🔗 روابط B2: zwar ... aber, folglich, dennoch",
+ "subtitle": "ربط الحجج في النقاش والكتابة الرسمية",
+ "blocks": [
+  { "type": "p", "text": "في B1 اتعلمت تربط السبب والنتيجة. في B2 المطلوب أكتر: تعرض جانبين وتوازن بينهم، وتستنتج، وتعترض بأدب، وكل ده بروابط محددة. الروابط دي هي الفرق بين نص بيقرا كنص طالب ونص بيقرا كلام محترف." },
+  { "type": "h", "text": "الموازنة: zwar ... aber / einerseits ... andererseits" },
+  { "type": "ex", "items": [
+   ["Die Wohnung ist zwar klein, aber sehr zentral.", "الشقة صغيرة (مع إنها)، بس مركزية جدًا."],
+   ["Einerseits ist der Job gut bezahlt, andererseits ist er sehr stressig.", "من ناحية الشغل مرتبه كويس، من ناحية تانية مرهق جدًا."],
+   ["Zwar habe ich wenig Zeit, aber ich helfe dir.", "مع إن وقتي قليل، هساعدك. (لاحظ: zwar في الأول ← الفعل بعدها)"]
+  ]},
+  { "type": "note", "text": "`zwar` مش رابط لوحده، لازم يقابله `aber` أو `jedoch`. و`einerseits ... andererseits` بيستخدموا للموازنة في المقال والمناقشة. الفعل بعد `einerseits` و`andererseits` بييجي تاني لأنهم في المكان الأول." },
+  { "type": "h", "text": "الاستنتاج: folglich / also / somit" },
+  { "type": "ex", "items": [
+   ["Die Preise sind gestiegen, folglich kaufen weniger Leute.", "الأسعار زادت، وبالتالي الناس بتشتري أقل."],
+   ["Er hat die Frist verpasst, somit ist die Bewerbung ungültig.", "فوّت الموعد، وبكده التقديم لاغي."],
+   ["Die Nachfrage ist hoch, also produzieren wir mehr.", "الطلب عالي، فبننتج أكتر."]
+  ]},
+  { "type": "h", "text": "التعارض والاعتراض: dennoch / im Gegenteil / allerdings" },
+  { "type": "ex", "items": [
+   ["Es regnete stark, dennoch gingen wir spazieren.", "كانت بتمطر جامد، ورغم كده خرجنا نتمشى."],
+   ["Das ist nicht billiger, im Gegenteil, es ist teurer.", "ده مش أرخص، بالعكس، ده أغلى."],
+   ["Das Angebot ist gut, allerdings nur bis Freitag gültig.", "العرض كويس، بس ساري لحد الجمعة بس."]
+  ]},
+  { "type": "h", "text": "الإضافة والسبب الإضافي: darüber hinaus / zumal / sodass" },
+  { "type": "table", "head": ["الرابط", "المعنى", "مكان الفعل", "مثال"], "rows": [
+   ["darüber hinaus", "وكمان / بالإضافة", "تاني عنصر", "Das Hotel ist zentral, darüber hinaus bietet es Frühstück."],
+   ["zumal", "خاصة إن", "آخر الجملة (تابع)", "Ich nehme den Bus, zumal ich kein Auto habe."],
+   ["sodass", "لدرجة إن / وبالتالي", "آخر الجملة (تابع)", "Er sprach leise, sodass niemand ihn verstand."],
+   ["dennoch", "رغم كده", "تاني عنصر", "Es war spät, dennoch blieb er."],
+   ["folglich", "وبالتالي", "تاني عنصر", "Die Kosten steigen, folglich erhöhen wir die Preise."]
+  ]},
+  { "type": "note", "text": "قاعدة الترتيب اللي بتحل كل حاجة: `sodass` و`zumal` و`weil` و`obwohl` روابط تابعة ← الفعل آخر الجملة. `darüber hinaus` و`dennoch` و`folglich` و`allerdings` ظروف ← الفعل تاني عنصر. و`aber` و`und` و`oder` حروف عادية ← الترتيب العادي." },
+  { "type": "ex", "items": [
+   ["Die Stelle ist attraktiv, zumal sie gut bezahlt ist.", "الوظيفة جاذبة، خاصة إن مرتبها كويس. (ist في الآخر)"],
+   ["Er hat viel gelernt, sodass er die Prüfung bestanden hat.", "ذاكر كتير لدرجة إنه نجح. (hat في الآخر)"],
+   ["Wir haben wenig Zeit, deshalb müssen wir uns beeilen.", "وقتنا قليل، عشان كده لازم نستعجل."]
+  ]}
+ ],
+ "quiz": [
+  { "q": "أكمل: Die Wohnung ist ___ klein, aber sehr zentral.", "options": [{ "text": "zwar" }, { "text": "dennoch" }, { "text": "folglich" }, { "text": "sodass" }], "answer": 0, "explain": "zwar ... aber = مع إن ... بس." },
+  { "q": "أكمل: Die Preise sind gestiegen, ___ kaufen weniger Leute.", "options": [{ "text": "sodass" }, { "text": "folglich" }, { "text": "zumal" }, { "text": "zwar" }], "answer": 1, "explain": "folglich = وبالتالي، والفعل بعدها تاني عنصر." },
+  { "q": "أكمل: Er sprach leise, ___ niemand ihn verstand.", "options": [{ "text": "folglich" }, { "text": "sodass" }, { "text": "dennoch" }, { "text": "allerdings" }], "answer": 1, "explain": "sodass تابع ← الفعل في الآخر: niemand ihn verstand." },
+  { "q": "أنهي جملة صح؟", "options": [{ "text": "Einerseits ist der Job gut, andererseits er ist stressig." }, { "text": "Einerseits ist der Job gut, andererseits ist er stressig." }, { "text": "Einerseits der Job ist gut, andererseits ist er stressig." }, { "text": "Einerseits ist gut der Job, andererseits stressig er ist." }], "answer": 1, "explain": "بعد einerseits/andererseits الفعل تاني: andererseits ist er stressig." },
+  { "q": "أكمل: Das Angebot ist gut, ___ nur bis Freitag gültig.", "options": [{ "text": "allerdings" }, { "text": "sodass" }, { "text": "zumal" }, { "text": "zwar" }], "answer": 0, "explain": "allerdings = بس/مع ذلك، وبتيجي في المكان الأول والفعل بعدها." },
+  { "q": "إيه الفرق بين (zumal) و(folglich)؟", "options": [{ "text": "مفيش فرق" }, { "text": "zumal تابع (فعل في الآخر) وfolglich ظرف (فعل تاني)" }, { "text": "folglich تابع" }, { "text": "zumal للماضي بس" }], "answer": 1, "explain": "الفرق في النوع ومكان الفعل، مش في المعنى بس." }
+ ],
+ "exercises": [
+  { "task": "اربط الجمل بالرابط المطلوب: (1) Das Hotel ist teuer. Es ist sehr gut. (zwar ... aber) (2) Die Kosten steigen. Wir erhöhen die Preise. (folglich) (3) Er war müde. Er arbeitete weiter. (dennoch)", "hint": "خد بالك من مكان الفعل بعد كل رابط.", "code": "Das Hotel ist zwar teuer, aber es ist sehr gut. · Die Kosten steigen, folglich erhöhen wir die Preise. · Er war müde, dennoch arbeitete er weiter.", "why": "التلاتة دول أساس أي فقرة حجج في B2." },
+  { "task": "اكتب فقرة ٤-٥ جمل عن قرار شغل (تقبل وظيفة ولا لأ) فيها zwar ... aber، einerseits ... andererseits، وخاتمة بـ folglich.", "hint": "اعرض الجانبين وبعدين استنتج.", "code": "Die Stelle ist zwar gut bezahlt, aber die Arbeitszeiten sind lang. Einerseits bekomme ich mehr Erfahrung, andererseits habe ich weniger Zeit für die Familie. Folglich muss ich die Bedingungen genau prüfen.", "why": "ده بالظبط هيكل الفقرة الحججية اللي بيتطلب في امتحان B2." }
+ ]
+},
+{
  "id": "b2-listen",
  "level": "B2",
  "skill": "listening",
