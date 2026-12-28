@@ -424,6 +424,10 @@ footer{position:relative;border-top:1px solid rgba(255,255,255,.08);padding-top:
 .spk-b:disabled{opacity:.4;cursor:default}
 .spk-rec{border-color:rgba(255,107,107,.45)}
 .spk-rec:hover:not(:disabled){border-color:var(--red)!important}
+
+/* keep the signup toast off the reading column */
+#iua-tst{top:auto!important;bottom:150px!important;left:auto!important;right:18px!important;max-width:min(300px,80vw)!important}
+@media(max-width:760px){#iua-tst{right:12px!important;bottom:96px!important;max-width:min(260px,82vw)!important}}
 </style>
 <script src="https://capwv.github.io/sql-from-zero/cert.js" data-slug="german-from-zero" data-course="German From Zero" defer onerror="var s=document.createElement('script');s.src='https://capwv.github.io/SAMS-Hub/cert.js';s.setAttribute('data-slug',this.getAttribute('data-slug'));s.setAttribute('data-course',this.getAttribute('data-course'));document.head.appendChild(s)"></script>
 
