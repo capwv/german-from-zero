@@ -206,6 +206,164 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "c2-wordplay",
+ "level": "C2",
+ "skill": "core",
+ "nav": "الظلال والالتباس",
+ "title": "الظلال الدلالية والكلمات الملتبسة",
+ "subtitle": "Konnotation، التلطيف (Euphemismus)، والكلمات اللي معناها بيتقلب",
+ "blocks": [
+  { "type": "p", "text": "كلمتان بنفس المعنى القاموسي ممكن تختلف تمامًا في الإحساس اللي بتنقله. الفرق ده اسمه Konnotation (الظل الدلالي)، وهو اللي بيميز كاتب C2: بيختار الكلمة اللي تناسب الموقف مش الكلمة اللي في القاموس بس." },
+  { "type": "h", "text": "أزواج بنفس المعنى وظل مختلف" },
+  { "type": "table", "head": ["الكلمة", "الظل الدلالي", "الاستخدام"], "rows": [
+   ["billig", "رخيص بنبرة سلبية (ممكن يعني رديء)", "Billige Schuhe halten nicht lange."],
+   ["günstig", "سعر مناسب، محايد", "Ein günstiger Tarif für Studenten."],
+   ["preiswert", "قيمته تستحق سعره (إيجابي)", "Ein preiswertes Angebot."],
+   ["schlank", "نحيف بشكل إيجابي/مرغوب", "Sie ist schlank und sportlich."],
+   ["dünn", "رفيع، محايد أو سلبي", "Das Papier ist zu dünn."],
+   ["mager", "هزيل/قليل، سلبي", "Ein mageres Ergebnis."],
+   ["Chef", "مدير، محايد في الكلام اليومي", "Mein Chef ist heute nicht da."],
+   ["Vorgesetzter", "الرئيس في العمل، رسمي/قانوني", "Bitte wenden Sie sich an Ihren Vorgesetzten."],
+   ["Boss", "نبرة دارجة أو ساخرة", "Der Boss hat entschieden."]
+  ]},
+  { "type": "h", "text": "التلطيف (Euphemismus)" },
+  { "type": "p", "text": "اللغة الرسمية والشركات بتخفف الكلام القاسي بأسماء ناعمة. في C2 لازم تفهم الاسم الناعم وتقدر تقول المعنى الحقيقي، وفي الكتابة الرسمية تعرف امتى تستخدمه وامتى تكون صريح." },
+  { "type": "ex", "items": [
+   ["Personalabbau / Freisetzung", "تسريح موظفين (حرفيًا: تقليل العمالة / إخلاء السبيل)"],
+   ["Sanierung", "إعادة هيكلة، وغالبًا معناها خفض تكاليف وتسريح"],
+   ["sozialverträglich", "تسريح تدريجي «بطريقة مقبولة اجتماعيًا»"],
+   ["Nullrunde", "صفر زيادة في الأجور"],
+   ["Kollateralschaden", "ضحايا مدنيون (تعبير عسكري مخفف)"],
+   ["Sondervermögen", "أموال خارج الموازنة (لتجنب سقف الدين)"]
+  ]},
+  { "type": "h", "text": "كلمات معناها بيتقلب حسب النبرة أو الجنس" },
+  { "type": "ex", "items": [
+   ["umfahren / umfahren", "يَلُف حول العائق (نبرة على um) — أو يدهس/يصطدم (نبرة على fahren). Ich umfahre das Hindernis. / Ich fahre das Hindernis um."],
+   ["übersetzen / übersetzen", "يترجم (غير منفصل) — أو يعبر بالمركب (منفصل: über-setzen). Er übersetzt den Text. / Sie setzen ans andere Ufer über."],
+   ["aufheben", "يرفع من الأرض — أو يحتفظ بالشيء — أو يلغي قرارًا. Heb den Schlüssel auf. / Das Urteil wurde aufgehoben."],
+   ["das Band / der Band / die Band", "الشريط (das) — المجلد (der) — الفرقة الموسيقية (die)"]
+  ]},
+  { "type": "note", "text": "قاعدة عملية: الكلمة الملتبسة بتتوضح من السياق أو من النبرة، وفي الكتابة لازم تسدّ اللبس بكلمة زايدة (das Hindernis umfahren مش umfahren لوحدها). والتلطيف في الإيميل الرسمي مقبول، لكن في التقرير اللي بيطلب قرار لازم تقول الرقم الحقيقي." }
+ ],
+ "quiz": [
+  { "q": "أنهي كلمة أظبطها في إعلان لسعر مناسب من غير نبرة سلبية؟", "options": [{ "text": "billig" }, { "text": "günstig" }, { "text": "mager" }, { "text": "dünn" }], "answer": 1, "explain": "günstig محايدة وإيجابية؛ billig بتوحي بالرداءة." },
+  { "q": "«Er hat einen mageren Erfolg erzielt» — الظل الدلالي هنا؟", "options": [{ "text": "نجاح كبير" }, { "text": "نجاح ضعيف/قليل" }, { "text": "نجاح مفاجئ" }, { "text": "فشل كامل" }], "answer": 1, "explain": "mager في النتائج معناها قليل/هزيل، مش كبير." },
+  { "q": "«Personalabbau» في لغة الشركات معناها الحقيقي؟", "options": [{ "text": "زيادة عدد الموظفين" }, { "text": "تسريح موظفين" }, { "text": "تدريب الموظفين" }, { "text": "تغيير المقر" }], "answer": 1, "explain": "تلطيف شائع لتسريح العمالة، وممكن تظهر كـ Freisetzung أو Sanierung." },
+  { "q": "«Ich fahre das Hindernis um» معناها؟", "options": [{ "text": "ألف حول العائق" }, { "text": "أصطدم بالعائق وأوقعه" }, { "text": "أتوقف قبل العائق" }, { "text": "أتجاوز العائق ببطء" }], "answer": 1, "explain": "الفعل المنفصل (umfahren) معناها الاصطدام؛ غير المنفصل (umfahren) معناها اللف حوله." },
+  { "q": "«Die Band» و«der Band» و«das Band» — الفرق؟", "options": [{ "text": "مفيش فرق" }, { "text": "الفرقة الموسيقية / المجلد / الشريط" }, { "text": "الشريط / الفرقة / المجلد" }, { "text": "كلهم بمعنى واحد حسب السياق" }], "answer": 1, "explain": "الجنس بيحدد المعنى: die Band فرقة، der Band مجلد، das Band شريط." },
+  { "q": "أنهي جملة تستخدم تلطيفًا؟", "options": [{ "text": "Wir entlassen 200 Mitarbeiter." }, { "text": "Wir bauen 200 Stellen ab." }, { "text": "Durch Sanierung werden 200 Stellen sozialverträglich abgebaut." }, { "text": "200 Leute fliegen raus." }], "answer": 2, "explain": "Sanierung + sozialverträglich + abbauen = تلطيف رسمي؛ الباقي صريح أو دارج." }
+ ],
+ "exercises": [
+  { "task": "اختار الكلمة المناسبة من الزوج، واشرح ليه.", "hint": "اسأل: الكلام لمين؟ إعلان، تقرير، ولا رسالة لصاحبك؟", "code": "1) Das Angebot ist wirklich ______ (billig / preiswert). → preiswert (قيمة مقابل السعر، نبرة إيجابية)\n2) Die Schuhe waren so ______, dass sie nach zwei Wochen kaputt waren. (billig / günstig) → billig (النبرة السلبية مطلوبة هنا)\n3) Bitte wenden Sie sich an Ihren ______ (Chef / Vorgesetzten). → Vorgesetzten (رسمي ومكتوب)\n4) Die Firma hat 300 Stellen ______ (abgebaut / freigesetzt). → freigesetzt (تلطيف رسمي في بيان صحفي)", "why": "نفس المعنى، لكن كل كلمة بتحدد علاقة الكاتب بالقارئ: تلطيف في البيان، صراحة في التحليل." },
+  { "task": "الجمل دي فيها كلمة ملتبسة. اكتب صيغة واضحة تمنع اللبس.", "hint": "ضيف المفعول أو غيّر ترتيب الفعل عشان المعنى يبان.", "code": "1) Er hat den Koffer aufgehoben. → Er hat den Koffer vom Boden aufgehoben. (رفعه) / Er hat den Koffer aufbewahrt. (احتفظ به)\n2) Sie hat den Text übersetzt. → واضحة (ترجمت)؛ لو المقصود العبور: Sie ist mit dem Boot übergesetzt.\n3) Das Urteil wurde aufgehoben. → Das Urteil wurde vom Gericht aufgehoben. (أُلغي)\n4) Er umfährt die Baustelle. → Er fährt um die Baustelle herum. (يلف حولها، والمعنى واضح)", "why": "الالتباس في الألماني بيتحل بزيادة كلمة أو تغيير التركيب، مش بتغيير الفعل نفسه." }
+ ]
+},
+{
+ "id": "c2-idioms-register",
+ "level": "C2",
+ "skill": "core",
+ "nav": "التعابير حسب السجل",
+ "title": "التعابير الاصطلاحية مرتبة حسب السجل",
+ "subtitle": "أي تعبير ينفع في مقال، وأي واحد ينفع في شات",
+ "blocks": [
+  { "type": "p", "text": "المشكلة في التعابير الاصطلاحية مش فهمها، هي إنك تحطها في المكان الصح. نفس التعبير ممكن يبان طبيعي في محادثة وبيبان متكلف أو قليل الأدب في إيميل رسمي. الترتيب هنا حسب السجل، ومع كل تعبير المعنى والاستخدام." },
+  { "type": "h", "text": "سجل راقٍ (gehoben / أدبي)" },
+  { "type": "ex", "items": [
+   ["das Zeitliche segnen", "يموت (فصيح أو ساخر خفيف) — استخدمه في نعي أو مقال، مش في تقرير"],
+   ["jemanden in die Schranken weisen", "يرد حدًا لحدوده — Der Vorsitzende wies den Redner in die Schranken."],
+   ["die Segel streichen", "يستسلم/ينسحب — Nach zwei Jahren strich die Firma die Segel."],
+   ["sein Licht unter den Scheffel stellen", "يخفي مواهبه وقيمته — Du musst dein Licht nicht unter den Scheffel stellen."],
+   ["jemandem einen Bärendienst erweisen", "يقدم له خدمة تضره — Mit dem Eingeständnis hast du dir einen Bärendienst erwiesen."],
+   ["etwas zu Grabe tragen", "يدفن فكرة أو مشروعًا — Damit wurde das Projekt zu Grabe getragen."]
+  ]},
+  { "type": "h", "text": "السجل المحايد (يصلح للعمل والدراسة)" },
+  { "type": "ex", "items": [
+   ["auf dem Laufenden bleiben / halten", "يبقى على علم — Wir halten Sie auf dem Laufenden."],
+   ["Bescheid geben", "يبلّغ — Bitte geben Sie uns bis Freitag Bescheid."],
+   ["in Frage stellen", "يشكك في — Die Zahlen stellen das Ergebnis in Frage."],
+   ["eine Rolle spielen", "يلعب دورًا — Die Kosten spielen hier eine zentrale Rolle."],
+   ["den Überblick behalten", "يحتفظ بالصورة الكاملة — Bei so vielen Projekten den Überblick zu behalten, ist schwer."],
+   ["Nägel mit Köpfen machen", "يحسم الأمر وينفذ — طابع عملي، مقبول في اجتماعات العمل"]
+  ]},
+  { "type": "h", "text": "السجل الدارج (مع الأصحاب، مش في العمل الرسمي)" },
+  { "type": "ex", "items": [
+   ["Bock haben (auf)", "نفسه في — Ich hab keinen Bock auf die Besprechung."],
+   ["auf die Nerven gehen", "يزعج — Der Lärm geht mir auf die Nerven."],
+   ["im Eimer sein", "خربان/منتهي — Mein Laptop ist im Eimer."],
+   ["keinen Plan haben", "مش عنده فكرة — Ich hab keinen Plan, wie das geht."],
+   ["auf dem Schlauch stehen", "مش فاهم خالص — Da stehe ich völlig auf dem Schlauch."],
+   ["rumhängen", "يتسكع/يقضي الوقت بلا هدف — Wir haben den ganzen Tag rumgehangen."]
+  ]},
+  { "type": "h", "text": "الفخ الشائع" },
+  { "type": "p", "text": "أشهر غلطة في C2: تعبير دارج في نص رسمي، أو تعبير فصيح في شات. الاتنين بيبعتوا رسالة غلط عن الكاتب: الأول بيبان قليل الاحتراف، والتاني بيبان متكلف أو ساخر من غير ما يقصد." },
+  { "type": "ex", "items": [
+   ["دارج في إيميل رسمي ✗", "Mein Laptop ist im Eimer, ich konnte nicht antworten."],
+   ["رسمي صح ✓", "Mein Rechner war defekt; deshalb konnte ich Ihnen nicht antworten."],
+   ["فصيح في شات مع صاحب ✗", "Ich gedenke, dein Angebot in Erwägung zu ziehen."],
+   ["طبيعي في شات ✓", "Klingt gut, ich überleg's mir."]
+  ]},
+  { "type": "note", "text": "قاعدة: التعبير الاصطلاحي بيقوّي النص لما يكون في نفس سجل النص. في المقال التحليلي استخدم المحايد والراقي، وفي الإيميل الرسمي المحايد فقط، وفي الشات أي حاجة. ولما تشك، اكتب المعنى الحرفي بدل التعبير: أوضح دايمًا." }
+ ],
+ "quiz": [
+  { "q": "أنهي تعبير يناسب نعيًا أو مقالًا أدبيًا؟", "options": [{ "text": "im Eimer sein" }, { "text": "das Zeitliche segnen" }, { "text": "keinen Bock haben" }, { "text": "rumhängen" }], "answer": 1, "explain": "das Zeitliche segnen تعبير فصيح لمعنى الموت، يناسب النعي والمقال." },
+  { "q": "«Du musst dein Licht nicht unter den Scheffel stellen» معناها؟", "options": [{ "text": "مش لازم تشتغل في الضلمة" }, { "text": "متخبيش مواهبك وقيمتك" }, { "text": "مش لازم تدفع كتير" }, { "text": "متتكلمش في الاجتماع" }], "answer": 1, "explain": "تعبير إنجيلي: لا تخفِ نورك. معناه لا تُخفِ ما تستحقه." },
+  { "q": "في إيميل رسمي لعميل، أنهي تعبير مقبول؟", "options": [{ "text": "Mein Laptop ist im Eimer." }, { "text": "Wir halten Sie auf dem Laufenden." }, { "text": "Ich hab null Bock." }, { "text": "Das Projekt ist im Eimer." }], "answer": 1, "explain": "auf dem Laufenden halten محايد ومهني، والباقي دارج." },
+  { "q": "«Da stehe ich auf dem Schlauch» معناها؟", "options": [{ "text": "أنا واقف على الخرطوم" }, { "text": "مش فاهم خالص" }, { "text": "أنا في مشكلة مالية" }, { "text": "أنا مستعجل" }], "answer": 1, "explain": "تعبير دارج معناه مش فاهم، ومناسبته الكلام اليومي مش التقرير." },
+  { "q": "«Jemandem einen Bärendienst erweisen» معناها؟", "options": [{ "text": "تقدم له خدمة كبيرة" }, { "text": "تقدم له خدمة تضره" }, { "text": "تطلب منه خدمة" }, { "text": "ترفض مساعدته" }], "answer": 1, "explain": "الخدمة اللي بتبان مساعدة ونتيجتها ضرر." },
+  { "q": "أنهي جملة فيها تعبير في السجل الغلط؟", "options": [{ "text": "Sehr geehrte Damen und Herren, mein Rechner war defekt." }, { "text": "Sehr geehrte Damen und Herren, mein Rechner ist im Eimer." }, { "text": "Wir geben Ihnen bis Freitag Bescheid." }, { "text": "Die Kosten spielen eine zentrale Rolle." }], "answer": 1, "explain": "im Eimer دارج جدًا لجملة رسمية مع عميل؛ الصيغة المهنية: war defekt." }
+ ],
+ "exercises": [
+  { "task": "رتّب التعابير دي في ثلاث مجموعات: راقٍ، محايد، دارج.", "hint": "اسأل: أقدر أقولها في اجتماع عمل مع عميل؟ ولا في مقال؟ ولا في شات بس؟", "code": "die Segel streichen (راقٍ)\nauf dem Laufenden bleiben (محايد)\nkeinen Plan haben (دارج)\nin die Schranken weisen (راقٍ)\nBescheid geben (محايد)\nBock haben (دارج)\netwas zu Grabe tragen (راقٍ)\nden Überblick behalten (محايد)\nauf die Nerven gehen (دارج)", "why": "التصنيف ده هو اللي بيخليك تختار بسرعة وقت الكتابة، بدل ما توقف تسأل نفسك كل مرة." },
+  { "task": "حوّل الجملتين الدارجتين لسجل رسمي، والجملة الفصيحة لسجل طبيعي.", "hint": "استبدل التعبير بمعناه الحرفي، وحافظ على نفس المعلومة.", "code": "1) Mein Laptop ist im Eimer, ich hab keinen Plan, wann ich weitermachen kann.\n→ Mein Rechner ist defekt; ich kann derzeit nicht sagen, wann ich weiterarbeiten kann.\n2) Der Typ geht mir tierisch auf die Nerven.\n→ Sein Verhalten empfinde ich als sehr störend.\n3) Ich gedenke, dein Angebot in Erwägung zu ziehen.\n→ Klingt gut, ich überleg's mir.", "why": "التحويل مش ترجمة كلمة بكلمة، هو استبدال التعبير بمعناه في سجل تاني مع الحفاظ على نفس المعلومة." }
+ ]
+},
+{
+ "id": "c2-connectors",
+ "level": "C2",
+ "skill": "core",
+ "nav": "روابط الأسلوب الرفيع",
+ "title": "روابط الأسلوب الرفيع في الجمل الطويلة",
+ "subtitle": "zumal، sofern، gleichwohl، nichtsdestotrotz، indes، insofern، mitnichten",
+ "blocks": [
+  { "type": "p", "text": "في C2 بتتحكم في الروابط (Konnektoren) اللي بتدي النص نبرة رفيعة، لكن كل واحد منها له وظيفة نحوية مختلفة: بعضها حرف ربط بيبعت الفعل للآخر (zumal، sofern)، وبعضها ظرف بياخد مكانه في الجملة (gleichwohl، indes، nichtsdestotrotz). الغلط في النوع ده بيكسر الجملة فورًا." },
+  { "type": "h", "text": "روابط بتبعث الفعل للآخر (subordinierend)" },
+  { "type": "table", "head": ["الرابط", "المعنى", "مثال"], "rows": [
+   ["zumal", "خصوصًا لأن / خاصة وأن", "Wir müssen handeln, zumal die Frist morgen abläuft."],
+   ["sofern", "بشرط أن / إن كان", "Sofern die Mittel bewilligt werden, beginnen wir im Mai."],
+   ["insofern (als)", "من هذه الناحية / بمعنى أن", "Das ist insofern problematisch, als die Kosten weiter steigen."],
+   ["es sei denn", "إلا إذا", "Wir starten pünktlich, es sei denn, es regnet."]
+  ]},
+  { "type": "h", "text": "روابط بتيجي ظرف في مكانها (adverbial)" },
+  { "type": "table", "head": ["الرابط", "المعنى", "مثال"], "rows": [
+   ["gleichwohl", "مع ذلك (راقٍ)", "Die Lage ist schwierig; gleichwohl bleiben wir optimistisch."],
+   ["nichtsdestotrotz", "مع ذلك (شائع، أسلوب راقٍ مصطنع أحيانًا)", "Es regnete; nichtsdestotrotz gingen wir spazieren."],
+   ["indes / indessen", "في الوقت نفسه / لكن", "Die Verhandlungen stocken; indes wächst der Druck."],
+   ["mitnichten", "بأي حال / أبدًا (فصيح أو ساخر)", "Das ist mitnichten der Fall."],
+   ["demgegenüber", "بالمقابل", "Die Kosten sinken; demgegenüber steigt der Aufwand."]
+  ]},
+  { "type": "h", "text": "المقارنة بالسجل العادي" },
+  { "type": "ex", "items": [
+   ["trotzdem (عادي) → gleichwohl (راقٍ)", "Trotzdem bleiben wir optimistisch. / Gleichwohl bleiben wir optimistisch."],
+   ["falls (عادي) → sofern (راقٍ)", "Falls die Mittel bewilligt werden, ... / Sofern die Mittel bewilligt werden, ..."],
+   ["denn (عادي) → zumal (راقٍ)", "Wir müssen handeln, denn die Frist läuft ab. / Wir müssen handeln, zumal die Frist morgen abläuft."],
+   ["nicht (عادي) → mitnichten (فصيح)", "Das ist nicht der Fall. / Das ist mitnichten der Fall."]
+  ]},
+  { "type": "note", "text": "قاعدة الوظيفة: بعد zumal وsofern الفعل بيروح لآخر الجملة. بعد gleichwohl وindes وnichtsdestotrotz الجملة عادية والفعل في المكان التاني (Gleichwohl bleiben wir ...). استخدم واحد أو اتنين منهم في النص كله، مش في كل جملة: التكرار بيخلي الأسلوب متكلف." }
+ ],
+ "quiz": [
+  { "q": "أنهي رابط بيبعت الفعل لآخر الجملة؟", "options": [{ "text": "gleichwohl" }, { "text": "zumal" }, { "text": "indes" }, { "text": "nichtsdestotrotz" }], "answer": 1, "explain": "zumal حرف ربط تابع، فالفعل بيتأخر: ..., zumal die Frist morgen abläuft." },
+  { "q": "«Sofern die Mittel bewilligt werden, beginnen wir im Mai» معناها؟", "options": [{ "text": "بما أن الميزانية اتوافقت، نبدأ في مايو" }, { "text": "بشرط الموافقة على الميزانية، نبدأ في مايو" }, { "text": "لو الميزانية اتلغت، نبدأ في مايو" }, { "text": "نبدأ في مايو بغض النظر عن الميزانية" }], "answer": 1, "explain": "sofern = بشرط أن، أقرب وأرفع من falls." },
+  { "q": "أنهي صيغة صحيحة لـ gleichwohl؟", "options": [{ "text": "Gleichwohl wir bleiben optimistisch." }, { "text": "Gleichwohl bleiben wir optimistisch." }, { "text": "Gleichwohl dass wir optimistisch bleiben." }, { "text": "Gleichwohl zu bleiben optimistisch." }], "answer": 1, "explain": "gleichwohl ظرف، فالفعل في المكان التاني بعده: Gleichwohl bleiben wir ..." },
+  { "q": "«Das ist mitnichten der Fall» معناها؟", "options": [{ "text": "ده مش الحالة أبدًا" }, { "text": "ده الحالة غالبًا" }, { "text": "ده ممكن يكون صح" }, { "text": "ده مش مهم" }], "answer": 0, "explain": "mitnichten = بأي حال/أبدًا، أسلوب فصيح لنفي قوي." },
+  { "q": "أنهي رابط أنسب: «Die Verhandlungen stocken; ___ wächst der Druck.»", "options": [{ "text": "zumal" }, { "text": "indes" }, { "text": "sofern" }, { "text": "es sei denn" }], "answer": 1, "explain": "indes = في الوقت نفسه/لكن، وبتيجي ظرف بعد الفاصلة المنقوطة." },
+  { "q": "«Wir müssen handeln, ___ die Frist morgen abläuft.» — الرابط الصح؟", "options": [{ "text": "gleichwohl" }, { "text": "zumal" }, { "text": "nichtsdestotrotz" }, { "text": "demgegenüber" }], "answer": 1, "explain": "المعنى هنا سبب مقوّي (خصوصًا لأن)، وده عمل zumal." }
+ ],
+ "exercises": [
+  { "task": "اختار الرابط المناسب من القائمة لكل فراغ: zumal / sofern / gleichwohl / indes / mitnichten.", "hint": "حدد الأول: سبب مقوّي؟ شرط؟ مع ذلك؟ في الوقت نفسه؟ نفي قوي؟", "code": "1) Wir verschieben den Termin, ______ zwei Teammitglieder krank sind. → zumal\n2) ______ die Unterlagen vollständig sind, können wir den Antrag bearbeiten. → Sofern\n3) Das Ergebnis war schwach; ______ war die Vorbereitung gründlich. → gleichwohl\n4) Die Preise steigen; ______ sinkt die Nachfrage. → indes\n5) Diese Behauptung ist ______ bewiesen. → mitnichten", "why": "كل رابط بيحمل وظيفة نحوية ومعنى مختلف؛ الاختيار الغلط بيكسر الجملة أو يغيّر المعنى." },
+  { "task": "حوّل الجملتين لسجل راقٍ باستخدام الروابط الرفيعة، من غير ما تغيّر المعنى.", "hint": "trotzdem → gleichwohl، falls → sofern، denn → zumal.", "code": "1) Trotzdem haben wir den Vertrag unterschrieben, weil die Frist kurz war.\n→ Gleichwohl haben wir den Vertrag unterschrieben, zumal die Frist kurz war.\n2) Falls die Prüfung bestanden wird, bekommt sie die Stelle. Trotzdem bleibt es unsicher.\n→ Sofern die Prüfung bestanden wird, erhält sie die Stelle; gleichwohl bleibt es unsicher.", "why": "التحويل بيغيّر النبرة مش المعلومة: gleichwohl بدل trotzdem، sofern بدل falls، zumal بدل weil في سياق السبب المقوّي." }
+ ]
+},
+{
  "id": "c2-listen",
  "level": "C2",
  "skill": "listening",
