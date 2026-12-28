@@ -369,6 +369,74 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b2-wort-1",
+ "level": "B2",
+ "skill": "core",
+ "nav": "بناء الكلمة: Wortbildung",
+ "title": "🧩 بناء الكلمة: خمّن معنى أي كلمة جديدة",
+ "subtitle": "السوابق واللواحق والكلمات المركبة",
+ "blocks": [
+  { "type": "p", "text": "في B2 بتقابل كلمات مقطعتش قبل كده، ومش هتفتح القاموس كل مرة. الحل: الألماني بيبني كلماته من قطع صغيرة، ولو عرفت القطع تقدر تخمّن المعنى. الدرس ده بيديك القطع اللي هتقابلك في الشغل والقراءة." },
+  { "type": "h", "text": "أسماء من أفعال: -ung" },
+  { "type": "table", "head": ["الفعل", "الاسم", "المعنى"], "rows": [
+   ["entscheiden", "die Entscheidung", "القرار"],
+   ["prüfen", "die Prüfung", "المراجعة/الاختبار"],
+   ["liefern", "die Lieferung", "التوصيل"],
+   ["bewerben (sich)", "die Bewerbung", "التقديم"],
+   ["zahlen", "die Zahlung", "الدفع"],
+   ["ausbilden", "die Ausbildung", "التدريب/التعليم المهني"]
+  ]},
+  { "type": "note", "text": "كل اسم بـ -ung مؤنث (die). ودي هدية: أول ما تشوف -ung اعرف إنها مؤنث من غير ما تحفظ." },
+  { "type": "h", "text": "أسماء من صفات: -heit و -keit" },
+  { "type": "table", "head": ["الصفة", "الاسم", "المعنى"], "rows": [
+   ["frei", "die Freiheit", "الحرية"],
+   ["sicher", "die Sicherheit", "الأمان"],
+   ["möglich", "die Möglichkeit", "الإمكانية"],
+   ["schwierig", "die Schwierigkeit", "الصعوبة"],
+   ["fähig", "die Fähigkeit", "القدرة"]
+  ]},
+  { "type": "note", "text": "-heit و -keit كمان مؤنث دايمًا. و-keit بتيجي غالبًا بعد -ig أو -lich: möglich → Möglichkeit، freundlich → Freundlichkeit. و-heit بعد صفات تانية: frei → Freiheit." },
+  { "type": "h", "text": "لواحق تانية مهمة" },
+  { "type": "list", "items": [
+   "`-nis`: das Ergebnis (النتيجة)، die Kenntnis (المعرفة). خد بالك: النهاية دي ممكن تبقى محايدة أو مؤنث، فاتعلم الكلمة كاملة.",
+   "`-tum`: das Wachstum (النمو)، der Reichtum (الثروة).",
+   "`-bar` (صفة): machbar (ممكن)، lesbar (مقروء)، kündbar (قابل للإلغاء).",
+   "`-los` (صفة): arbeitslos (من غير شغل)، hoffnungslos (من غير أمل)، sinnlos (بلا معنى).",
+   "`-voll` (صفة): sinnvoll (منطقي/مفيد)، respektvoll (باحترام)، hoffnungsvoll (متفائل).",
+   "`un-` (نفي): unsicher، unmöglich، unklar، unpünktlich.",
+   "`miss-` (سلبية): das Missverständnis (سوء فهم)، missverstehen، der Misserfolg."
+  ]},
+  { "type": "h", "text": "الكلمات المركبة: الجنس من آخر جزء" },
+  { "type": "table", "head": ["التركيب", "القطع", "الجنس"], "rows": [
+   ["das Krankenhaus", "krank + Haus", "das (من Haus)"],
+   ["die Hausaufgabe", "Haus + Aufgabe", "die (من Aufgabe)"],
+   ["der Arbeitsplatz", "Arbeit + Platz", "der (من Platz)"],
+   ["die Rechnung + der Eingang = der Rechnungseingang", "Rechnung + Eingang", "der (من Eingang)"],
+   ["das Unternehmen", "unter + nehmen", "das (اسم من فعل)"]
+  ]},
+  { "type": "note", "text": "قاعدة الجنس في المركبات ذهبية: آخر جزء هو اللي بيحدد الجنس. `die Tür` + `das Haus` = `das Haustür`؟ لأ: `die Haustür` لأن Tür آخر جزء ومؤنث. جرب بنفسك على أي كلمة مركبة." },
+  { "type": "ex", "items": [
+   ["Die Entscheidung über die Bewerbung dauert zwei Wochen.", "القرار بخصوص التقديم بياخد أسبوعين."],
+   ["Die Lieferung ist möglich, aber die Zahlung muss vorher erfolgen.", "التوصيل ممكن، بس الدفع لازم يحصل الأول."],
+   ["Das Missverständnis ist geklärt.", "سوء الفهم اتحل."],
+   ["Die Stelle ist kündbar, aber die Frist beträgt drei Monate.", "الوظيفة قابلة للإلغاء، بس المهلة تلات شهور."],
+   ["Die Arbeitslosigkeit ist in dieser Region hoch.", "البطالة في المنطقة دي عالية."]
+  ]}
+ ],
+ "quiz": [
+  { "q": "إيه جنس الأسماء اللي نهايتها -ung؟", "options": [{ "text": "مذكر" }, { "text": "مؤنث" }, { "text": "محايد" }, { "text": "بيتغير" }], "answer": 1, "explain": "die Entscheidung, die Prüfung, die Lieferung — كلها مؤنث." },
+  { "q": "إيه الاسم من (möglich)؟", "options": [{ "text": "die Möglichkeit" }, { "text": "die Möglichheit" }, { "text": "der Möglichkeit" }, { "text": "das Möglichkeit" }], "answer": 0, "explain": "الصفات اللي نهايتها -ig بتاخد -keit: möglich → Möglichkeit." },
+  { "q": "إيه معنى (arbeitslos)؟", "options": [{ "text": "بيشتغل كتير" }, { "text": "من غير شغل" }, { "text": "شغل حر" }, { "text": "مدير شغل" }], "answer": 1, "explain": "-los = من غير: arbeitslos = عاطل." },
+  { "q": "إيه جنس (die Tür + das Haus)؟", "options": [{ "text": "das Haustür" }, { "text": "die Haustür" }, { "text": "der Haustür" }, { "text": "بيتغير" }], "answer": 1, "explain": "الجنس من آخر جزء: die Tür ← die Haustür." },
+  { "q": "إيه معنى السابقة (miss-)؟", "options": [{ "text": "تكرار" }, { "text": "سلبية أو خطأ" }, { "text": "نفي كامل" }, { "text": "مبالغة" }], "answer": 1, "explain": "Missverständnis = سوء فهم، Misserfolg = فشل." },
+  { "q": "إيه معنى (kündbar)؟", "options": [{ "text": "لازم تلغي" }, { "text": "قابل للإلغاء" }, { "text": "اتلغى خلاص" }, { "text": "مينفعش يتلغي" }], "answer": 1, "explain": "-bar = قابل لـ: kündbar = ممكن يتلغي." }
+ ],
+ "exercises": [
+  { "task": "كوّن الاسم من الأفعال دي: prüfen, liefern, bewerben, entscheiden — واكتب جملة واحدة بأحدهم.", "hint": "كلهن -ung ومؤنث.", "code": "die Prüfung, die Lieferung, die Bewerbung, die Entscheidung. مثال: Die Prüfung der Rechnung dauert einen Tag.", "why": "لو عرفت -ung، بتفتح لك عشرات الكلمات من غير قاموس." },
+  { "task": "خمّن معنى الكلمات دي من قطعها: unhöflich، sinnvoll، ergebnislos، der Rechnungseingang.", "hint": "un- نفي، -voll امتلاء، -los من غير، والمركب من آخر جزء.", "code": "unhöflich = غير مهذب · sinnvoll = منطقي/مفيد · ergebnislos = من غير نتيجة · der Rechnungseingang = استلام الفواتير (مذكر لأن Eingang مذكر)", "why": "ده تمرين التخمين اللي هتعمله تلقائيًا وإنت بتقرا في الشغل." }
+ ]
+},
+{
  "id": "b2-listen",
  "level": "B2",
  "skill": "listening",
@@ -443,6 +511,72 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b2-write-2",
+ "level": "B2",
+ "skill": "writing",
+ "nav": "كتابة: شكوى وإلغاء رسمي",
+ "title": "✍️ إيميل شكوى وإلغاء: Beschwerde و Kündigung",
+ "subtitle": "الرسالتين اللي بيفرقوا فيهم الشكل عن المحتوى",
+ "blocks": [
+  { "type": "p", "text": "في ألمانيا الشكوى المكتوبة هي اللي بتتحرك بيها الأمور، مش الزعيق على التليفون. والرسالتين اللي هتحتاجهم أكتر: شكوى (Beschwerde) وإلغاء عقد (Kündigung). الاتنين ليهم شكل واحد: حقيقة، اللي عملته، الطلب، المهلة." },
+  { "type": "h", "text": "الهيكل الرباعي" },
+  { "type": "list", "items": [
+   "`Betreff`: الموضوع وفيه رقم الطلب أو العقد: `Beschwerde über die Bestellung Nr. 12345`.",
+   "`Sachverhalt` (الحقيقة): إيه اللي حصل وإمتى، بأرقام وتواريخ.",
+   "`Was ich getan habe` (اللي عملته): اتصلت، بعتت، استنيت — بالمهل.",
+   "`Forderung` (الطلب) + `Frist` (المهلة): عايز إيه وبإمتى.",
+   "`Grußformel`: Mit freundlichen Grüßen + اسمك."
+  ]},
+  { "type": "h", "text": "نموذج شكوى" },
+  { "type": "p", "ltr": true, "text": "Betreff: Beschwerde über die Bestellung Nr. 12345" },
+  { "type": "p", "ltr": true, "text": "Sehr geehrte Damen und Herren," },
+  { "type": "p", "ltr": true, "text": "am 12. Dezember habe ich bei Ihnen einen Drucker bestellt (Bestellnummer 12345). Die Lieferung ist am 20. Dezember angekommen, aber das Gerät war beschädigt." },
+  { "type": "p", "ltr": true, "text": "Ich habe den Schaden sofort per E-Mail gemeldet und zwei Fotos geschickt. Bis heute habe ich keine Antwort erhalten." },
+  { "type": "p", "ltr": true, "text": "Ich bitte Sie daher, mir bis zum 5. Januar ein Ersatzgerät zu schicken oder den Kaufpreis zu erstatten." },
+  { "type": "p", "ltr": true, "text": "Mit freundlichen Grüßen" },
+  { "type": "p", "ltr": true, "text": "Ahmed Wael" },
+  { "type": "h", "text": "نموذج إلغاء عقد" },
+  { "type": "p", "ltr": true, "text": "Betreff: Kündigung meines Vertrags Nr. 6789" },
+  { "type": "p", "ltr": true, "text": "Sehr geehrte Damen und Herren," },
+  { "type": "p", "ltr": true, "text": "hiermit kündige ich meinen Vertrag (Nr. 6789) fristgerecht zum 31. März." },
+  { "type": "p", "ltr": true, "text": "Bitte bestätigen Sie mir die Kündigung bis zum 15. Januar schriftlich." },
+  { "type": "p", "ltr": true, "text": "Mit freundlichen Grüßen" },
+  { "type": "p", "ltr": true, "text": "Ahmed Wael" },
+  { "type": "h", "text": "Redemittel للشكوى" },
+  { "type": "ex", "items": [
+   ["Ich möchte mich über ... beschweren.", "عايز أشتكي من ..."],
+   ["Leider musste ich feststellen, dass ...", "للأسف اكتشفت إن ..."],
+   ["Bis heute habe ich keine Antwort erhalten.", "لحد النهارده مجاليش رد."],
+   ["Ich habe bereits zweimal telefoniert.", "كلمت مرتين قبل كده."],
+   ["Ich bitte Sie daher, ...", "عشان كده بطلب من حضرتك ..."],
+   ["Ich erwarte eine Antwort bis zum ...", "مستني رد قبل ..."],
+   ["Andernfalls sehe ich mich gezwungen, ...", "وإلا هضطر ..."]
+  ]},
+  { "type": "note", "text": "كلمة `hiermit` (بموجب هذا) في بداية الإلغاء مش زينة: هي اللي بتخلي الرسالة إلغاء رسمي معترف بيه. و`fristgerecht` معناها (في المواعيد المتفق عليها) — ولو مش متأكد من المهلة، اكتب `zum nächstmöglichen Termin` (في أقرب موعد ممكن)." },
+  { "type": "h", "text": "قائمة مراجعة قبل الإرسال" },
+  { "type": "list", "items": [
+   "الموضوع فيه رقم الطلب أو العقد؟",
+   "التواريخ والأرقام مكتوبة بالأرقام مش (من فترة)؟",
+   "الطلب واضح ومحدد بمهلة؟",
+   "كل الجمل بـ Sie مش du؟",
+   "الخاتمة Mit freundlichen Grüßen والاسم بعدها؟",
+   "مفيش زعيق ولا صفات شخصية عن الموظفين؟"
+  ]}
+ ],
+ "quiz": [
+  { "q": "إيه ترتيب الرسالة الرسمية الصح؟", "options": [{ "text": "طلب، حقيقة، خاتمة" }, { "text": "حقيقة، اللي عملته، الطلب، المهلة" }, { "text": "خاتمة، حقيقة، طلب" }, { "text": "زعيق، طلب" }], "answer": 1, "explain": "الهيكل الرباعي هو اللي بيخلي الشكوى بتتحل." },
+  { "q": "إيه الكلمة اللي بتبدأ بيها إلغاء عقد رسمي؟", "options": [{ "text": "Hallo" }, { "text": "Hiermit" }, { "text": "Vielleicht" }, { "text": "Ich will" }], "answer": 1, "explain": "hiermit kündige ich ... = بموجب هذا بلغي." },
+  { "q": "أكمل: Ich erwarte eine Antwort ___ 5. Januar.", "options": [{ "text": "bis zum" }, { "text": "bis der" }, { "text": "in den" }, { "text": "auf dem" }], "answer": 0, "explain": "bis zum 5. Januar = قبل 5 يناير." },
+  { "q": "(حتى الآن لم أتلق ردًا) بالألماني؟", "options": [{ "text": "Bis heute habe ich keine Antwort erhalten." }, { "text": "Bis heute ich habe keine Antwort." }, { "text": "Ich keine Antwort bis heute." }, { "text": "Keine Antwort ich habe." }], "answer": 0, "explain": "Bis heute في الأول ← الفعل تاني: habe ich ... erhalten." },
+  { "q": "إيه معنى (fristgerecht)؟", "options": [{ "text": "بسرعة" }, { "text": "في المواعيد المتفق عليها" }, { "text": "بعد المهلة" }, { "text": "بأي طريقة" }], "answer": 1, "explain": "fristgerecht = في الحد الزمني المتفق عليه." },
+  { "q": "إيه الغلط في شكوى فيها (Sie sind unfähig)?", "options": [{ "text": "مفيش غلط" }, { "text": "هجوم شخصي بيضعف موقفك وبيحوّل الشكوى لمشكلة" }, { "text": "طويلة" }, { "text": "محتاجة du" }], "answer": 1, "explain": "الشكوى الرسمية بتتكلم عن الوقائع والطلب، مش عن الأشخاص." }
+ ],
+ "exercises": [
+  { "task": "اكتب شكوى كاملة (٦-٨ جمل) عن منتج وصلك مكسور، بالهيكل الرباعي ومهلة واضحة.", "hint": "Betreff، Sachverhalt، ما فعلته، الطلب + المهلة.", "code": "Betreff: Beschwerde über die Bestellung Nr. 4711 — Sehr geehrte Damen und Herren, am 3. Januar habe ich bei Ihnen einen Laptop bestellt. Die Lieferung ist am 9. Januar angekommen, aber das Display war gebrochen. Ich habe den Schaden sofort gemeldet und Fotos geschickt. Bis heute habe ich keine Antwort erhalten. Ich bitte Sie daher, mir bis zum 25. Januar ein Ersatzgerät zu schicken. Mit freundlichen Grüßen, Ahmed Wael", "why": "ده نفس القالب اللي بيستخدم في الشغل الحقيقي، وبيتحل بيه ٨٠٪ من المشاكل." },
+  { "task": "اكتب إلغاء عقد اشتراك (٣-٤ جمل) بمهلة معقولة وطلب تأكيد كتابي.", "hint": "hiermit kündige ich ... zum ... / Bitte bestätigen Sie ...", "code": "Betreff: Kündigung meines Vertrags Nr. 5566 — Sehr geehrte Damen und Herren, hiermit kündige ich meinen Vertrag fristgerecht zum 30. Juni. Bitte bestätigen Sie mir die Kündigung bis zum 15. Mai schriftlich. Mit freundlichen Grüßen, Ahmed Wael", "why": "الإلغاء المكتوب هو اللي بيحميك قانونًا، والشفهي مش كفاية." }
+ ]
+},
+{
  "id": "b2-write",
  "level": "B2",
  "skill": "writing",
@@ -485,6 +619,61 @@ CURRICULUM.push(
  ],
  "exercises": [
   { "task": "اكتب مقدمة مقال عن موضوع (هل العمل عن بعد مستقبل الشغل؟) في ٣ جمل.", "hint": "In den letzten Jahren + Die Frage ist + Meiner Meinung nach.", "code": "In den letzten Jahren hat sich die Arbeitswelt stark verändert. Immer mehr Menschen arbeiten von zu Hause aus, und die Frage stellt sich: Ist das Homeoffice die Zukunft der Arbeit? Meiner Meinung nach hat diese Entwicklung sowohl Vorteile als auch Nachteile.", "why": "المقدمة الجاهزة دي تصلح لأي موضوع جدل في امتحان B2." }
+ ]
+},
+{
+ "id": "b2-speak-2",
+ "level": "B2",
+ "skill": "speaking",
+ "nav": "كلام: إدارة اجتماع ورأي",
+ "title": "🗣️ كلام: اجتماع، اعتراض، وخلاصة",
+ "subtitle": "إزاي تمسك رأيك من غير ما تخسر الناس",
+ "blocks": [
+  { "type": "p", "text": "في اجتماع ألماني، اللي بيسمعوا له هو اللي بيقدر يدخل في الكلام بجملة قصيرة، ويعترض بأدب، ويلخص في الآخر. الجمل دي مش كماليات: من غيرها بتفضل ساكت في الاجتماع حتى لو عندك أحسن رأي." },
+  { "type": "h", "text": "تدخل في الكلام" },
+  { "type": "speak", "items": [
+   { "en": "Darf ich kurz etwas dazu sagen?", "ar": "ممكن أقول حاجة بسرعة؟" },
+   { "en": "Ich möchte kurz auf einen Punkt eingehen.", "ar": "عايز أتكلم في نقطة بسرعة." },
+   { "en": "Dazu hätte ich eine Frage.", "ar": "عندي سؤال بخصوص ده." },
+   { "en": "Entschuldigung, wenn ich kurz unterbreche.", "ar": "لو سمحت، لو أقطع الكلام لحظة." }
+  ]},
+  { "type": "h", "text": "توافق وتعترض" },
+  { "type": "speak", "items": [
+   { "en": "Da stimme ich Ihnen voll zu.", "ar": "أنا متفق مع حضرتك تمامًا." },
+   { "en": "Das sehe ich genauso.", "ar": "أنا شايف نفس الحاجة." },
+   { "en": "Da bin ich anderer Meinung.", "ar": "أنا رأيي مختلف." },
+   { "en": "Das sehe ich etwas anders, und zwar weil ...", "ar": "أنا شايفها مختلفة شوية، والسبب إن ..." },
+   { "en": "Da haben Sie recht, aber man muss auch bedenken, dass ...", "ar": "حضرتك معاك حق، بس لازم ناخد في الاعتبار إن ..." }
+  ]},
+  { "type": "note", "text": "الاعتراض في الاجتماعات الألمانية بيبدأ باتفاق جزئي: `Da haben Sie recht, aber ...` أو `Das ist ein guter Punkt, allerdings ...`. الاعتراض المباشر (`Nein, das ist falsch`) بيقفل الحوار، حتى لو معاك حق." },
+  { "type": "h", "text": "تلخيص وقرار" },
+  { "type": "speak", "items": [
+   { "en": "Um es zusammenzufassen: ...", "ar": "عشان نلخص: ..." },
+   { "en": "Halten wir also fest, dass ...", "ar": "يبقى نثبت إن ..." },
+   { "en": "Können wir uns darauf einigen, dass ...?", "ar": "نتفق على إن ...؟" },
+   { "en": "Ich schlage vor, dass wir ...", "ar": "أنا أقترح إننا ..." },
+   { "en": "Wer übernimmt diesen Punkt?", "ar": "مين هيتولى النقطة دي؟" },
+   { "en": "Bis wann können wir damit rechnen?", "ar": "نجزها إمتى؟" }
+  ]},
+  { "type": "h", "text": "تمثيل موقف" },
+  { "type": "p", "text": "تخيل اجتماع عن تأخير التوصيل. المدير بيقول إن المشكلة في الموردين. إنت شايف إن المشكلة في الجدول الزمني. ادخل في الكلام، اعترض بأدب، اعرض رأيك بسبب، ولخص قرار. سجّل صوتك واسمع نفسك: هل الجمل مترابطة؟ هل استخدمت جملة اعتراض واحدة على الأقل بأدب؟" },
+  { "type": "ex", "items": [
+   ["Darf ich kurz etwas dazu sagen? Ich sehe das etwas anders, und zwar weil unser Zeitplan zu knapp ist.", "ممكن أقول حاجة؟ أنا شايفها مختلفة شوية، والسبب إن جدولنا ضيق جدًا."],
+   ["Da haben Sie recht, aber man muss auch bedenken, dass wir die Ware erst am Montag bekommen.", "حضرتك معاك حق، بس لازم ناخد في الاعتبار إننا بنستلم البضاعة الاتنين بس."],
+   ["Halten wir also fest: Wir prüfen den Zeitplan bis Freitag und informieren den Kunden.", "يبقى نثبت: نراجع الجدول قبل الجمعة ونبلغ العميل."]
+  ]}
+ ],
+ "quiz": [
+  { "q": "إزاي تدخل في الكلام بأدب؟", "options": [{ "text": "Hör mal!" }, { "text": "Darf ich kurz etwas dazu sagen?" }, { "text": "Ich rede jetzt." }, { "text": "Nein!" }], "answer": 1, "explain": "Darf ich kurz etwas dazu sagen = ممكن أقول حاجة بسرعة." },
+  { "q": "أنهي اعتراض مهذب؟", "options": [{ "text": "Das ist falsch!" }, { "text": "Da haben Sie recht, aber man muss auch bedenken, dass ..." }, { "text": "Unsinn!" }, { "text": "Sie verstehen nichts." }], "answer": 1, "explain": "الاعتراض بيبدأ باتفاق جزئي." },
+  { "q": "(خلاصة الكلام) بالألماني؟", "options": [{ "text": "Um es zusammenzufassen: ..." }, { "text": "Am Ende ich sage ..." }, { "text": "Fertig!" }, { "text": "Das war es." }], "answer": 0, "explain": "Um es zusammenzufassen = عشان نلخص." },
+  { "q": "أكمل: Halten wir also ___, dass wir bis Freitag prüfen.", "options": [{ "text": "fest" }, { "text": "auf" }, { "text": "an" }, { "text": "zu" }], "answer": 0, "explain": "festhalten = يثبت/يسجل: Halten wir fest, dass ..." },
+  { "q": "إزاي تسأل مين هيتولى مهمة؟", "options": [{ "text": "Wer macht das?" }, { "text": "Wer übernimmt diesen Punkt?" }, { "text": "Wann ist das?" }, { "text": "Was ist das?" }], "answer": 1, "explain": "übernehmen = يتولى. صيغة مهنية." },
+  { "q": "إزاي تسأل عن الموعد النهائي بأدب؟", "options": [{ "text": "Wann?" }, { "text": "Bis wann können wir damit rechnen?" }, { "text": "Schnell!" }, { "text": "Jetzt!" }], "answer": 1, "explain": "Bis wann können wir damit rechnen = نجزه إمتى." }
+ ],
+ "exercises": [
+  { "task": "سجّل صوتك في موقف: زميل بيقول إن المشروع خلص، وإنت شايف إن فيه نقط ناقصة. اعترض بأدب، اشرح السبب، واقترح خطوة.", "hint": "Da haben Sie recht, aber ... / Ich schlage vor, dass ...", "code": "Da haben Sie recht, aber zwei Punkte fehlen noch. Ich schlage vor, dass wir die Tests bis Mittwoch abschließen und dann berichten. Können wir uns darauf einigen?", "why": "ده الحوار اللي بيفرق بين موظف بيتكلم وموظف بيتجاهلوه." },
+  { "task": "اكتب ٥ جمل لاجتماع: تدخل، اعتراض، اقتراح، تلخيص، وقرار.", "hint": "Darf ich ... / Das sehe ich anders ... / Ich schlage vor ... / Halten wir fest ...", "code": "Darf ich kurz etwas dazu sagen? Das sehe ich etwas anders, weil die Daten noch nicht geprüft sind. Ich schlage vor, dass wir die Zahlen morgen früh besprechen. Um es zusammenzufassen: Wir warten auf die Prüfung. Halten wir also fest, dass wir uns am Montag wieder treffen.", "why": "الخمس جمل دول هما الحد الأدنى للمشاركة الفعالة في أي اجتماع." }
  ]
 },
 {
