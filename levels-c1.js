@@ -216,6 +216,161 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "c1-konj1-1",
+ "level": "C1",
+ "skill": "core",
+ "nav": "النقل العلمي: Konjunktiv I",
+ "title": "📰 النقل في التقارير والدراسات",
+ "subtitle": "إزاي تنقل نتائج دراسة من غير ما تتبناها",
+ "blocks": [
+  { "type": "p", "text": "في B2 خدت أساس الكلام المنقول. في C1 المشكلة مختلفة: بتقرا دراسة أو تقرير وعايز تنقل نتيجته من غير ما تقول إنها حقيقتك. الألماني الأكاديمي بيستخدم `Konjunktiv I` عشان يبعد نفسه عن الكلام: (الدراسة بتقول إن ...) مش (الحقيقة إن ...)." },
+  { "type": "h", "text": "أشكال سريعة للمراجعة" },
+  { "type": "table", "head": ["الفعل", "er/sie/es", "sie (جمع)"], "rows": [
+   ["sein", "sei", "seien"],
+   ["haben", "habe", "hätten (للوضوح)"],
+   ["werden", "werde", "würden (للوضوح)"],
+   ["können", "könne", "könnten (للوضوح)"],
+   ["steigen", "steige", "stiegen (للوضوح)"],
+   ["sich lassen", "lasse sich", "ließen sich (للوضوح)"]
+  ]},
+  { "type": "note", "text": "قاعدة الوضوح اللي اتعلمتها في B2 بتشتغل هنا أكتر: لو صيغة Konjunktiv I للجمع متطابقة مع المضارع (steigen, haben, werden, können)، بناخد Konjunktiv II (stiegen, hätten, würden, könnten) عشان القارئ يفرّق بين النقل والحقيقة." },
+  { "type": "h", "text": "أفعال وعبارات النقل في الدراسات" },
+  { "type": "table", "head": ["العبارة", "المعنى", "مثال"], "rows": [
+   ["Die Studie ergab, dass ...", "الدراسة أثبتت إن", "Die Studie ergab, dass die Nachfrage höher sei als erwartet."],
+   ["Der Bericht stellt fest, ...", "التقرير بيقرر إن", "Der Bericht stellt fest, die Zahlen seien gestiegen."],
+   ["Die Forscher betonen, ...", "الباحثون بيأكدوا إن", "Die Forscher betonen, die Ergebnisse ließen sich reproduzieren."],
+   ["Das Ministerium teilte mit, ...", "الوزارة أعلنت إن", "Das Ministerium teilte mit, es seien keine Mittel vorhanden."],
+   ["Es heißt, ...", "بيقولوا إن", "Es heißt, der Termin werde verschoben."],
+   ["Dem Bericht zufolge ...", "حسب التقرير", "Dem Bericht zufolge sei die Lage stabil."],
+   ["Laut Studie ...", "حسب الدراسة", "Laut Studie sind die Kosten gestiegen."]
+  ]},
+  { "type": "note", "text": "فرق مهم: `laut` و`zufolge` ممكن بعدهم مؤشر عادي (sind, ist)، لكن `dem Bericht zufolge` في الأكاديمي بيفضل بعده Konjunktiv I عشان النقل يبقى واضح. و`Es heißt` دايمًا Konjunktiv I." },
+  { "type": "h", "text": "النقل اللي مش بياخد Konjunktiv I" },
+  { "type": "ex", "items": [
+   ["Die Daten legen nahe, dass die Maßnahme wirksam ist.", "البيانات بتشير إن الإجراء فعّال. (legen nahe + مؤشر عادي)"],
+   ["Die Ergebnisse zeigen, dass die These zutrifft.", "النتائج بتوضح إن الفرضية صح. (zeigen + مؤشر)"],
+   ["Aus den Zahlen geht hervor, dass die Nachfrage saisonal schwankt.", "من الأرقام بيبان إن الطلب بيتغير موسميًا."]
+  ]},
+  { "type": "note", "text": "ليه؟ لأن الأفعال دي (zeigen, belegen, legen nahe, hervorgehen aus) بتقول إن النتيجة مؤكدة بالأدلة، مش منقولة عن حد. الـ Konjunktiv I للحاجات اللي جاية من مصدر، والأفعال دي بتقول إن المصدر هو الدليل نفسه." },
+  { "type": "ex", "items": [
+   ["Der Bericht stellt fest, die Zahl der Bewerbungen sei um 12 Prozent gestiegen.", "التقرير بيقرر إن عدد التقديمات زاد ١٢٪."],
+   ["Die Kommission betont, die Frist könne verlängert werden.", "اللجنة بتأكد إن المهلة ممكن تتمد."],
+   ["Es heißt, die Verhandlungen würden nächste Woche fortgesetzt.", "بيقولوا إن المفاوضات هتستمر الأسبوع الجاي."],
+   ["Dem Bericht zufolge seien die Kosten vor allem durch die Logistik gestiegen.", "حسب التقرير، التكاليف زادت أساسًا بسبب اللوجستيات."]
+  ]}
+ ],
+ "quiz": [
+  { "q": "أكمل: Der Bericht stellt fest, die Zahlen ___ gestiegen.", "options": [{ "text": "sind" }, { "text": "seien" }, { "text": "wären" }, { "text": "sein" }], "answer": 1, "explain": "نقل من مصدر ← Konjunktiv I: seien." },
+  { "q": "أكمل: Die Forscher betonen, die Ergebnisse ___ sich reproduzieren.", "options": [{ "text": "lassen" }, { "text": "ließen" }, { "text": "lassen würden" }, { "text": "gelassen" }], "answer": 1, "explain": "lassen في الجمع شكلها زي المضارع، فبناخد Konjunktiv II: ließen." },
+  { "q": "أكمل: Es ___, der Termin werde verschoben.", "options": [{ "text": "heißt" }, { "text": "sagt" }, { "text": "spricht" }, { "text": "meint" }], "answer": 0, "explain": "Es heißt = بيقولوا/يُقال، وبعدها Konjunktiv I." },
+  { "q": "أنهي عبارة بتاخد مؤشر عادي لأنها بتشير لدليل؟", "options": [{ "text": "Der Bericht stellt fest, ..." }, { "text": "Die Daten legen nahe, dass ..." }, { "text": "Es heißt, ..." }, { "text": "Dem Bericht zufolge ..." }], "answer": 1, "explain": "legen nahe + dass + مؤشر، لأن الدليل هو اللي بيثبت." },
+  { "q": "إيه معنى (Dem Bericht zufolge)?", "options": [{ "text": "بسبب التقرير" }, { "text": "حسب التقرير" }, { "text": "ضد التقرير" }, { "text": "بدون التقرير" }], "answer": 1, "explain": "zufolge = حسب/وفقًا لـ." },
+  { "q": "ليه بنستخدم Konjunktiv I في التقارير؟", "options": [{ "text": "لأنه أسهل" }, { "text": "عشان نبعد نفسنا عن الكلام ونبين إنه منقول" }, { "text": "لأنه أقدم" }, { "text": "لأنه رسمي بس" }], "answer": 1, "explain": "Konjunktiv I = مسافة من الكلام المنقول." }
+ ],
+ "exercises": [
+  { "task": "انقل الجمل دي بأسلوب تقرير: (1) «Die Kosten sind um 10 Prozent gestiegen», sagt der Bericht. (2) «Die Frist kann verlängert werden», betont die Kommission. (3) «Es gibt keine Mittel», teilte das Ministerium mit.", "hint": "sein/werden/können في Konjunktiv I، وخد بالك من الوضوح.", "code": "Der Bericht stellt fest, die Kosten seien um 10 Prozent gestiegen. · Die Kommission betont, die Frist könne verlängert werden. · Das Ministerium teilte mit, es gebe keine Mittel.", "why": "ده بالظبط أسلوب نقل النتائج في أي تقرير أو ورقة بحثية." },
+  { "task": "اكتب ٣ جمل من تقرير خيالي: جملة نقل بـ Konjunktiv I، جملة بدليل بمؤشر عادي، وجملة بـ es heißt.", "hint": "Der Bericht stellt fest / Die Daten zeigen / Es heißt.", "code": "Der Bericht stellt fest, die Nachfrage sei gestiegen. Die Daten zeigen, dass die Maßnahme wirkt. Es heißt, das Projekt werde verlängert.", "why": "التلاتة دول بيفرقوا بين (منقول) و(مُثبت) و(شائع) — وده الفرق بين تقرير محترف وتقرير ضعيف." }
+ ]
+},
+{
+ "id": "c1-np-1",
+ "level": "C1",
+ "skill": "core",
+ "nav": "المجموعة الاسمية الطويلة",
+ "title": "🧱 المجموعة الاسمية الطويلة: die von der Kommission beschlossenen Maßnahmen",
+ "subtitle": "إزاي تقرا وتكتب اسم وراه ٨ كلمات وصف",
+ "blocks": [
+  { "type": "p", "text": "أصعب حاجة في القراءة الأكاديمية الألمانية: اسم واحد وراه وصف طويل جدًا قبل ما تكمّل الجملة. `die in der letzten Woche von der Kommission beschlossenen Maßnahmen` — الاسم هو Maßnahmen، وكل اللي قبله وصف. لو مسكت الطريقة، القراءة بتفتح." },
+  { "type": "h", "text": "إزاي تفك التركيب" },
+  { "type": "list", "items": [
+   "اقرا من الآخر: الاسم الأساسي هو آخر كلمة.",
+   "بعد كده اطلع للوصف: الصفة (beschlossenen) + الفاعل (von der Kommission) + الزمن (in der letzten Woche).",
+   "حوّلها لجملة في دماغك: «Die Kommission hat in der letzten Woche Maßnahmen beschlossen.»",
+   "لو الاسم جاي بعد حرف جر، الحالة بتتحدد من الحرف: `wegen der in der letzten Woche beschlossenen Maßnahmen`."
+  ]},
+  { "type": "table", "head": ["التركيب المختصر", "الجملة الأصلية"], "rows": [
+   ["die von der Regierung angekündigte Reform", "Die Regierung hat die Reform angekündigt."],
+   ["der seit Jahren steigende Bedarf an Fachkräften", "Der Bedarf an Fachkräften steigt seit Jahren."],
+   ["die in der letzten Woche von der Kommission beschlossenen Maßnahmen", "Die Kommission hat in der letzten Woche Maßnahmen beschlossen."],
+   ["das von vielen kritisch bewertete Ergebnis", "Viele bewerten das Ergebnis kritisch."],
+   ["die nicht zu unterschätzende Bedeutung der Daten", "Die Bedeutung der Daten darf man nicht unterschätzen."]
+  ]},
+  { "type": "note", "text": "علامة الوصف الطويل: كلمات كتير قبل الاسم، وآخرهم صفة بنهاية. أول ما تشوف الشكل ده، اقرا الاسم الأول (الآخر في التركيب) وبعدين ارجع للباقي. متقراش من الشمال لليمين وإنت مستني معنى." },
+  { "type": "h", "text": "وإنت بتكتب: متكدّسش" },
+  { "type": "table", "head": ["مكتوب بشكل صعب", "أوضح"], "rows": [
+   ["Die Durchführung der Prüfung der Unterlagen der Bewerber durch die Personalabteilung", "Die Personalabteilung prüft die Unterlagen der Bewerber."],
+   ["Die Berücksichtigung der von den Kunden geäußerten Wünsche bei der Planung", "Bei der Planung berücksichtigen wir die Wünsche der Kunden."],
+   ["Die Notwendigkeit der Anpassung der Fristen an die neuen Bedingungen", "Die Fristen müssen an die neuen Bedingungen angepasst werden."]
+  ]},
+  { "type": "note", "text": "قاعدة عملية: لو الاسم معاه أكتر من إضافتين، اقطعه. النص الرسمي الجيد مش النص الأطول، هو النص اللي بيتقري مرة واحدة. الـ Nominalstil بيستخدم للدقة، مش عشان تخفي إنك مش متأكد." },
+  { "type": "ex", "items": [
+   ["Die in der Studie genannten Zahlen sind nicht vollständig.", "الأرقام المذكورة في الدراسة مش كاملة."],
+   ["Der von vielen erwartete Anstieg der Preise ist ausgeblieben.", "زيادة الأسعار اللي كتير كانوا مستنيينها مجتش."],
+   ["Die durch die neue Regelung entstandenen Kosten sind erheblich.", "التكاليف اللي ناتجة عن اللائحة الجديدة كبيرة."]
+  ]}
+ ],
+ "quiz": [
+  { "q": "إيه الاسم الأساسي في (die in der letzten Woche von der Kommission beschlossenen Maßnahmen)؟", "options": [{ "text": "Kommission" }, { "text": "Woche" }, { "text": "Maßnahmen" }, { "text": "beschlossenen" }], "answer": 2, "explain": "الاسم الأساسي آخر التركيب: Maßnahmen." },
+  { "q": "أكمل: die von der Regierung ___ Reform", "options": [{ "text": "angekündigte" }, { "text": "angekündigt" }, { "text": "ankündigende" }, { "text": "zu ankündigende" }], "answer": 0, "explain": "وصف بمفعول + نهاية الصفة: angekündigte." },
+  { "q": "إزاي تقرا التركيب الطويل صح؟", "options": [{ "text": "من الشمال لليمين" }, { "text": "الاسم الأول (آخر التركيب) وبعدين الوصف" }, { "text": "تتجاهله" }, { "text": "تقف عند أول كلمة" }], "answer": 1, "explain": "الاسم في الآخر، والوصف قبله." },
+  { "q": "أنهي جملة أوضح؟", "options": [{ "text": "Die Durchführung der Prüfung der Unterlagen der Bewerber durch die Personalabteilung" }, { "text": "Die Personalabteilung prüft die Unterlagen der Bewerber." }, { "text": "Die Notwendigkeit der Anpassung der Fristen" }, { "text": "Die Berücksichtigung der geäußerten Wünsche" }], "answer": 1, "explain": "جملة بفعل واضح أوضح من سلسلة إضافات." },
+  { "q": "أكمل: wegen der in der letzten Woche ___ Maßnahmen", "options": [{ "text": "beschlossenen" }, { "text": "beschlossene" }, { "text": "beschlossen" }, { "text": "beschließenden" }], "answer": 0, "explain": "wegen + Genitiv جمع ← -en: beschlossenen." },
+  { "q": "إيه علامة الوصف الطويل؟", "options": [{ "text": "كلمات كتير قبل الاسم وآخرهم صفة بنهاية" }, { "text": "فعل في الآخر" }, { "text": "حرف جر" }, { "text": "فاصلة" }], "answer": 0, "explain": "الشكل ده هو اللي بتحتاج تفككه." }
+ ],
+ "exercises": [
+  { "task": "حوّل للتركيب المختصر: (1) Die Kommission hat die Maßnahmen in der letzten Woche beschlossen. (2) Der Bedarf an Fachkräften steigt seit Jahren. (3) Viele bewerten das Ergebnis kritisch.", "hint": "الصفة من المفعول + الفاعل + الزمن قبل الاسم.", "code": "die in der letzten Woche von der Kommission beschlossenen Maßnahmen · der seit Jahren steigende Bedarf an Fachkräften · das von vielen kritisch bewertete Ergebnis", "why": "التحويل ده هو المهارة اللي بتخليك تقرا نصوص C1." },
+  { "task": "فكّ التركيب ده لجملة واضحة: Die Berücksichtigung der von den Kunden geäußerten Wünsche bei der Planung ist wichtig.", "hint": "مين بيعمل إيه؟ حوّلها لفعل.", "code": "Bei der Planung müssen wir die Wünsche der Kunden berücksichtigen. Das ist wichtig.", "why": "الكتابة الواضحة مش أقل رسمية، هي أقوى." }
+ ]
+},
+{
+ "id": "c1-text-1",
+ "level": "C1",
+ "skill": "core",
+ "nav": "بنية النص الحججي",
+ "title": "🧭 بنية النص الأكاديمي: مقدمة، حجة، خاتمة",
+ "subtitle": "الهيكل اللي بيخلي نصك يتقيّم كبحث مش كرأي",
+ "blocks": [
+  { "type": "p", "text": "في C1 مش المطلوب جمل صعبة، المطلوب نص له بنية. أي نص أكاديمي ألماني بيتحرك في تلات أجزاء: مقدمة بتحدد السؤال، جسم بيعرض حجة ودليل واعتراض، وخاتمة بتستنتج. لو البنية موجودة، النص بيتقري كنص باحث." },
+  { "type": "h", "text": "المقدمة: حدد السؤال" },
+  { "type": "ex", "items": [
+   ["In der folgenden Arbeit wird untersucht, ob flexible Arbeitszeiten die Produktivität erhöhen.", "في الشغل ده بنبحث إذا كانت ساعات العمل المرنة بتزود الإنتاجية."],
+   ["Angesichts der steigenden Kosten stellt sich die Frage, ob sich die Investition lohnt.", "في ظل زيادة التكاليف، السؤال هو إذا كان الاستثمار يستاهل."],
+   ["Ziel dieses Berichts ist es, die Ursachen der Verzögerung zu analysieren.", "هدف التقرير ده تحليل أسباب التأخير."]
+  ]},
+  { "type": "h", "text": "الجسم: ادعاء، دليل، اعتراض" },
+  { "type": "table", "head": ["الخطوة", "Redemittel"], "rows": [
+   ["ادعاء", "Zunächst ist festzuhalten, dass ... / Es spricht vieles dafür, dass ..."],
+   ["دليل", "Dies zeigt sich insbesondere daran, dass ... / Die Daten belegen, dass ..."],
+   ["اعتراض", "Zwar ..., jedoch ... / Allerdings ist zu bedenken, dass ..."],
+   ["رد", "Dieser Einwand ist berechtigt, greift aber zu kurz, weil ..."],
+   ["إضافة", "Darüber hinaus ist zu berücksichtigen, dass ..."]
+  ]},
+  { "type": "note", "text": "أهم خطوة في النص الأكاديمي هي الاعتراض: نص من غير اعتراض بيبان رأي شخصي. لما تكتب `Zwar ..., jedoch ...` وترد عليه، بتبين إنك شفت الجانب التاني ولسه مقتنع بموقفك." },
+  { "type": "h", "text": "الخاتمة: استنتاج مش تلخيص" },
+  { "type": "ex", "items": [
+   ["Zusammenfassend lässt sich sagen, dass die Maßnahme wirkt, aber nicht ausreicht.", "الخلاصة إن الإجراء فعّال، بس مش كفاية."],
+   ["Daraus folgt, dass die Frist verlängert werden muss.", "من ده بيترتب إن المهلة لازم تتمد."],
+   ["Abschließend sei darauf hingewiesen, dass weitere Daten nötig sind.", "في الختام نشير إلى إن فيه بيانات إضافية مطلوبة."]
+  ]},
+  { "type": "h", "text": "نموذج فقرة كاملة" },
+  { "type": "p", "ltr": true, "text": "Zunächst ist festzuhalten, dass flexible Arbeitszeiten die Zufriedenheit der Mitarbeiter erhöhen. Dies zeigt sich insbesondere daran, dass in Betrieben mit Gleitzeit weniger Mitarbeiter kündigen. Zwar ist zu bedenken, dass die Produktivität nicht automatisch steigt, jedoch greift dieser Einwand zu kurz, weil er die längere Verfügbarkeit der Teams nicht berücksichtigt. Darüber hinaus belegen Studien, dass gut geplante Flexibilität die Zahl der Krankheitstage senkt. Daraus folgt, dass flexible Modelle sinnvoll sind, sofern sie klar geregelt werden." },
+  { "type": "note", "text": "لاحظ ترتيب الفقرة: ادعاء ← دليل ← اعتراض ← رد ← دليل إضافي ← استنتاج. الفقرة دي فيها ٦ جمل بس، وبتقرا كبحث. وكل الجمل فيها روابط، ومفيش جملة واحدة (أنا شايف)." },
+  { "type": "note", "text": "أخطاء بتوقعك في C1: استخدام (ich denke) في نص أكاديمي، وخاتمة بتعيد الكلام من غير استنتاج، واعتراض من غير رد، وفقرة من غير رابط واحد. الأربعة دول هما اللي بينزلوا التقييم." }
+ ],
+ "quiz": [
+  { "q": "إيه وظيفة المقدمة في نص أكاديمي؟", "options": [{ "text": "تلخيص النتائج" }, { "text": "تحديد السؤال أو الهدف" }, { "text": "عرض الآراء" }, { "text": "الشكر" }], "answer": 1, "explain": "المقدمة بتحدد السؤال أو هدف العمل." },
+  { "q": "أكمل: ___ ist festzuhalten, dass die Maßnahme wirkt.", "options": [{ "text": "Zunächst" }, { "text": "Endlich" }, { "text": "Sofort" }, { "text": "Plötzlich" }], "answer": 0, "explain": "Zunächst ist festzuhalten = أول حاجة نثبتها." },
+  { "q": "إيه الخطوة اللي بتمنع النص إنه يبان رأي شخصي؟", "options": [{ "text": "المقدمة" }, { "text": "الاعتراض والرد عليه" }, { "text": "الخاتمة" }, { "text": "العنوان" }], "answer": 1, "explain": "Zwar ..., jedoch ... + الرد = نص متوازن." },
+  { "q": "أكمل: Daraus ___, dass die Frist verlängert werden muss.", "options": [{ "text": "folgt" }, { "text": "macht" }, { "text": "geht" }, { "text": "steht" }], "answer": 0, "explain": "Daraus folgt, dass = من ده بيترتب إن." },
+  { "q": "إيه الغلط في خاتمة بتعيد نفس الكلام؟", "options": [{ "text": "مفيش غلط" }, { "text": "مش استنتاج، وده بينزل التقييم" }, { "text": "طويلة" }, { "text": "محتاجة Konjunktiv" }], "answer": 1, "explain": "الخاتمة لازم تستنتج، مش تلخص." },
+  { "q": "أكمل: Abschließend sei darauf ___, dass weitere Daten nötig sind.", "options": [{ "text": "hingewiesen" }, { "text": "hinweisen" }, { "text": "hinweisend" }, { "text": "gewiesen" }], "answer": 0, "explain": "sei darauf hingewiesen = في الختام نشير إلى (Konjunktiv I)." }
+ ],
+ "exercises": [
+  { "task": "اكتب مقدمة ٣ جمل لموضوع (الشغل من البيت) بالسؤال والهدف.", "hint": "In der folgenden Arbeit wird untersucht, ob ... / Ziel ist es, ...", "code": "In der folgenden Arbeit wird untersucht, ob Homeoffice die Produktivität erhöht. Angesichts der steigenden Zahl flexibler Modelle ist die Frage aktuell. Ziel ist es, Vorteile und Risiken gegenüberzustellen.", "why": "المقدمة المحددة بتخلي القارئ يعرف إنت هتثبت إيه." },
+  { "task": "اكتب فقرة حججية كاملة (٥-٦ جمل) فيها ادعاء ودليل واعتراض ورد واستنتاج.", "hint": "Zunächst ... / Dies zeigt sich daran ... / Zwar ..., jedoch ... / Daraus folgt ...", "code": "Zunächst ist festzuhalten, dass Online-Kurse flexibel sind. Dies zeigt sich daran, dass Lernende selbst entscheiden, wann sie lernen. Zwar ist zu bedenken, dass der Kontakt fehlt, jedoch greift dieser Einwand zu kurz, weil digitale Gruppenarbeit den Austausch ermöglicht. Daraus folgt, dass Online-Kurse eine sinnvolle Ergänzung sind.", "why": "الفقرة دي هي الشكل اللي بيتقيّم في C1، وبتتكرر في أي بحث." }
+ ]
+},
+{
  "id": "c1-listen",
  "level": "C1",
  "skill": "listening",
