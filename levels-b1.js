@@ -620,7 +620,13 @@ CURRICULUM.push(
    "`Grußformel` (التوقيع): `Mit freundlichen Grüßen` وبعدها اسمك في سطر جديد."
   ]},
   { "type": "h", "text": "نموذج كامل" },
-  { "type": "p", "ltr": true, "text": "Betreff: Bewerbung als Buchhalter (m/w/d)\n\nSehr geehrte Frau Müller,\n\nmit großem Interesse habe ich Ihre Anzeige auf Ihrer Website gelesen. Ich bewerbe mich um die Stelle als Buchhalter in Ihrem Unternehmen.\n\nIch habe mein Studium der Buchhaltung an der Universität Assiut 2025 abgeschlossen. Seit einem Jahr arbeite ich als Junior-Buchhalter bei einer kleinen Firma, wo ich die monatlichen Abschlüsse vorbereite und die Rechnungen prüfe. Außerdem habe ich sehr gute Excel-Kenntnisse und arbeite täglich mit Pivot-Tabellen.\n\nIch arbeite genau, lerne schnell und arbeite gern im Team. Ich würde mich freuen, wenn Sie mir die Möglichkeit für ein Gespräch geben könnten.\n\nMit freundlichen Grüßen\nAhmed Wael" },
+  { "type": "p", "ltr": true, "text": "Betreff: Bewerbung als Buchhalter (m/w/d)" },
+  { "type": "p", "ltr": true, "text": "Sehr geehrte Frau Müller," },
+  { "type": "p", "ltr": true, "text": "mit großem Interesse habe ich Ihre Anzeige auf Ihrer Website gelesen. Ich bewerbe mich um die Stelle als Buchhalter in Ihrem Unternehmen." },
+  { "type": "p", "ltr": true, "text": "Ich habe mein Studium der Buchhaltung an der Universität Assiut 2025 abgeschlossen. Seit einem Jahr arbeite ich als Junior-Buchhalter bei einer kleinen Firma, wo ich die monatlichen Abschlüsse vorbereite und die Rechnungen prüfe. Außerdem habe ich sehr gute Excel-Kenntnisse und arbeite täglich mit Pivot-Tabellen." },
+  { "type": "p", "ltr": true, "text": "Ich arbeite genau, lerne schnell und arbeite gern im Team. Ich würde mich freuen, wenn Sie mir die Möglichkeit für ein Gespräch geben könnten." },
+  { "type": "p", "ltr": true, "text": "Mit freundlichen Grüßen" },
+  { "type": "p", "ltr": true, "text": "Ahmed Wael" },
   { "type": "p", "text": "لاحظ: كل جملة بتقول حاجة ملموسة. (أنا شغوف ومجتهد) مش بتضيف حاجة، لكن (بجهز الإقفالات الشهرية وبستخدم Pivot-Tabellen كل يوم) بتضيف. المدير بيقرأ الإيميل في ٣٠ ثانية، فعايز يشوف الخبرة في السطر الأول." },
   { "type": "h", "text": "أخطاء بتوقعك" },
   { "type": "list", "items": [
