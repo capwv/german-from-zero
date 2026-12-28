@@ -307,6 +307,171 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b1-inf-1",
+ "level": "B1",
+ "skill": "core",
+ "nav": "المصدر بـ zu: um ... zu",
+ "title": "🔁 المصدر مع zu: versuchen, ... zu machen",
+ "subtitle": "um ... zu و ohne ... zu و statt ... zu",
+ "blocks": [
+  { "type": "p", "text": "فيه أفعال في الألماني بتفتح الباب لفعل تاني في صيغة المصدر: (بحاول أتعلم) = Ich versuche zu lernen. الفعل التاني بييجي في آخر الجملة ومعاه `zu`: `Ich versuche, jeden Tag Deutsch zu lernen.` التركيب ده بيظهر في كل حتة في B1، وفي الإيميلات الرسمية بالذات." },
+  { "type": "h", "text": "أفعال بتاخد zu + مصدر" },
+  { "type": "table", "head": ["الفعل", "المعنى", "مثال"], "rows": [
+   ["versuchen", "يحاول", "Ich versuche, früher aufzustehen."],
+   ["vergessen", "ينسى", "Ich habe vergessen, dich anzurufen."],
+   ["hoffen", "يأمل", "Ich hoffe, die Prüfung zu bestehen."],
+   ["planen", "يخطط", "Wir planen, im Sommer zu reisen."],
+   ["vorhaben", "ناوي", "Ich habe vor, ein Auto zu kaufen."],
+   ["anfangen / aufhören", "يبدأ / يبطّل", "Er hat angefangen, Sport zu machen."],
+   ["es ist wichtig / schwierig", "من المهم / الصعب", "Es ist wichtig, die Rechnung zu bezahlen."],
+   ["Zeit haben / Lust haben", "عندك وقت / نفس", "Ich habe keine Zeit, heute einzukaufen."]
+  ]},
+  { "type": "note", "text": "قاعدة النطق والكتابة: الأفعال المنفصلة بيدخل `zu` بين السابقة والفعل: anrufen ← `anzurufen`، aufstehen ← `aufzustehen`، einkaufen ← `einzukaufen`. وبيتكتبوا كلمة واحدة." },
+  { "type": "h", "text": "الأفعال اللي مش بتاخد zu" },
+  { "type": "p", "text": "أفعال الـ modal (müssen, können, wollen, sollen, dürfen, mögen) بتاخد المصدر من غير zu: `Ich muss heute arbeiten` مش `zu arbeiten`. ونفس الحكاية مع lassen وsehen وhören: `Ich lasse mein Auto reparieren.`" },
+  { "type": "h", "text": "الهدف: um ... zu" },
+  { "type": "p", "text": "عايز تقول (بتعلم ألماني عشان أشتغل في ألمانيا)؟ استخدم `um ... zu`: `Ich lerne Deutsch, um in Deutschland zu arbeiten.` ولو الفاعل مختلف في الجملتين، لازم `damit` بجملة كاملة: `Ich lerne Deutsch, damit mein Vater stolz ist.`" },
+  { "type": "table", "head": ["التركيب", "المعنى", "مثال"], "rows": [
+   ["um ... zu", "عشان (نفس الفاعل)", "Ich lerne Deutsch, um in Deutschland zu arbeiten."],
+   ["damit", "عشان (فاعل مختلف)", "Ich lerne Deutsch, damit mein Vater stolz ist."],
+   ["ohne ... zu", "من غير ما", "Er ist gegangen, ohne sich zu verabschieden."],
+   ["statt ... zu", "بدل ما", "Sie hat ferngesehen, statt zu lernen."]
+  ]},
+  { "type": "h", "text": "أمثلة" },
+  { "type": "ex", "items": [
+   ["Ich versuche, jeden Tag Deutsch zu lernen.", "بحاول أتعلم ألماني كل يوم."],
+   ["Ich habe vergessen, dich anzurufen.", "نسيت أتصل بيك. (anrufen ← anzurufen)"],
+   ["Es ist wichtig, die Rechnung pünktlich zu bezahlen.", "من المهم تدفع الفاتورة في وقتها."],
+   ["Ich habe vor, im Sommer nach Berlin zu fahren.", "ناوي أسافر برلين في الصيف."],
+   ["Er hat mir angeboten, mir zu helfen.", "عرض عليّا إنه يساعدني."],
+   ["Ich lerne Deutsch, um in Deutschland zu arbeiten.", "بتعلم ألماني عشان أشتغل في ألمانيا."],
+   ["Sie hat Kaffee getrunken, statt Wasser zu trinken.", "شربت قهوة بدل ما تشرب مية."],
+   ["Er ist gegangen, ohne ein Wort zu sagen.", "مشي من غير ما يقول كلمة."],
+   ["Ich freue mich darauf, dich zu sehen.", "متشوق أشوفك."]
+  ]},
+  { "type": "note", "text": "الفاصلة: لو التركيب طويل (فيه تفاصيل زيادة)، بنحط فاصلة قبله. `Ich versuche, jeden Tag Deutsch zu lernen.` لكن لو قصير جدًا ممكن تستغنى عنها في الكلام البسيط. في الامتحان حطها، أأمن." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Ich habe vergessen, dich ___.", "options": [{ "text": "zu anrufen" }, { "text": "anzurufen" }, { "text": "anrufen zu" }, { "text": "gerufen" }], "answer": 1, "explain": "الفعل المنفصل: zu بيدخل بين السابقة والفعل ← anzurufen." },
+  { "q": "أكمل: Ich lerne Deutsch, ___ in Deutschland zu arbeiten.", "options": [{ "text": "damit" }, { "text": "um" }, { "text": "dass" }, { "text": "weil" }], "answer": 1, "explain": "الفاعل واحد (أنا) ← um ... zu. لو الفاعل مختلف، بنستخدم damit." },
+  { "q": "إمتى نستخدم damit بدل um ... zu؟", "options": [{ "text": "دايمًا" }, { "text": "لما الفاعل مختلف في الجملتين" }, { "text": "لما الفاعل واحد" }, { "text": "في الماضي بس" }], "answer": 1, "explain": "damit + جملة كاملة لما الفاعل مختلف: Ich lerne, damit mein Vater stolz ist." },
+  { "q": "أكمل: Er ist gegangen, ___ sich zu verabschieden.", "options": [{ "text": "um" }, { "text": "ohne" }, { "text": "statt" }, { "text": "damit" }], "answer": 1, "explain": "ohne ... zu = من غير ما. المعنى: مشي من غير ما يسلم." },
+  { "q": "أنهي جملة صح؟", "options": [{ "text": "Ich muss zu arbeiten." }, { "text": "Ich muss heute arbeiten." }, { "text": "Ich muss heute zu arbeiten." }, { "text": "Ich zu muss arbeiten." }], "answer": 1, "explain": "مع modal مفيش zu خالص: Ich muss heute arbeiten." },
+  { "q": "أكمل: Ich habe keine Zeit, heute ___.", "options": [{ "text": "einzukaufen" }, { "text": "zu einkaufen" }, { "text": "einkaufen zu" }, { "text": "eingekauft" }], "answer": 0, "explain": "einkaufen منفصل ← einzukaufen، كلمة واحدة." }
+ ],
+ "exercises": [
+  { "task": "اوصل الجملتين بتركيب zu: (1) Ich hoffe. Ich bestehe die Prüfung. (2) Es ist wichtig. Du rufst den Kunden an. (3) Ich habe vor. Ich lerne Deutsch.", "hint": "الفعل التاني بيروح آخر الجملة، وzu قبله. خد بالك من الفعل المنفصل في (2).", "code": "Ich hoffe, die Prüfung zu bestehen. · Es ist wichtig, den Kunden anzurufen. · Ich habe vor, Deutsch zu lernen.", "why": "التلاتة دول بيغطوا الحالة العادية، والمنفصل، وvorhaben." },
+  { "task": "اكتب ٣ جمل عن نفسك: حاجة بتحاول تعملها، حاجة نسيتها، وحاجة بتتعلم عشانها (بـ um ... zu).", "hint": "versuchen / vergessen / um ... zu.", "code": "Ich versuche, jeden Morgen früh aufzustehen. Ich habe vergessen, meine Mutter anzurufen. Ich lerne Buchhaltung, um eine bessere Stelle zu finden.", "why": "التركيبات دي هي اللي بتخلي كلامك طبيعي، وهي أساس الإيميل الرسمي في B1." }
+ ]
+},
+{
+ "id": "b1-konn-1",
+ "level": "B1",
+ "skill": "core",
+ "nav": "روابط B1: deshalb و je ... desto",
+ "title": "🔗 روابط B1: deshalb, sonst, sowohl ... als auch",
+ "subtitle": "وفرق ترتيب الكلام بين الروابط والظروف",
+ "blocks": [
+  { "type": "p", "text": "في b1-core خدت الروابط اللي بترمي الفعل في الآخر (obwohl, weil, damit). هنا النوع التاني: ظروف بتربط المعنى من غير ما تغير ترتيب الفعل، بس بتحتل المكان الأول، والفعل بييجي تاني حاجة بعديها." },
+  { "type": "h", "text": "السبب والنتيجة: deshalb / deswegen / darum" },
+  { "type": "ex", "items": [
+   ["Ich war krank, deshalb habe ich zu Hause gearbeitet.", "كنت عيان، عشان كده اشتغلت من البيت."],
+   ["Der Bus war voll, deswegen bin ich zu Fuß gegangen.", "الأتوبيس كان مليان، عشان كده رحت مشي."],
+   ["Es regnet, darum bleiben wir zu Hause.", "بتشتي، عشان كده هنقعد في البيت."]
+  ]},
+  { "type": "note", "text": "التلاتة معناهم واحد تقريبًا (عشان كده). الفرق في الاستخدام مش في المعنى: deshalb الأشهر، deswegen شائعة في الكلام، darum أخف. المهم: بعدهم الفعل فورًا: `deshalb HABE ich` مش `deshalb ich habe`." },
+  { "type": "h", "text": "روابط معناها عكس المتوقع أو شرط" },
+  { "type": "table", "head": ["الرابط", "المعنى", "مثال"], "rows": [
+   ["sonst", "وإلا", "Beeil dich, sonst verpassen wir den Zug."],
+   ["allerdings", "بس / مع إن", "Das Hotel war gut, allerdings war es teuer."],
+   ["trotzdem", "رغم كده", "Sie ist müde, trotzdem geht sie ins Fitnessstudio."],
+   ["außerdem", "وكمان", "Das Zimmer ist klein, außerdem ist es dunkel."]
+  ]},
+  { "type": "h", "text": "روابط ثنائية: sowohl ... als auch، entweder ... oder" },
+  { "type": "ex", "items": [
+   ["Ich spreche sowohl Deutsch als auch Englisch.", "بتكلم ألماني وإنجليزي (الاتنين)."],
+   ["Entweder fahren wir mit dem Zug oder wir nehmen das Auto.", "يا إحنا نروح بالقطر يا بالعربية."],
+   ["Weder der Chef noch die Kollegen waren da.", "لا المدير ولا الزمايل كانوا موجودين."]
+  ]},
+  { "type": "note", "text": "في `entweder` و`weder` التركيب بيبدأ الجملة، فالفعل بييجي تاني: `Entweder FAHREN wir ... oder wir NEHMEN ...`. في `sowohl ... als auch` الفعل مش بيتأثر: `Ich spreche sowohl Deutsch als auch Englisch.`" },
+  { "type": "h", "text": "je ... desto: كل ما ... كل ما" },
+  { "type": "p", "text": "`Je` + صفة مقارنة في الأول، والفعل في آخر الجملة الأولى، وبعدين `desto` + صفة مقارنة + الفعل: `Je mehr ich lerne, desto besser verstehe ich.` = كل ما أذاكر أكتر، كل ما أفهم أحسن." },
+  { "type": "ex", "items": [
+   ["Je mehr ich übe, desto sicherer werde ich.", "كل ما أتمرن أكتر، كل ما أبقى أوثق."],
+   ["Je früher du anfängst, desto besser ist es.", "كل ما تبدأ بدري، كل ما يبقى أحسن."],
+   ["Je länger ich warte, desto teurer wird das Ticket.", "كل ما أستنى أكتر، كل ما التذكرة تغلى."]
+  ]},
+  { "type": "h", "text": "الفرق في الترتيب: جدول صغير" },
+  { "type": "table", "head": ["نوع الرابط", "أمثلة", "مكان الفعل"], "rows": [
+   ["حرف ربط تابع", "weil, obwohl, dass, damit, während", "آخر الجملة"],
+   ["حرف ربط عادي", "und, aber, oder, denn, sondern", "عادي (تاني عنصر)"],
+   ["ظرف ربط", "deshalb, trotzdem, sonst, außerdem", "بعد الظرف على طول"]
+  ]}
+ ],
+ "quiz": [
+  { "q": "أكمل: Ich war müde, ___ bin ich früh ins Bett gegangen.", "options": [{ "text": "deshalb" }, { "text": "weil" }, { "text": "obwohl" }, { "text": "dass" }], "answer": 0, "explain": "deshalb + الفعل بعدها على طول: deshalb bin ich." },
+  { "q": "أكمل: Beeil dich, ___ verpassen wir den Zug.", "options": [{ "text": "deshalb" }, { "text": "sonst" }, { "text": "damit" }, { "text": "allerdings" }], "answer": 1, "explain": "sonst = وإلا. استعجل وإلا هنفوت القطر." },
+  { "q": "أكمل: Je mehr ich lerne, ___ verstehe ich.", "options": [{ "text": "besser" }, { "text": "desto besser" }, { "text": "am besten" }, { "text": "so besser" }], "answer": 1, "explain": "je ... desto: Je mehr ..., desto besser ..." },
+  { "q": "أنهي جملة صح؟", "options": [{ "text": "Entweder wir fahren mit dem Zug." }, { "text": "Entweder fahren wir mit dem Zug." }, { "text": "Entweder wir mit dem Zug fahren." }, { "text": "Entweder fahren mit dem Zug wir." }], "answer": 1, "explain": "entweder في المكان الأول، فالفعل تاني: Entweder fahren wir ..." },
+  { "q": "أكمل: Ich spreche ___ Deutsch ___ Englisch.", "options": [{ "text": "entweder ... oder" }, { "text": "sowohl ... als auch" }, { "text": "weder ... noch" }, { "text": "je ... desto" }], "answer": 1, "explain": "sowohl ... als auch = الاتنين مع بعض." },
+  { "q": "إيه اللي بيميز ظرف الربط زي deshalb عن weil؟", "options": [{ "text": "مفيش فرق" }, { "text": "الفعل بييجي بعد deshalb على طول، وبعد weil في الآخر" }, { "text": "deshalb للكتابة بس" }, { "text": "weil أقدم" }], "answer": 1, "explain": "weil تابع (فعل في الآخر)، deshalb ظرف (فعل تاني عنصر)." }
+ ],
+ "exercises": [
+  { "task": "اربط الجمل بالرابط المطلوب: (1) Ich hatte keine Zeit. Ich bin nicht gekommen. (deshalb) (2) Lern mehr. Du fällst durch die Prüfung. (sonst) (3) Ich lerne viel. Ich werde besser. (je ... desto)", "hint": "خد بالك من مكان الفعل بعد كل رابط.", "code": "Ich hatte keine Zeit, deshalb bin ich nicht gekommen. · Lern mehr, sonst fällst du durch die Prüfung. · Je mehr ich lerne, desto besser werde ich.", "why": "التمارين دي بتغطي الروابط التلاتة اللي هتستخدمها أكتر في الكلام والكتابة." },
+  { "task": "اكتب فقرة قصيرة عن شغلك أو دراستك فيها رابطين ظرف (deshalb / außerdem) ورابط ثنائي واحد (sowohl ... als auch).", "hint": "ابدأ بالسبب، وبعدين النتيجة بـ deshalb.", "code": "Ich arbeite und studiere gleichzeitig, deshalb habe ich wenig Freizeit. Außerdem lerne ich Deutsch. Ich brauche sowohl Englisch als auch Deutsch für meinen Beruf.", "why": "الروابط دي هي اللي بتخلي الكتابة مترابطة، وبتتقيّم في امتحان B1." }
+ ]
+},
+{
+ "id": "b1-indir-1",
+ "level": "B1",
+ "skill": "core",
+ "nav": "السؤال غير المباشر والطلب المهذب",
+ "title": "🙋 السؤال غير المباشر: Könnten Sie mir sagen, wo ...?",
+ "subtitle": "أسأل بأدب من غير ما أبدو وقح",
+ "blocks": [
+  { "type": "p", "text": "في الشغل مش بتقول (فين المكتب؟) على طول. بتقول (ممكن حضرتك تقولي فين المكتب؟). الألماني بيعمل ده بتركيب اسمه السؤال غير المباشر: سؤال جوه جملة، والفعل بيروح آخر الجملة." },
+  { "type": "h", "text": "من السؤال المباشر لغير المباشر" },
+  { "type": "table", "head": ["مباشر", "غير مباشر"], "rows": [
+   ["Wo ist das Büro?", "Könnten Sie mir sagen, wo das Büro ist?"],
+   ["Wann fängt der Kurs an?", "Ich weiß nicht, wann der Kurs anfängt."],
+   ["Wie viel kostet das?", "Können Sie mir sagen, wie viel das kostet?"],
+   ["Kommt der Zug pünktlich?", "Wissen Sie, ob der Zug pünktlich kommt?"],
+   ["Hat er Zeit?", "Ich bin nicht sicher, ob er Zeit hat."]
+  ]},
+  { "type": "note", "text": "القاعدتين اللي بتحل كل حاجة: (١) سؤال بـ W (wo, wann, wie, warum) بيفضل زي ما هو في الأول. (٢) سؤال بـ نعم/لأ (زي Kommt er?) بيتحول لـ `ob`. وفي الحالتين الفعل بيروح آخر الجملة." },
+  { "type": "h", "text": "الطلب المهذب" },
+  { "type": "ex", "items": [
+   ["Könnten Sie mir bitte helfen?", "ممكن حضرتك تساعدني من فضلك؟"],
+   ["Würden Sie bitte das Fenster schließen?", "حضرتك تقدر تقفل الشباك من فضلك؟"],
+   ["Wäre es möglich, den Termin zu verschieben?", "ممكن نأجل الميعاد؟"],
+   ["Ich würde gern einen Termin vereinbaren.", "عايز أحدد ميعاد (بأدب)."],
+   ["Ich hätte gern einen Kaffee.", "عايز قهوة (بأدب، في مطعم)."],
+   ["Dürfte ich hier parken?", "ممكن أركن هنا؟"],
+   ["Entschuldigen Sie, könnten Sie das bitte wiederholen?", "لو سمحت، ممكن تعيد تاني؟"]
+  ]},
+  { "type": "note", "text": "ليه `Könnten` و`Würden` و`Wäre` و`hätte`؟ دي صيغة Konjunktiv II (الشرطية)، وبتستخدم في الألماني عشان تخلي الطلب مؤدب مش أمر. `Können Sie helfen?` صح بس مباشر، `Könnten Sie helfen?` ألطف بكتير، ودي اللي بتستخدمها في الإيميل الرسمي." },
+  { "type": "h", "text": "في الإيميل الرسمي" },
+  { "type": "ex", "items": [
+   ["Ich würde mich freuen, wenn Sie mir antworten könnten.", "هكون ممتن لو حضرتك رديت عليّا."],
+   ["Könnten Sie mir bitte mitteilen, ob die Stelle noch frei ist?", "ممكن حضرتك تعرفني إذا كان الوظيفة لسه فاضية؟"],
+   ["Ich möchte mich nach dem Termin erkundigen.", "عايز أستفسر عن الميعاد."],
+   ["Vielen Dank im Voraus.", "شكرًا مقدمًا."]
+  ]}
+ ],
+ "quiz": [
+  { "q": "أكمل: Könnten Sie mir sagen, wo ___?", "options": [{ "text": "ist das Büro" }, { "text": "das Büro ist" }, { "text": "das Büro" }, { "text": "ist es das Büro" }], "answer": 1, "explain": "في السؤال غير المباشر الفعل بيروح آخر الجملة: wo das Büro ist." },
+  { "q": "إزاي تحول (Kommt der Zug pünktlich?) لسؤال غير مباشر؟", "options": [{ "text": "Wissen Sie, kommt der Zug pünktlich?" }, { "text": "Wissen Sie, ob der Zug pünktlich kommt?" }, { "text": "Wissen Sie, dass der Zug pünktlich kommt?" }, { "text": "Wissen Sie, wann der Zug pünktlich kommt?" }], "answer": 1, "explain": "سؤال نعم/لأ ← ob، والفعل في الآخر." },
+  { "q": "أكمل: Ich weiß nicht, wann der Kurs ___.", "options": [{ "text": "anfängt" }, { "text": "fängt an" }, { "text": "anfangen" }, { "text": "an zu fangen" }], "answer": 0, "explain": "الفعل المنفصل بيتجمع في الآخر: anfängt." },
+  { "q": "أنهي طلب ألطف؟", "options": [{ "text": "Schließen Sie das Fenster!" }, { "text": "Könnten Sie bitte das Fenster schließen?" }, { "text": "Sie schließen das Fenster." }, { "text": "Fenster zu!" }], "answer": 1, "explain": "Könnten ... bitte هو الطلب المهذب المعتاد." },
+  { "q": "أكمل: ___ es möglich, den Termin zu verschieben?", "options": [{ "text": "Wäre" }, { "text": "War" }, { "text": "Wird" }, { "text": "Ist" }], "answer": 0, "explain": "Wäre es möglich = هي الصيغة المهذبة. War (الماضي) مش مناسبة هنا." },
+  { "q": "(عايز قهوة) بأدب في مطعم؟", "options": [{ "text": "Ich will einen Kaffee." }, { "text": "Ich hätte gern einen Kaffee." }, { "text": "Gib mir Kaffee." }, { "text": "Kaffee!" }], "answer": 1, "explain": "Ich hätte gern هو التعبير المعتاد في المطعم." }
+ ],
+ "exercises": [
+  { "task": "حوّل الأسئلة دي لغير مباشر: (1) Wo ist der Bahnhof? (2) Ist die Stelle noch frei? (3) Wie lange dauert der Kurs?", "hint": "W-questions تفضل زي ما هي، نعم/لأ تبقى ob، والفعل في الآخر.", "code": "Könnten Sie mir sagen, wo der Bahnhof ist? · Könnten Sie mir mitteilen, ob die Stelle noch frei ist? · Wissen Sie, wie lange der Kurs dauert?", "why": "دي بالظبط الجمل اللي هتكتبها في إيميل استفسار عن وظيفة أو كورس." },
+  { "task": "اكتب ٣ طلبات مهذبة لحاجة محتاجها في شغلك أو جامعتك.", "hint": "Könnten Sie / Würden Sie / Wäre es möglich.", "code": "Könnten Sie mir bitte die Unterlagen schicken? · Würden Sie bitte den Termin bestätigen? · Wäre es möglich, das Meeting auf morgen zu verschieben?", "why": "الطلب المهذب مش رفاهية في الألماني، هو الفرق بين إيميل بيتقري وإيميل بيترمى." }
+ ]
+},
+{
  "id": "b1-listen",
  "level": "B1",
  "skill": "listening",
