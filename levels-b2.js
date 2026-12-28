@@ -210,6 +210,165 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "b2-rel-2",
+ "level": "B2",
+ "skill": "core",
+ "nav": "الجملة الوصلية ٢: dessen وderen",
+ "title": "🔗 الجملة الوصلية ٢: dessen, deren، ومع حروف الجر",
+ "subtitle": "التوسع اللي بيخلي وصفك دقيق مش سطحي",
+ "blocks": [
+  { "type": "p", "text": "في B1 اتعلمت الجملة الوصلية في الفاعل والمفعول. في B2 بتحتاج توصف الملكية (اللي عربيته اتسرقت)، والحالات اللي فيها حرف جر (اللي بشتغل معاه)، والأماكن (اللي ساكن فيها). دي الحاجات اللي بتخلي وصفك دقيق." },
+  { "type": "h", "text": "الملكية: dessen و deren" },
+  { "type": "table", "head": ["الاسم اللي بنوصفه", "أداة الوصل", "مثال"], "rows": [
+   ["مذكر", "dessen", "Der Kollege, dessen Auto gestohlen wurde, ist heute nicht da."],
+   ["محايد", "dessen", "Das Unternehmen, dessen Gewinn gestiegen ist, stellt ein."],
+   ["مؤنث", "deren", "Die Kollegin, deren Vertrag endet, sucht eine neue Stelle."],
+   ["جمع", "deren", "Die Firmen, deren Produkte wir verkaufen, sitzen in Berlin."]
+  ]},
+  { "type": "note", "text": "`dessen` و`deren` مش بيتغيروا بعد كده، ومفيش بعدهم أداة تعريف: `dessen Auto` مش `dessen sein Auto`. الاسم اللي بعدهم في الحالة اللي الجملة بتطلبها (Auto هنا فاعل، فمفيش نهاية)." },
+  { "type": "h", "text": "مع حروف الجر" },
+  { "type": "ex", "items": [
+   ["Die Firma, bei der ich arbeite, ist in Assiut.", "الشركة اللي بشتغل فيها في أسيوط. (bei + dativ، مؤنث ← der)"],
+   ["Der Kollege, mit dem ich das Projekt mache, ist krank.", "الزميل اللي بعمل معاه المشروع عيان. (mit + dativ، مذكر ← dem)"],
+   ["Das Thema, über das wir gesprochen haben, ist wichtig.", "الموضوع اللي اتكلمنا عنه مهم. (über + akkusativ، محايد ← das)"],
+   ["Die Aufgaben, an denen wir arbeiten, sind schwierig.", "المهام اللي بنشتغل عليها صعبة. (an + dativ، جمع ← denen)"]
+  ]},
+  { "type": "note", "text": "القاعدة زي ما هي: الجنس والعدد من الاسم اللي قبلها، والحالة من حرف الجر أو من دورها في الجملة الوصلية. الفرق الجديد إن حرف الجر بييجي قبل الأداة على طول." },
+  { "type": "h", "text": "الأماكن: wo و wohin" },
+  { "type": "ex", "items": [
+   ["Die Stadt, wo ich geboren bin, ist klein.", "المدينة اللي اتولدت فيها صغيرة. (في الكلام، wo بدل in der)"],
+   ["Das ist das Haus, wohin wir ziehen.", "ده البيت اللي هننتقل ليه. (wohin = له/إليه)"],
+   ["Der Ort, wo wir uns getroffen haben, liegt am Nil.", "المكان اللي اتقابلنا فيه على النيل."]
+  ]},
+  { "type": "h", "text": "was بعد alles و nichts و etwas" },
+  { "type": "ex", "items": [
+   ["Das ist alles, was ich weiß.", "ده كل اللي أنا عرفه."],
+   ["Es gibt nichts, was ich dagegen tun kann.", "مفيش حاجة أقدر أعملها ضد ده."],
+   ["Das Beste, was du machen kannst, ist warten.", "أحسن حاجة تعملها إنك تستنى."],
+   ["Das ist etwas, was mich wirklich interessiert.", "ده حاجة بتهمني فعلًا."]
+  ]},
+  { "type": "note", "text": "بنستخدم `was` مش `das` بعد: alles, nichts, etwas, vieles, das Beste/Erste/Schönste (أي تفضيل محايد)، وأي جملة كاملة قبلها: `Er kam zu spät, was den Chef geärgert hat.` = جه متأخر، وده اللي ضايق المدير." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Der Kollege, ___ Auto gestohlen wurde, ist heute nicht da.", "options": [{ "text": "der" }, { "text": "dessen" }, { "text": "deren" }, { "text": "dem" }], "answer": 1, "explain": "ملكية لاسم مذكر ← dessen." },
+  { "q": "أكمل: Die Kollegin, ___ Vertrag endet, sucht eine neue Stelle.", "options": [{ "text": "dessen" }, { "text": "deren" }, { "text": "der" }, { "text": "die" }], "answer": 1, "explain": "ملكية لاسم مؤنث ← deren." },
+  { "q": "أكمل: Die Firma, ___ ich arbeite, ist in Assiut.", "options": [{ "text": "bei der" }, { "text": "bei dem" }, { "text": "wo" }, { "text": "der" }], "answer": 0, "explain": "arbeiten bei + Dativ، وFirma مؤنث ← bei der." },
+  { "q": "أكمل: Das ist alles, ___ ich weiß.", "options": [{ "text": "das" }, { "text": "was" }, { "text": "dass" }, { "text": "worüber" }], "answer": 1, "explain": "بعد alles بنستخدم was." },
+  { "q": "أكمل: Das ist das Haus, ___ wir ziehen.", "options": [{ "text": "wo" }, { "text": "wohin" }, { "text": "woher" }, { "text": "das" }], "answer": 1, "explain": "ziehen = ينتقل إلى، فبنستخدم wohin (اتجاه)." },
+  { "q": "إيه الصح بعد deren/dessen؟", "options": [{ "text": "sein/ihr" }, { "text": "الاسم مباشرة من غير أداة تانية" }, { "text": "الـ" }, { "text": "von" }], "answer": 1, "explain": "dessen Auto، deren Vertrag — مفيش أداة تانية بعدها." }
+ ],
+ "exercises": [
+  { "task": "اوصل بجملة وصلية: (1) Das ist der Kollege. Seine Frau arbeitet hier. (2) Die Firma ist groß. Ich arbeite bei dieser Firma. (3) Das ist alles. Ich kann das machen.", "hint": "خد بالك من dessen/deren وحرف الجر.", "code": "Das ist der Kollege, dessen Frau hier arbeitet. · Die Firma, bei der ich arbeite, ist groß. · Das ist alles, was ich machen kann.", "why": "التلات حالات دي بتغطي الملكية وحرف الجر وwas." },
+  { "task": "اكتب ٣ جمل وصلية عن شغلك: شركة، زميل، ومكان.", "hint": "bei der / mit dem / wo.", "code": "Die Firma, bei der ich arbeite, hat 50 Mitarbeiter. Der Kollege, mit dem ich das Projekt mache, ist Ingenieur. Die Stadt, wo ich arbeite, ist Assiut.", "why": "الجمل الوصلية الطويلة هي علامة B2 في الكتابة، وبتخلي وصفك دقيق." }
+ ]
+},
+{
+ "id": "b2-part-1",
+ "level": "B2",
+ "skill": "core",
+ "nav": "Partizipialkonstruktionen",
+ "title": "🧱 الوصف بالمفعول: die zu erledigenden Aufgaben",
+ "subtitle": "بدل الجملة الوصلية الطويلة في الكتابة الرسمية",
+ "blocks": [
+  { "type": "p", "text": "في الألماني الرسمي، بدل ما تقول (المهام اللي لازم تتعمل)، بتقول `die zu erledigenden Aufgaben`. ده اسمه Partizipialkonstruktion: بتاخد الفعل وتحوله لصفة قبل الاسم. الكلام بيبقى أقصر وأكثف، وده بالظبط اللي بيفرق نص B2 عن نص B1." },
+  { "type": "h", "text": "النوع الأول: zu + Partizip I (لازم يتعمل)" },
+  { "type": "table", "head": ["الاسم", "التركيب", "المعنى"], "rows": [
+   ["die zu erledigenden Aufgaben", "zu + erledigend + en", "المهام اللي لازم تتعمل"],
+   ["die zu bezahlende Rechnung", "zu + bezahlend + e", "الفاتورة اللي لازم تتدفع"],
+   ["das zu lösende Problem", "zu + lösend + e", "المشكلة اللي لازم تتحل"],
+   ["die nicht zu unterschätzende Gefahr", "nicht zu + unterschätzend + e", "الخطر اللي مينفعش يتهون"]
+  ]},
+  { "type": "note", "text": "الفكرة: `zu` + Partizip I = حاجة لسه محتاجة تتعمل (لازم/ضروري). والنهاية بتاعة الصفة بتتحدد زي أي صفة قبل الاسم: `die zu erledigenden Aufgaben` (جمع، مفعول) ← -en. و`die zu bezahlende Rechnung` (مؤنث، فاعل/مفعول) ← -e." },
+  { "type": "h", "text": "النوع الثاني: Partizip II (حصل خلاص)" },
+  { "type": "ex", "items": [
+   ["der von der Firma bestätigte Termin", "الميعاد اللي الشركة أكدته"],
+   ["die stark gestiegenen Preise", "الأسعار اللي زادت جامد"],
+   ["das gestern besprochene Problem", "المشكلة اللي اتكلمنا فيها إمبارح"],
+   ["ein oft diskutiertes Thema", "موضوع بيتناقش كتير"]
+  ]},
+  { "type": "note", "text": "Partizip II قبل الاسم = الحاجة حصلت خلاص (نتيجة). Partizip I لوحده (من غير zu) = الحاجة بتحصل دلوقتي: `die steigenden Preise` = الأسعار اللي بتزيد. الفرق في حرف واحد بس، فخد بالك." },
+  { "type": "h", "text": "إزاي تحول جملة وصلية لوصف" },
+  { "type": "table", "head": ["الجملة الوصلية", "الوصف المختصر"], "rows": [
+   ["die Aufgaben, die erledigt werden müssen", "die zu erledigenden Aufgaben"],
+   ["der Termin, der von der Firma bestätigt wurde", "der von der Firma bestätigte Termin"],
+   ["die Preise, die stark gestiegen sind", "die stark gestiegenen Preise"],
+   ["das Problem, das gestern besprochen wurde", "das gestern besprochene Problem"]
+  ]},
+  { "type": "ex", "items": [
+   ["Die bis Freitag einzureichenden Unterlagen liegen im Ordner.", "المستندات اللي لازم تتقدم قبل الجمعة في الفايل. (الفعل المنفصل: ein-zureichen)"],
+   ["Die von uns geprüfte Rechnung ist korrekt.", "الفاتورة اللي راجعناها صح."],
+   ["Die in den letzten Jahren gestiegenen Mieten belasten viele Familien.", "الإيجارات اللي زادت في السنين الأخيرة بتضغط على عائلات كتير."]
+  ]},
+  { "type": "note", "text": "متزودهاش أكتر من اللازم: وصفين أو تلاتة قبل الاسم كفاية. أكتر من كده والنص بيبقى صعب القراءة، وده بيضرك في الامتحان مش بيساعدك. القاعدة العملية: لو الجملة الوصلية أقصر من ٤ كلمات، سيبها جملة وصلية." }
+ ],
+ "quiz": [
+  { "q": "إيه معنى (die zu erledigenden Aufgaben)؟", "options": [{ "text": "المهام اللي اتعملت" }, { "text": "المهام اللي لازم تتعمل" }, { "text": "المهام اللي بتتعمل دلوقتي" }, { "text": "المهام اللي مش هتتعمل" }], "answer": 1, "explain": "zu + Partizip I = لسه محتاجة تتعمل." },
+  { "q": "أكمل: die stark ___ Preise", "options": [{ "text": "steigende" }, { "text": "gestiegenen" }, { "text": "steigen" }, { "text": "zu steigende" }], "answer": 1, "explain": "زادت خلاص ← Partizip II + نهاية الجمع: gestiegenen." },
+  { "q": "أنهي تركيب معناه (الفاتورة اللي لازم تتدفع)؟", "options": [{ "text": "die bezahlte Rechnung" }, { "text": "die zu bezahlende Rechnung" }, { "text": "die bezahlende Rechnung" }, { "text": "die Rechnung zu bezahlen" }], "answer": 1, "explain": "zu + Partizip I = لازم تتدفع. bezahlte = اتدفعت خلاص." },
+  { "q": "أكمل: Die bis Freitag ___ Unterlagen liegen im Ordner.", "options": [{ "text": "einzureichenden" }, { "text": "eingereichten" }, { "text": "einreichenden" }, { "text": "zu einreichenden" }], "answer": 0, "explain": "einreichen منفصل ← ein-zureichend- + en (جمع)." },
+  { "q": "إيه الفرق بين (die steigenden Preise) و(die gestiegenen Preise)؟", "options": [{ "text": "مفيش فرق" }, { "text": "steigend = بتزيد دلوقتي، gestiegen = زادت خلاص" }, { "text": "gestiegen = هتزيد" }, { "text": "steigend = ماضي" }], "answer": 1, "explain": "Partizip I للعملية الجارية، Partizip II للنتيجة." },
+  { "q": "إمتى الأحسن تسيب الجملة الوصلية زي ما هي؟", "options": [{ "text": "دايمًا" }, { "text": "لما تكون قصيرة (أقل من ٤ كلمات) عشان النص يفضل مقروء" }, { "text": "في الرسمي بس" }, { "text": "مفيش حالة" }], "answer": 1, "explain": "الإفراط في الوصف بيخلي النص تقيل وبيضر في الامتحان." }
+ ],
+ "exercises": [
+  { "task": "حوّل لجملة فيها وصف مختصر: (1) die Aufgaben, die erledigt werden müssen (2) der Vertrag, der von dem Chef unterschrieben wurde (3) die Kosten, die stark gestiegen sind", "hint": "zu + Partizip I للحاجة اللي لازم، Partizip II للحاجة اللي حصلت.", "code": "die zu erledigenden Aufgaben · der von dem Chef unterschriebene Vertrag · die stark gestiegenen Kosten", "why": "التحويل ده هو أهم مهارة كتابة في B2، وبيختصر جمل طويلة." },
+  { "task": "اكتب ٣ جمل رسمية فيها وصف مختصر عن شغل مكتبي: مستندات لازم تتقدم، تقرير اتراجع، وأسعار زادت.", "hint": "einzureichende / geprüfte / gestiegene.", "code": "Die einzureichenden Dokumente sind im Ordner. Der geprüfte Bericht ist korrekt. Die gestiegenen Kosten sind ein Problem.", "why": "الوصف المختصر هو علامة الأسلوب الرسمي، وبيستخدموه في التقارير والعقود." }
+ ]
+},
+{
+ "id": "b2-nom-1",
+ "level": "B2",
+ "skill": "core",
+ "nav": "الاسمية: Nominalisierung",
+ "title": "📝 من الفعل للاسم: Nominalisierung والأسلوب الرسمي",
+ "subtitle": "إزاي تحول جملة كلامية لجملة رسمية من غير ما تبقى غير مفهومة",
+ "blocks": [
+  { "type": "p", "text": "الألماني الرسمي بيحب الأسماء أكتر من الأفعال. (بعد ما راجعنا العقد، لقينا مشكلة) بتتحول لـ `Nach Prüfung des Vertrags stellten wir ein Problem fest.` التحويل ده اسمه Nominalisierung، وهو مفتاح الأسلوب الرسمي في B2، بس فيه خط رفيع: لو زودتها بتبقى غير مفهومة." },
+  { "type": "h", "text": "أشهر نهايات الأسماء من الأفعال والصفات" },
+  { "type": "table", "head": ["النهاية", "من إيه", "أمثلة"], "rows": [
+   ["-ung", "أفعال", "entscheiden → die Entscheidung · prüfen → die Prüfung · liefern → die Lieferung · kündigen → die Kündigung"],
+   ["-heit / -keit", "صفات", "frei → die Freiheit · möglich → die Möglichkeit · sicher → die Sicherheit"],
+   ["-tion / -sion", "كلمات لاتينية", "die Information · die Diskussion · die Produktion"],
+   ["das + مصدر", "أي فعل", "das Lesen · das Warten · das Prüfen (محايد دايمًا)"],
+   ["-er / -erin", "شخص بيعمل الفعل", "der Prüfer · die Prüferin · der Lieferant"]
+  ]},
+  { "type": "note", "text": "الأسماء اللي بتيجي من أفعال بتبقى مؤنث دايمًا لو نهايتها -ung أو -heit أو -keit أو -tion: die Entscheidung، die Möglichkeit، die Information. و`das + مصدر` محايد دايمًا: das Warten." },
+  { "type": "h", "text": "حروف الجر الرسمية اللي بتاخد Genitiv" },
+  { "type": "table", "head": ["حرف الجر", "المعنى", "مثال"], "rows": [
+   ["aufgrund", "بسبب / بناءً على", "Aufgrund des schlechten Wetters wurde das Meeting verschoben."],
+   ["angesichts", "في ظل / نظرًا لـ", "Angesichts der hohen Kosten müssen wir sparen."],
+   ["hinsichtlich", "بخصوص", "Hinsichtlich der Lieferzeit gibt es noch Fragen."],
+   ["innerhalb", "خلال / في حدود", "Innerhalb der Frist müssen wir antworten."],
+   ["mangels", "لعدم وجود", "Mangels Informationen konnten wir nicht entscheiden."]
+  ]},
+  { "type": "h", "text": "التحويل خطوة بخطوة" },
+  { "type": "table", "head": ["جملة كلامية", "جملة رسمية"], "rows": [
+   ["Weil die Kosten gestiegen sind, erhöhen wir die Preise.", "Aufgrund der gestiegenen Kosten erhöhen wir die Preise."],
+   ["Nachdem wir den Vertrag geprüft haben, haben wir unterschrieben.", "Nach Prüfung des Vertrags haben wir unterschrieben."],
+   ["Wenn man die Regeln nicht beachtet, gibt es Probleme.", "Bei Nichtbeachtung der Regeln gibt es Probleme."],
+   ["Wir müssen die Ware bis Freitag liefern.", "Die Lieferung der Ware muss bis Freitag erfolgen."]
+  ]},
+  { "type": "ex", "items": [
+   ["Nach Prüfung der Unterlagen melden wir uns bei Ihnen.", "بعد مراجعة المستندات هنكلم حضرتك. (إيميل رسمي)"],
+   ["Aufgrund der hohen Nachfrage ist die Lieferzeit länger.", "بسبب الطلب العالي مدة التوصيل أطول."],
+   ["Innerhalb von zwei Wochen erhalten Sie eine Antwort.", "خلال أسبوعين هتوصلك إجابة."],
+   ["Hinsichtlich der Zahlung gibt es noch offene Fragen.", "بخصوص الدفع لسه فيه أسئلة مفتوحة."]
+  ]},
+  { "type": "note", "text": "الخط الأحمر: الاسمية الزيادة بتحول النص لكلام إداري ميت. القاعدة العملية: جملة واحدة اسمية في كل فقرة كفاية، والباقي أفعال. ولو الاسم فيه ٣ إضافات ورا بعض (die Prüfung der Unterlagen der Firma des Kunden)، اقطعها لجملة." }
+ ],
+ "quiz": [
+  { "q": "إيه الاسم من الفعل (entscheiden)؟", "options": [{ "text": "die Entscheidung" }, { "text": "die Entscheiden" }, { "text": "der Entscheid" }, { "text": "das Entscheidenheit" }], "answer": 0, "explain": "entscheiden → die Entscheidung (مؤنث، -ung)." },
+  { "q": "إيه جنس (das + مصدر) زي (das Warten)؟", "options": [{ "text": "مذكر" }, { "text": "مؤنث" }, { "text": "محايد دايمًا" }, {"text":"بيتغير"}], "answer": 2, "explain": "das + مصدر محايد دايمًا: das Lesen, das Warten." },
+  { "q": "أكمل: ___ der hohen Kosten müssen wir sparen.", "options": [{ "text": "Angesichts" }, { "text": "Trotz" }, { "text": "Wegen" }, { "text": "Mit" }], "answer": 0, "explain": "angesichts + Genitiv = في ظل/نظرًا لـ." },
+  { "q": "أكمل: Aufgrund ___ Wetters wurde das Meeting verschoben.", "options": [{ "text": "des schlechten" }, { "text": "dem schlechten" }, { "text": "der schlechten" }, { "text": "die schlechte" }], "answer": 0, "explain": "aufgrund + Genitiv: des schlechten Wetters." },
+  { "q": "أنهي جملة رسمية صح؟", "options": [{ "text": "Nach Prüfung des Vertrags haben wir unterschrieben." }, { "text": "Nach Prüfung dem Vertrag haben wir unterschrieben." }, { "text": "Nach zu prüfen der Vertrag haben wir unterschrieben." }, { "text": "Nach Prüfung von der Vertrag haben wir unterschrieben." }], "answer": 0, "explain": "Nominalisierung + Genitiv: Nach Prüfung des Vertrags." },
+  { "q": "إيه الخطر في الاسمية الزيادة؟", "options": [{ "text": "مفيش خطر" }, { "text": "النص بيبقى تقيل وغير مفهوم" }, { "text": "بتبقى عامية" }, { "text": "بتبقى غلط نحوي" }], "answer": 1, "explain": "الإفراط بيخلي النص إداري ميت، والقاعدة: جملة اسمية واحدة في الفقرة." }
+ ],
+ "exercises": [
+  { "task": "حوّل للرسمي: (1) Weil das Wetter schlecht war, wurde das Spiel abgesagt. (2) Nachdem wir die Rechnung geprüft haben, haben wir bezahlt. (3) Wenn man die Regeln nicht beachtet, gibt es Probleme.", "hint": "aufgrund / nach + اسم / bei Nichtbeachtung.", "code": "Aufgrund des schlechten Wetters wurde das Spiel abgesagt. · Nach Prüfung der Rechnung haben wir bezahlt. · Bei Nichtbeachtung der Regeln gibt es Probleme.", "why": "التحويل ده هو الفرق بين إيميل طالب وإيميل موظف." },
+  { "task": "اكتب إيميل رسمي قصير (٣-٤ جمل) عن تأجيل ميعاد، فيه جملة اسمية واحدة على الأقل.", "hint": "aufgrund / nach Prüfung / hinsichtlich.", "code": "Sehr geehrte Damen und Herren, aufgrund eines dringenden Termins muss ich unser Gespräch leider verschieben. Nach Prüfung meines Kalenders wäre Montag um 10 Uhr möglich. Hinsichtlich der Unterlagen melde ich mich bis Freitag. Mit freundlichen Grüßen", "why": "الاسمية في الإيميل الرسمي بتخلي النبرة مهنية من غير ما تبقى معقدة." }
+ ]
+},
+{
  "id": "b2-listen",
  "level": "B2",
  "skill": "listening",
