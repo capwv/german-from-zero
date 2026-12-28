@@ -52,6 +52,170 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "c1-fvg-1",
+ "level": "C1",
+ "skill": "core",
+ "nav": "Funktionsverbgefüge",
+ "title": "🏛️ تراكيب الاسم + الفعل: in Frage stellen",
+ "subtitle": "اللغة الرسمية بتبني معناها من اسم + فعل ثابت",
+ "blocks": [
+  { "type": "p", "text": "في الألماني الرسمي فيه تراكيب ثابتة من اسم + فعل، معناها مش مجموع الكلمتين: `in Frage stellen` مش (تحط في سؤال)، معناها (تشكك في). دي اسمها Funktionsverbgefüge، وهي من أقوى علامات الأسلوب الرسمي والمهني." },
+  { "type": "h", "text": "أهم التراكيب في الشغل" },
+  { "type": "table", "head": ["التركيب", "المعنى", "مثال"], "rows": [
+   ["in Frage stellen", "يشكك في", "Die Ergebnisse stellen die Theorie in Frage."],
+   ["zur Verfügung stellen", "يتيح / يوفر", "Die Firma stellt uns die Daten zur Verfügung."],
+   ["in Betracht ziehen", "يضع في الاعتبار", "Wir ziehen eine Verlängerung in Betracht."],
+   ["eine Entscheidung treffen", "يتخذ قرارًا", "Der Vorstand hat eine Entscheidung getroffen."],
+   ["Kritik üben an + Dat", "ينتقد", "Er übt Kritik an dem Plan."],
+   ["in Anspruch nehmen", "يستفيد من / يستخدم", "Ich nehme Ihr Angebot gern in Anspruch."],
+   ["zur Kenntnis nehmen", "يُعلم بـ / يطّلع على", "Wir haben Ihren Brief zur Kenntnis genommen."],
+   ["in Kraft treten", "يسري", "Der Vertrag tritt am 1. Januar in Kraft."],
+   ["außer Kraft setzen", "يلغي", "Die neue Regel setzt die alte außer Kraft."],
+   ["Rücksicht nehmen auf + Akk", "يراعي", "Wir nehmen Rücksicht auf Ihre Situation."],
+   ["Bezug nehmen auf + Akk", "يشير إلى", "Ich nehme Bezug auf Ihr Schreiben vom 3. Mai."],
+   ["Anwendung finden", "يُطبَّق", "Die Regel findet hier keine Anwendung."]
+  ]},
+  { "type": "note", "text": "الاسم في التركيب ثابت: مش بنغير حرف الجر ولا الاسم. `in Frage stellen` دايمًا، مش `in die Frage stellen`. ولو حابب تغير الزمن، الفعل هو اللي بيتصرف: `stellt ... in Frage` / `stellte ... in Frage` / `hat ... in Frage gestellt`." },
+  { "type": "h", "text": "مكان الاسم في الجملة" },
+  { "type": "ex", "items": [
+   ["Die Kommission stellt die bisherigen Annahmen in Frage.", "اللجنة بتشكك في الافتراضات السابقة."],
+   ["Der Betrieb stellt den Mitarbeitern die Software zur Verfügung.", "الشركة بتوفر للموظفين البرنامج."],
+   ["Wir haben die Beschwerde zur Kenntnis genommen und geprüft.", "اطّلعنا على الشكوى وراجعناها."],
+   ["Die Regelung tritt zum 1. März außer Kraft.", "اللائحة بتتلغي من أول مارس."],
+   ["Ich nehme Bezug auf unser Gespräch vom Montag.", "بشير إلى محادثتنا يوم الاتنين. (افتتاحية إيميل رسمي)"]
+  ]},
+  { "type": "note", "text": "ليه بتستخدمها؟ لأنها أقصر وأكثر رسمية من الجملة الكلامية. `Wir haben entschieden` ← `Wir haben eine Entscheidung getroffen`. لكن خد بالك: الإفراط فيها بيخلي النص بيروقراطي وجاف. جملة أو اتنين في الفقرة كفاية." },
+  { "type": "h", "text": "البديل الكلامي" },
+  { "type": "table", "head": ["رسمي", "كلامي"], "rows": [
+   ["eine Entscheidung treffen", "entscheiden"],
+   ["Kritik üben an", "kritisieren"],
+   ["zur Verfügung stellen", "geben / anbieten"],
+   ["in Betracht ziehen", "erwägen / überlegen"],
+   ["Anwendung finden", "angewendet werden"],
+   ["in Anspruch nehmen", "nutzen"]
+  ]}
+ ],
+ "quiz": [
+  { "q": "إيه معنى (in Frage stellen)؟", "options": [{ "text": "يسأل سؤال" }, { "text": "يشكك في" }, { "text": "يجاوب" }, { "text": "يستفسر" }], "answer": 1, "explain": "in Frage stellen = يشكك في صحة حاجة." },
+  { "q": "أكمل: Die Firma stellt uns die Daten zur ___.", "options": [{ "text": "Verfügung" }, { "text": "Verfügen" }, { "text": "verfügbar" }, { "text": "Verfügtheit" }], "answer": 0, "explain": "zur Verfügung stellen = يوفر." },
+  { "q": "أكمل: Wir ziehen eine Verlängerung in ___.", "options": [{ "text": "Betracht" }, { "text": "Betrachten" }, { "text": "Betrachtung" }, { "text": "betrachtet" }], "answer": 0, "explain": "in Betracht ziehen = يضع في الاعتبار." },
+  { "q": "أكمل: Der Vertrag ___ am 1. Januar in Kraft.", "options": [{ "text": "tritt" }, { "text": "stellt" }, { "text": "nimmt" }, { "text": "übt" }], "answer": 0, "explain": "in Kraft treten = يسري. الفعل treten." },
+  { "q": "أنهي تركيب معناه (ينتقد)؟", "options": [{ "text": "Kritik üben an" }, { "text": "Kritik nehmen" }, { "text": "Kritik stellen" }, { "text": "Kritik treten" }], "answer": 0, "explain": "Kritik üben an + Dativ = ينتقد." },
+  { "q": "إيه البديل الكلامي لـ (eine Entscheidung treffen)؟", "options": [{ "text": "entscheiden" }, { "text": "entschließen" }, { "text": "beschließen lassen" }, { "text": "entscheidend" }], "answer": 0, "explain": "entscheiden = يقرر، وهي الصيغة الكلامية." }
+ ],
+ "exercises": [
+  { "task": "حوّل للرسمي: (1) Die Firma gibt uns die Daten. (2) Wir überlegen eine Verlängerung. (3) Er kritisiert den Plan. (4) Das Gesetz gilt ab Januar.", "hint": "zur Verfügung stellen / in Betracht ziehen / Kritik üben an / in Kraft treten.", "code": "Die Firma stellt uns die Daten zur Verfügung. · Wir ziehen eine Verlängerung in Betracht. · Er übt Kritik an dem Plan. · Das Gesetz tritt im Januar in Kraft.", "why": "التحويل ده هو اللي بيخلي الإيميل الرسمي يبان مكتوب بألماني مؤسسي." },
+  { "task": "اكتب ٣ جمل رسمية عن شغلك فيهم ٣ تراكيب من الجدول.", "hint": "Bezug nehmen auf / zur Kenntnis nehmen / Rücksicht nehmen auf.", "code": "Ich nehme Bezug auf Ihre E-Mail vom Montag. Wir haben Ihre Anmerkungen zur Kenntnis genommen. Wir nehmen Rücksicht auf Ihre Terminwünsche.", "why": "التلاتة دول هما الافتتاحية والرد والمجاملة في الإيميل الرسمي." }
+ ]
+},
+{
+ "id": "c1-satz-1",
+ "level": "C1",
+ "skill": "core",
+ "nav": "الجمل المركبة: indem و sofern",
+ "title": "🧱 الجمل المركبة المتقدمة: indem, sofern, es sei denn",
+ "subtitle": "روابط بتديك دقة في السبب والشرط والطريقة",
+ "blocks": [
+  { "type": "p", "text": "في C1 مش بس بتوصل جملتين، بتحدد نوع العلاقة بينهم بدقة: هل ده شرط؟ طريقة؟ استثناء؟ الروابط دي بتخلي النص دقيق، وهي اللي بتفرق بين نص طالب ونص باحث أو موظف كبير." },
+  { "type": "h", "text": "الطريقة: indem" },
+  { "type": "ex", "items": [
+   ["Er verbesserte das Ergebnis, indem er die Daten neu prüfte.", "حسّن النتيجة عن طريق إنه راجع البيانات من جديد."],
+   ["Man lernt eine Sprache, indem man sie täglich benutzt.", "الواحد بيتعلم لغة عن طريق إنه يستخدمها كل يوم."],
+   ["Die Firma spart Kosten, indem sie Prozesse automatisiert.", "الشركة بتوفر تكاليف عن طريق أتمتة العمليات."]
+  ]},
+  { "type": "note", "text": "`indem` = عن طريق أن (الطريقة). الفعل في آخر الجملة التابعة. ولو الفاعل واحد في الجملتين، ممكن تستخدم `durch` + اسم أو `dadurch, dass ...`: `Dadurch, dass er die Daten prüfte, verbesserte er das Ergebnis.`" },
+  { "type": "h", "text": "الشرط: sofern / falls / es sei denn" },
+  { "type": "table", "head": ["الرابط", "المعنى", "مثال"], "rows": [
+   ["sofern", "بشرط أن", "Sofern die Daten vorliegen, können wir starten."],
+   ["falls", "في حال", "Falls es Probleme gibt, rufen Sie mich an."],
+   ["es sei denn", "إلا إذا", "Wir starten morgen, es sei denn, es regnet."],
+   ["unter der Bedingung, dass", "بشرط أن", "Wir zahlen, unter der Bedingung, dass die Ware geprüft ist."],
+   ["andernfalls", "وإلا", "Die Frist endet am Freitag; andernfalls verfällt der Anspruch."]
+  ]},
+  { "type": "note", "text": "`es sei denn` تركيب ثابت: بعدها الجملة عادية (مش الفعل في الآخر بالضرورة): `..., es sei denn, es regnet.` وفي الرسمي بتيجي `es sei denn, dass ...`." },
+  { "type": "h", "text": "الاستثناء والتنازل: wenngleich / obgleich / auch wenn" },
+  { "type": "ex", "items": [
+   ["Wenngleich die Kosten gestiegen sind, bleibt das Projekt rentabel.", "مع إن التكاليف زادت، المشروع لسه مربح."],
+   ["Obgleich die Daten fehlen, können wir eine Tendenz erkennen.", "رغم إن البيانات ناقصة، نقدر نشوف اتجاه."],
+   ["Auch wenn das Ergebnis gut ist, gibt es Verbesserungspotenzial.", "حتى لو النتيجة كويسة، فيه مجال للتحسين."]
+  ]},
+  { "type": "h", "text": "الزمن المتقدم: nachdem + Plusquamperfekt" },
+  { "type": "ex", "items": [
+   ["Nachdem wir die Daten geprüft hatten, haben wir den Bericht geschrieben.", "بعد ما راجعنا البيانات، كتبنا التقرير. (hatten + Partizip II)"],
+   ["Nachdem der Vertrag unterschrieben worden war, begann die Zusammenarbeit.", "بعد ما العقد اتوقّع، بدأ التعاون."],
+   ["Bevor die Entscheidung getroffen wird, müssen alle Zahlen vorliegen.", "قبل ما القرار يتاخد، لازم كل الأرقام تكون موجودة."]
+  ]},
+  { "type": "note", "text": "القاعدة الذهبية للترتيب: كل الروابط التابعة (indem, sofern, falls, wenngleich, obgleich, nachdem, bevor) بترمي الفعل في آخر الجملة. الاستثناء الوحيد: `es sei denn` بعدها ترتيب عادي، و`andernfalls` ظرف بياخد الفعل بعده." }
+ ],
+ "quiz": [
+  { "q": "إيه معنى (indem)؟", "options": [{ "text": "بسبب" }, { "text": "عن طريق أن" }, { "text": "رغم أن" }, { "text": "بعد أن" }], "answer": 1, "explain": "indem = الطريقة/الوسيلة." },
+  { "q": "أكمل: Er verbesserte das Ergebnis, ___ er die Daten neu prüfte.", "options": [{ "text": "indem" }, { "text": "sofern" }, { "text": "falls" }, { "text": "denn" }], "answer": 0, "explain": "الطريقة ← indem، والفعل في الآخر." },
+  { "q": "إيه معنى (sofern)؟", "options": [{ "text": "بشرط أن" }, { "text": "بعد أن" }, { "text": "لأن" }, { "text": "بدل أن" }], "answer": 0, "explain": "sofern = بشرط أن." },
+  { "q": "أكمل: Wir starten morgen, es sei ___, es regnet.", "options": [{ "text": "denn" }, { "text": "dass" }, { "text": "wenn" }, { "text": "ob" }], "answer": 0, "explain": "es sei denn = إلا إذا." },
+  { "q": "أكمل: Nachdem wir die Daten geprüft ___, haben wir den Bericht geschrieben.", "options": [{ "text": "haben" }, { "text": "hatten" }, { "text": "hatten gehabt" }, { "text": "prüften" }], "answer": 1, "explain": "nachdem + Plusquamperfekt: geprüft hatten." },
+  { "q": "إيه الفرق بين (wenngleich) و(indem)؟", "options": [{ "text": "مفيش فرق" }, { "text": "wenngleich = رغم أن، indem = عن طريق أن" }, { "text": "wenngleich = شرط" }, { "text": "indem = سبب" }], "answer": 1, "explain": "التنازل مقابل الطريقة." }
+ ],
+ "exercises": [
+  { "task": "اربط بالرابط المطلوب: (1) Er spart Zeit. Er benutzt den Zug. (indem) (2) Wir fangen an. Die Daten sind da. (sofern) (3) Wir kommen. Es regnet nicht. (es sei denn)", "hint": "كلهم تابعة والفعل في الآخر، ما عدا es sei denn.", "code": "Er spart Zeit, indem er den Zug benutzt. · Sofern die Daten da sind, fangen wir an. · Wir kommen, es sei denn, es regnet.", "why": "التلاتة دول بيغطوا الطريقة والشرط والاستثناء." },
+  { "task": "اكتب فقرة ٤ جمل عن قرار شغل فيها indem وsofern وجملة nachdem.", "hint": "nachdem + Plusquamperfekt.", "code": "Nachdem wir die Kosten geprüft hatten, haben wir entschieden. Wir sparen Zeit, indem wir die Prozesse automatisieren. Sofern die Qualität gleich bleibt, machen wir weiter. Andernfalls prüfen wir andere Anbieter.", "why": "التركيب ده هو هيكل الفقرة التحليلية في C1." }
+ ]
+},
+{
+ "id": "c1-hedge-1",
+ "level": "C1",
+ "skill": "core",
+ "nav": "التحوط: dürfte و es lässt sich",
+ "title": "🎯 لغة التحوط: إزاي تقول حاجة من غير ما تلزم نفسك",
+ "subtitle": "أهم مهارة في الكتابة الأكاديمية والرسمية",
+ "blocks": [
+  { "type": "p", "text": "في البحث والتقرير الرسمي، الكلام القاطع خطر: لو قلت (الأسعار هتزيد) ومكنتش، خسرت مصداقيتك. عشان كده الألماني الأكاديمي مليان تحوط (Hedging): (يُتوقع)، (لا يُستبعد)، (يبدو إن). دي مش ضعف، دي دقة." },
+  { "type": "h", "text": "الأفعال المساعدة للتحوط" },
+  { "type": "table", "head": ["الصيغة", "المعنى", "مثال"], "rows": [
+   ["dürfte / dürften", "يُتوقع أن", "Die Kosten dürften weiter steigen."],
+   ["es ist davon auszugehen, dass", "من المتوقع أن", "Es ist davon auszugehen, dass die Nachfrage steigt."],
+   ["es lässt sich festhalten, dass", "يمكن القول إن", "Es lässt sich festhalten, dass das Projekt erfolgreich war."],
+   ["es scheint, dass / als ob", "يبدو أن", "Es scheint, dass die Daten unvollständig sind."],
+   ["es ist nicht auszuschließen, dass", "لا يُستبعد أن", "Es ist nicht auszuschließen, dass es Verzögerungen gibt."],
+   ["es ist anzunehmen, dass", "يُفترض أن", "Es ist anzunehmen, dass die Preise stabil bleiben."]
+  ]},
+  { "type": "h", "text": "الظروف والقيود" },
+  { "type": "list", "items": [
+   "`vermutlich` / `wahrscheinlich` (على الأرجح): Das ist vermutlich der Grund.",
+   "`möglicherweise` / `eventuell` (من المحتمل): Das könnte möglicherweise teurer werden.",
+   "`unter Umständen` (في بعض الظروف): Das ist unter Umständen sinnvoll.",
+   "`in der Regel` / `tendenziell` (في الغالب/بشكل عام): Kunden reagieren in der Regel schnell.",
+   "`teilweise` / `überwiegend` (جزئيًا/في الأغلب): Die Ergebnisse sind teilweise widersprüchlich.",
+   "`bis zu` (حتى): Die Wartezeit beträgt bis zu drei Wochen."
+  ]},
+  { "type": "h", "text": "Konjunktiv II للتحوط" },
+  { "type": "ex", "items": [
+   ["Das wäre eine mögliche Lösung.", "دي هتبقى حل محتمل."],
+   ["Eine Erhöhung wäre aus unserer Sicht nicht sinnvoll.", "الزيادة من وجهة نظرنا مش هتبقى منطقية."],
+   ["Es wäre denkbar, den Prozess zu verkürzen.", "هيبقى ممكن نفكر في تقصير العملية."],
+   ["Wir würden vorschlagen, den Termin zu verschieben.", "كنا هنقترح تأجيل الميعاد."]
+  ]},
+  { "type": "note", "text": "قاعدة عملية: في التقرير، خلّي الجملة القاطعة واحدة بس (النتيجة الأساسية)، ولفّ الباقي بتحوط. والتحوط الزيادة بيدفن المعنى: `Es könnte möglicherweise eventuell sein, dass ...` دي جملة ملهاش قيمة. واحدة كفاية." },
+  { "type": "ex", "items": [
+   ["Die Ergebnisse deuten darauf hin, dass die Maßnahme wirkt.", "النتائج بتشير إن الإجراء فعّال."],
+   ["Zusammenfassend lässt sich sagen, dass die Ziele teilweise erreicht wurden.", "الخلاصة إن الأهداف اتحققت جزئيًا."],
+   ["Aus den Daten geht hervor, dass die Nachfrage saisonal schwankt.", "من البيانات بيبان إن الطلب بيتغير موسميًا."],
+   ["Es ist zu prüfen, ob die Frist eingehalten werden kann.", "لازم نتحقق إذا كان ممكن الالتزام بالمهلة."]
+  ]}
+ ],
+ "quiz": [
+  { "q": "إيه معنى (Die Kosten dürften steigen)؟", "options": [{ "text": "التكاليف هتزيد أكيد" }, { "text": "يُتوقع إن التكاليف تزيد" }, { "text": "التكاليف زادت" }, { "text": "التكاليف مش هتزيد" }], "answer": 1, "explain": "dürfte = تحوط: يُتوقع." },
+  { "q": "أكمل: Es ist davon ___, dass die Nachfrage steigt.", "options": [{ "text": "auszugehen" }, { "text": "ausgehen" }, { "text": "ausgegangen" }, { "text": "zu ausgehen" }], "answer": 0, "explain": "es ist davon auszugehen, dass = من المتوقع أن." },
+  { "q": "(لا يُستبعد أن) بالألماني؟", "options": [{ "text": "Es ist nicht auszuschließen, dass ..." }, { "text": "Es ist nicht zu schließen, dass ..." }, { "text": "Es schließt nicht, dass ..." }, { "text": "Nicht ausgeschlossen ist ..." }], "answer": 0, "explain": "sich ausschließen lassen ← es ist nicht auszuschließen." },
+  { "q": "أنهي جملة تحوط مناسبة لتقرير؟", "options": [{ "text": "Die Zahlen sind falsch." }, { "text": "Die Ergebnisse deuten darauf hin, dass die Maßnahme wirkt." }, { "text": "Alle wissen das." }, { "text": "Das ist Unsinn." }], "answer": 1, "explain": "deuten darauf hin = تشير إلى، صيغة أكاديمية." },
+  { "q": "إيه الغلط في (Es könnte möglicherweise eventuell sein, dass ...)؟", "options": [{ "text": "مفيش غلط" }, { "text": "تحوط زيادة بيدفن المعنى" }, { "text": "قواعد غلط" }, { "text": "عامية" }], "answer": 1, "explain": "واحدة كفاية: واحدة تحوط واحدة بس في الجملة." },
+  { "q": "أكمل: ___ der Daten geht hervor, dass die Nachfrage schwankt.", "options": [{ "text": "Aus" }, { "text": "Von" }, { "text": "Mit" }, { "text": "Bei" }], "answer": 0, "explain": "aus den Daten geht hervor = من البيانات بيبان." }
+ ],
+ "exercises": [
+  { "task": "حوّل الجمل القاطعة لصيغة تحوط: (1) Die Preise steigen. (2) Das Projekt ist erfolgreich. (3) Es gibt Verzögerungen.", "hint": "dürfte / es lässt sich festhalten / es ist nicht auszuschließen.", "code": "Die Preise dürften steigen. · Es lässt sich festhalten, dass das Projekt erfolgreich ist. · Es ist nicht auszuschließen, dass es Verzögerungen gibt.", "why": "التحوط هو الفرق بين رأي وتقرير." },
+  { "task": "اكتب ٤ جمل من تقرير خيالي عن مبيعات، فيهم تحوطين وظرف واحد (teilweise أو in der Regel).", "hint": "deuten darauf hin / dürfte / teilweise.", "code": "Die Zahlen deuten darauf hin, dass die Nachfrage steigt. Die Kosten dürften in der Regel stabil bleiben. Die Ergebnisse sind teilweise widersprüchlich. Es ist davon auszugehen, dass sich der Trend fortsetzt.", "why": "الأربعة دول هيكل فقرة نتائج كاملة." }
+ ]
+},
+{
  "id": "c1-listen",
  "level": "C1",
  "skill": "listening",
