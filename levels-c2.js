@@ -24,7 +24,7 @@ CURRICULUM.push(
   { "type": "h", "text": "فروق دقيقة بين كلمات متشابهة" },
   { "type": "table", "head": ["الكلمة 1", "الكلمة 2", "الفرق"], "rows": [
    ["wissen", "kennen", "wissen = يعرف معلومة. kennen = يعرف شخص/مكان: Ich weiß die Antwort. / Ich kenne Berlin."],
-   ["treffen", "sich treffen", "treffen = يقابل بالصدفة أو يخبط. sich treffen = يتقابل بموعد: Ich treffe ihn zufällig. / Wir treffen uns um 5."],
+   ["treffen", "sich treffen", "treffen = تقابل حد (بموعد أو صدفة): Ich treffe ihn morgen. / Ich habe ihn zufällig getroffen. sich treffen = تتفقوا وتتقابلوا سوا: Wir treffen uns um 5."],
    ["lernen", "studieren", "lernen = يتعلم أي حاجة. studieren = يدرس في جامعة: Ich lerne Deutsch. / Ich studiere Medizin."],
    ["hören", "zuhören", "hören = يسمع. zuhören = ينصت/يسمع بانتباه: Ich höre Musik. / Hör mir zu!"],
    ["sehen", "ansehen", "sehen = يشوف. ansehen = يتفرج/يبص بتركيز: Ich sehe den Film. / Sieh dir das an!"]
@@ -43,7 +43,7 @@ CURRICULUM.push(
   { "q": "`Ich verstehe nur Bahnhof` معناها؟", "options": [{ "text": "فاهم المحطة" }, { "text": "مش فاهم أي حاجة" }, { "text": "رايح المحطة" }, { "text": "بستنى القطار" }], "answer": 1, "explain": "تعبير دارج: الكلام كله عدى من ودني." },
   { "q": "الفرق بين wissen و kennen؟", "options": [{ "text": "مفيش فرق" }, { "text": "wissen للمعلومات، kennen للأشخاص والأماكن" }, { "text": "kennen للمعلومات، wissen للأشخاص" }, { "text": "wissen رسمي أكتر" }], "answer": 1, "explain": "Ich weiß die Antwort vs Ich kenne ihn." },
   { "q": "(ده مش شغلي) بتعبير اصطلاحي؟", "options": [{ "text": "Das ist nicht meine Arbeit." }, { "text": "Das ist nicht mein Bier." }, { "text": "Ich arbeite nicht." }, { "text": "Das gehört mir nicht." }], "answer": 1, "explain": "Das ist nicht mein Bier = مش مشكلتي/مش اختصاصي." },
-  { "q": "الفرق zwischen hören und zuhören؟", "options": [{ "text": "مفيش فرق" }, { "text": "hören = يسمع عام، zuhören = ينصت بانتباه" }, { "text": "zuhören أعلى صوتًا" }, { "text": "hören رسمي" }], "answer": 1, "explain": "Hör mir zu! = اسمعني بتركيز!" },
+  { "q": "الفرق بين hören وzuhören؟", "options": [{ "text": "مفيش فرق" }, { "text": "hören = يسمع عام، zuhören = ينصت بانتباه" }, { "text": "zuhören أعلى صوتًا" }, { "text": "hören رسمي" }], "answer": 1, "explain": "Hör mir zu! = اسمعني بتركيز!" },
   { "q": "`Jemandem die Daumen drücken` معناها؟", "options": [{ "text": "يضغط على حد" }, { "text": "يدعي لحد بالتوفيق" }, { "text": "يهدي حد" }, { "text": "يخبط على حد" }], "answer": 1, "explain": "Ich drücke dir die Daumen! = ربنا يوفقك!" }
  ],
  "exercises": [
@@ -98,7 +98,7 @@ CURRICULUM.push(
   { "q": "في مراسلة رسمية، أنهي صيغة تحوّط مناسبة؟", "options": [{ "text": "Es sei darauf hingewiesen, dass die Frist nicht verlängert wird." }, { "text": "Ich sag dir, die Frist läuft ab." }, { "text": "Die Frist ist halt vorbei." }, { "text": "Frist vorbei, Pech." }], "answer": 0, "explain": "Konjunktiv I (sei) + صياغة غير شخصية = تحوّط رسمي، معناها: يُشار إلى أن المدة لن تُمد." }
  ],
  "exercises": [
-  { "task": "حوّل الجمل الثلاث دي من Nominalstil لـ Verbalstil.", "hint": "دوّر على الاسم المشتق من فعل، وحوّله لفعل، وغيّر حرف الجر لجملة (weil / nachdem / sobald).", "code": "1) Nach Abschluss des Projekts erfolgt die Auszahlung der Prämie.\n2) Wegen der verspäteten Lieferung war eine Stornierung notwendig.\n3) Die Prüfung der Unterlagen erfolgt nach Eingang derselben.\n\n→ 1) Nachdem das Projekt abgeschlossen ist, wird die Prämie ausgezahlt.\n→ 2) Weil die Lieferung verspätet war, mussten wir stornieren.\n→ 3) Die Unterlagen werden geprüft, sobald sie eingehen.", "why": "ده نفس اللي بيعمله المحرر في الجرايد: اسم + erfolgt = جملة فيها فاعل وفعل." },
+  { "task": "حوّل الجمل الثلاث دي من Nominalstil لـ Verbalstil.", "hint": "دوّر على الاسم المشتق من فعل، وحوّله لفعل، وغيّر حرف الجر لجملة (weil / nachdem / sobald).", "code": "1) Nach Abschluss des Projekts erfolgt die Auszahlung der Prämie.\n2) Wegen der verspäteten Lieferung war eine Stornierung notwendig.\n3) Die Prüfung der Unterlagen erfolgt nach Eingang derselben.\n\n→ 1) Nachdem das Projekt abgeschlossen wurde, wird die Prämie ausgezahlt.\n→ 2) Weil die Lieferung verspätet war, mussten wir stornieren.\n→ 3) Die Unterlagen werden geprüft, sobald sie eingehen.", "why": "ده نفس اللي بيعمله المحرر في الجرايد: اسم + erfolgt = جملة فيها فاعل وفعل." },
   { "task": "خد الرسالة الدارجة دي واكتبها برسالة رسمية (gehoben) لجهة عمل.", "hint": "شيل halt وkriegen، استخدم sich belaufen auf وerachten وdarlegen، وابدأ بـ Sehr geehrte.", "code": "الدارج: Hey, ich hab die Rechnung gekriegt, aber da stimmt was nicht. Die Summe ist halt viel zu hoch, ich zahl das so nicht.\n\nالرسمي: Sehr geehrte Damen und Herren, ich habe Ihre Rechnung erhalten. Die berechnete Summe erscheint mir jedoch zu hoch; die Positionen lassen sich anhand der Unterlagen nicht nachvollziehen. Ich bitte daher um eine präzisierte Aufstellung, bevor ich die Zahlung veranlasse.", "why": "المعنى واحد، بس في الرسمي بقى فيه: صياغة غير شخصية (erscheint mir), طلب مهذب (ich bitte um)، وتوضيح سبب الامتناع (bevor ich die Zahlung veranlasse)." }
  ]
 },
@@ -187,7 +187,7 @@ CURRICULUM.push(
   { "type": "table", "head": ["الصيغة", "إيه هي", "مثال"], "rows": [
    ["Rhetorische Frage", "سؤال مش مستني إجابة، بيحرّك القارئ", "Wer will schon jeden Tag drei Stunden pendeln?"],
    ["Trias (Dreierfigur)", "ثلاث عناصر متوازية، بتدي قوة وإيقاع", "Wir planen, wir prüfen, wir handeln."],
-   ["Chiasmus", "ترتيب متعاكس: أ ب / ب أ", "Die Kunst ist lang, kurz ist das Leben. — Nicht die Menge überzeugt, sondern die Klarheit."],
+   ["Chiasmus", "ترتيب متعاكس: أ ب / ب أ", "Die Kunst ist lang, kurz ist das Leben."],
    ["Antithese", "تضاد صريح بين شقين", "Der eine redet, der andere schweigt."]
   ]},
   { "type": "note", "text": "استخدمهم باقتصاد: صيغة واحدة أو اتنين في المقدمة والخاتمة، مش في كل جملة. المقال اللي فيه Trias في كل فقرة بيبان محفوظ مش مكتوب. وقاعدة أمان: الـ Chiasmus لازم يكون الترتيب فيه معاكس فعلاً، مش مجرد جملتين متشابهتين." }
@@ -238,7 +238,7 @@ CURRICULUM.push(
   ]},
   { "type": "h", "text": "كلمات معناها بيتقلب حسب النبرة أو الجنس" },
   { "type": "ex", "items": [
-   ["umfahren / umfahren", "يَلُف حول العائق (نبرة على um) — أو يدهس/يصطدم (نبرة على fahren). Ich umfahre das Hindernis. / Ich fahre das Hindernis um."],
+   ["umfahren / umfahren", "يَلُف حول العائق (فعل غير منفصل، النبرة على fahren: Ich umfahre das Hindernis) — أو يدهس/يصطدم (منفصل، النبرة على um: Ich fahre das Hindernis um)."],
    ["übersetzen / übersetzen", "يترجم (غير منفصل) — أو يعبر بالمركب (منفصل: über-setzen). Er übersetzt den Text. / Sie setzen ans andere Ufer über."],
    ["aufheben", "يرفع من الأرض — أو يحتفظ بالشيء — أو يلغي قرارًا. Heb den Schlüssel auf. / Das Urteil wurde aufgehoben."],
    ["das Band / der Band / die Band", "الشريط (das) — المجلد (der) — الفرقة الموسيقية (die)"]
@@ -249,7 +249,7 @@ CURRICULUM.push(
   { "q": "أنهي كلمة أظبطها في إعلان لسعر مناسب من غير نبرة سلبية؟", "options": [{ "text": "billig" }, { "text": "günstig" }, { "text": "mager" }, { "text": "dünn" }], "answer": 1, "explain": "günstig محايدة وإيجابية؛ billig بتوحي بالرداءة." },
   { "q": "«Er hat einen mageren Erfolg erzielt» — الظل الدلالي هنا؟", "options": [{ "text": "نجاح كبير" }, { "text": "نجاح ضعيف/قليل" }, { "text": "نجاح مفاجئ" }, { "text": "فشل كامل" }], "answer": 1, "explain": "mager في النتائج معناها قليل/هزيل، مش كبير." },
   { "q": "«Personalabbau» في لغة الشركات معناها الحقيقي؟", "options": [{ "text": "زيادة عدد الموظفين" }, { "text": "تسريح موظفين" }, { "text": "تدريب الموظفين" }, { "text": "تغيير المقر" }], "answer": 1, "explain": "تلطيف شائع لتسريح العمالة، وممكن تظهر كـ Freisetzung أو Sanierung." },
-  { "q": "«Ich fahre das Hindernis um» معناها؟", "options": [{ "text": "ألف حول العائق" }, { "text": "أصطدم بالعائق وأوقعه" }, { "text": "أتوقف قبل العائق" }, { "text": "أتجاوز العائق ببطء" }], "answer": 1, "explain": "الفعل المنفصل (umfahren) معناها الاصطدام؛ غير المنفصل (umfahren) معناها اللف حوله." },
+  { "q": "«Ich fahre das Hindernis um» معناها؟", "options": [{ "text": "ألف حول العائق" }, { "text": "أصطدم بالعائق وأوقعه" }, { "text": "أتوقف قبل العائق" }, { "text": "أتجاوز العائق ببطء" }], "answer": 1, "explain": "المنفصل (النبرة على um) معناه يصطدم ويوقع؛ غير المنفصل (النبرة على fahren) معناه يلف حواليه." },
   { "q": "«Die Band» و«der Band» و«das Band» — الفرق؟", "options": [{ "text": "مفيش فرق" }, { "text": "الفرقة الموسيقية / المجلد / الشريط" }, { "text": "الشريط / الفرقة / المجلد" }, { "text": "كلهم بمعنى واحد حسب السياق" }], "answer": 1, "explain": "الجنس بيحدد المعنى: die Band فرقة، der Band مجلد، das Band شريط." },
   { "q": "أنهي جملة تستخدم تلطيفًا؟", "options": [{ "text": "Wir entlassen 200 Mitarbeiter." }, { "text": "Wir bauen 200 Stellen ab." }, { "text": "Durch Sanierung werden 200 Stellen sozialverträglich abgebaut." }, { "text": "200 Leute fliegen raus." }], "answer": 2, "explain": "Sanierung + sozialverträglich + abbauen = تلطيف رسمي؛ الباقي صريح أو دارج." }
  ],
@@ -384,7 +384,7 @@ CURRICULUM.push(
   { "type": "ex", "items": [
    ["behaupten", "يدعي/يقول بثقة"],
    ["begründen", "يبرر/يدعم بحجة"],
-   ["aufelösen", "يلغي الحدود بين"],
+   ["auflösen", "يلغي الحدود بين"],
    ["die Entgrenzung", "إلغاء الحدود"],
    ["der Einwand", "الاعتراض"],
    ["entgegenhalten", "يرد على الاعتراض"],
@@ -448,7 +448,7 @@ CURRICULUM.push(
   { "type": "list", "items": [
    "الاستعارة (Metapher): `Die Zeit fließt.` (الوقت بيجري) بدل (الوقت بيمشي بسرعة).",
    "التشبيه (Vergleich): `so stark wie ein Bär` (قوي زي الدب).",
-   "المفارقة (Ironie): `Das ist ja großartig!` (بنبرة ساخرة = ده رائع فعلًا!).",
+   "المفارقة (Ironie): `Das ist ja großartig!` (بنبرة ساخرة: المعنى الحقيقي إنها فشلت تمامًا).",
    "التكرار البلاغي: `Wir wollen arbeiten. Wir wollen lernen. Wir wollen leben.`",
    "السؤال البلاغي: `Was bleibt uns übrig?` (إيه اللي فاضل لنا؟)"
   ]},
