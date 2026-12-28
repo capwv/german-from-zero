@@ -424,10 +424,6 @@ footer{position:relative;border-top:1px solid rgba(255,255,255,.08);padding-top:
 .spk-b:disabled{opacity:.4;cursor:default}
 .spk-rec{border-color:rgba(255,107,107,.45)}
 .spk-rec:hover:not(:disabled){border-color:var(--red)!important}
-
-/* keep the signup toast off the reading column */
-html body #iua-tst{top:auto!important;bottom:150px!important;left:auto!important;right:18px!important;max-width:min(300px,80vw)!important}
-@media(max-width:760px){html body #iua-tst{right:12px!important;bottom:96px!important;max-width:min(260px,82vw)!important}}
 </style>
 <script src="https://capwv.github.io/sql-from-zero/cert.js" data-slug="german-from-zero" data-course="German From Zero" defer onerror="var s=document.createElement('script');s.src='https://capwv.github.io/SAMS-Hub/cert.js';s.setAttribute('data-slug',this.getAttribute('data-slug'));s.setAttribute('data-course',this.getAttribute('data-course'));document.head.appendChild(s)"></script>
 
@@ -1155,6 +1151,7 @@ html[data-sams-scheme="light"] button.b{border-color:rgba(138,94,18,.45)!importa
 html[data-sams-scheme="light"] button.b.on{background-image:none!important;background-color:#8A5E12!important;color:#FFFDF7!important;border-color:rgba(138,94,18,.45)!important}
 html[data-sams-scheme="light"] input#iua-dn{border-color:rgba(138,94,18,.45)!important}
 html[data-sams-scheme="light"] button#iua-go{background-image:none!important;background-color:#8A5E12!important;color:#FFFDF7!important;border-color:rgba(138,94,18,.45)!important}</style>
+<style>/* phones: the chrome link and the source links measured 23px tall */@media (max-width:700px){a{padding-block:8px}}</style>
 </head>
 <body>
 <div class="aurora" aria-hidden="true"></div>
@@ -1210,7 +1207,7 @@ html[data-sams-scheme="light"] button#iua-go{background-image:none!important;bac
 <script src="levels-a2.js?v=2"></script>
 <script src="levels-b1.js?v=6"></script>
 <script src="levels-b2.js?v=5"></script>
-<script src="levels-c1.js?v=4"></script>
+<script src="levels-c1.js?v=3"></script>
 <script src="levels-c2.js?v=2"></script>
 <script src="lab-core.js?v=2"></script>
 <script src="lab.js?v=2"></script>
